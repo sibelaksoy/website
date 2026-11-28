@@ -463,7 +463,7 @@ a { color: inherit; }
   font-size: 21px;
   line-height: 1.38;
 }
-.cs-hero .lead { margin: 0; max-width: 760px; line-height: 1.82; }
+.cs-hero .lead { margin: 0; max-width: 760px; font-size: 16px; line-height: 26px; }
 
 .band { padding: 72px 0; }
 .band--blue { background: var(--blue); color: var(--white); }
@@ -471,6 +471,19 @@ a { color: inherit; }
 .band--mist { background: var(--mist); }
 .band--beige { background: var(--beige); }
 .band--tight { padding: 40px 0 56px; }
+/* Project snapshot band: 56px above and below on desktop (mobile keeps 52px) */
+@media (min-width: 901px) {
+  .band--tight[aria-label="Project snapshot"] { padding: 56px 0; }
+}
+/* Case studies: every section has exactly 56px above and below its content on
+   desktop, so nothing at the end of a section adds extra space. */
+@media (min-width: 901px) {
+  .cs .band, .cs .band--tight { padding: 56px 0; }
+}
+.cs .band .container > :last-child,
+.cs .band .container > :last-child > :last-child,
+.cs .band .container > .pair:last-child > .figure,
+.cs .band .container > :last-child > .pair:last-child > .figure { margin-bottom: 0; }
 
 .prose { max-width: 790px; }
 .prose--wide { max-width: 890px; }
@@ -574,7 +587,7 @@ a { color: inherit; }
   color: var(--blue);
 }
 
-.cs-hero--split { padding: 72px 0 72px; }
+.cs-hero--split { padding: 56px 0; } /* desktop; at 900px or less .cs-hero (56px 0 44px) applies */
 .cs-hero--split .container {
   display: grid;
   grid-template-columns: 1.08fr 0.92fr;
@@ -593,12 +606,17 @@ a { color: inherit; }
 }
 .snapshot dt {
   font-weight: 800;
-  font-size: 14px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-size: 19px;
   color: var(--blue);
 }
-.snapshot dd { margin: 8px 0 0; font-size: 16px; line-height: 1.5; }
+.snapshot dd { margin: 8px 0 0; font-size: 16px; line-height: 26px; }
+/* Desktop: each column as wide as its text (assets/js/snapshot.js shrinks wrapped
+   columns to their longest line), with the spare space shared equally between
+   columns, so the last one ends at the content edge, in line with the picture above. */
+@media (min-width: 901px) {
+  .snapshot { grid-template-columns: repeat(4, auto); justify-content: space-between; column-gap: 32px; }
+  .snapshot > div { max-width: 220px; }
+}
 
 /* Big impact numbers */
 .impact {
@@ -1081,3 +1099,13 @@ figcaption.note {
   .chips { grid-template-columns: 1fr; }
   .resume-head { flex-direction: column; align-items: flex-start; }
 }
+
+/* Case studies: all body text is Arial 16px with a 26px line height (her rule,
+   2026-11-28). Headings, quotes, captions and small labels keep their own sizes. */
+.cs { font-size: 16px; }
+:where(.cs) :where(p:not([class]), li:not([class])) { line-height: 26px; }
+.cs .tile p,
+.cs .process span,
+.cs .impact span,
+.cs-hero .live-links { font-size: 16px; line-height: 26px; }
+.cs .process strong { line-height: 1.5; } /* step titles keep their own line height */
