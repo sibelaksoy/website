@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Borrower portal | Sibel Yildizel</title>
+  <meta name="description" content="Case study: designing Landbay's mobile-first Borrower Portal, where landlords check their buy-to-let mortgages, payments and documents themselves. From FigJam sketches and flows to high-fidelity designs and a coded Figma Make prototype.">
+  <link rel="canonical" href="https://www.sibelyildizel.com/borrowerportal/">
+  <meta property="og:title" content="Borrower portal | Sibel Yildizel">
+  <meta property="og:description" content="A mobile-first self-service portal for buy-to-let borrowers, from low-fi sketches to a coded prototype.">
+  <meta property="og:site_name" content="Sibel Yildizel">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.sibelyildizel.com/borrowerportal/">
+  <meta property="og:image" content="https://www.sibelyildizel.com/assets/img/thumb-borrower-portal.jpg">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;800&family=Poppins:wght@600;700&display=swap">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="logo" href="/" aria-label="Sibel Yildizel, home">SY</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="/">About</a></li>
+        <li><a href="/case-studies/" aria-current="page">Case studies</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="cs">
+
+    <!-- Hero -->
+    <section class="cs-hero cs-hero--split">
+      <div class="container">
+        <div>
+          <p class="eyebrow">Case study · Landbay · Fintech</p>
+          <h1>Borrower portal</h1>
+          <p class="subtitle">A mobile-first portal where landlords check their buy-to-let mortgages, payments and letters themselves, instead of calling us.</p>
+          <p class="lead">When Landbay brought mortgage servicing in house, borrowers had no way to see their own accounts online. Every question about a balance, a payment or a letter meant a phone call. I designed the Borrower Portal from the first sketches and flows to high-fidelity screens at seven screen sizes, then built a coded prototype in Figma Make to test with borrowers.</p>
+        </div>
+        <div class="cs-hero__media">
+          <img src="/assets/img/thumb-borrower-portal.jpg" alt="The Borrower Portal accounts page on a laptop and on a phone, on a yellow background" width="1000" height="1000">
+        </div>
+      </div>
+    </section>
+
+    <!-- Snapshot -->
+    <section class="band band--sand band--tight" aria-label="Project snapshot">
+      <div class="container">
+        <dl class="snapshot">
+          <div><dt>Role</dt><dd>Senior Product Designer</dd></div>
+          <div><dt>What I did</dt><dd>User flows, low-fi to high-fi design, responsive layouts, a coded prototype in Figma Make, user testing</dd></div>
+          <div><dt>Users</dt><dd>Landlords with one or many Landbay buy-to-let mortgages</dd></div>
+          <div><dt>Platform</dt><dd>Responsive web app, mobile first, down to 320px wide</dd></div>
+          <div><dt>Status</dt><dd>In build, with testing under way with borrowers</dd></div>
+          <div><dt>Tools</dt><dd>Figma, FigJam, Figma Make, Lucidchart</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Goals -->
+    <section class="band band--blue">
+      <div class="container">
+        <h2>What the portal has to do</h2>
+        <ul class="impact impact--words">
+          <li><strong>Self-serve</strong><span>Let borrowers find balances, payments and letters themselves, at any time</span></li>
+          <li><strong>Fewer calls</strong><span>Answer the everyday questions that reach the servicing team by phone</span></li>
+          <li><strong>Mobile first</strong><span>Work on any phone, the gap brokers had flagged in the Broker Portal</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Problem -->
+    <section class="band">
+      <div class="container">
+        <div class="prose">
+          <h2>The problem</h2>
+          <p>Landbay lends buy-to-let mortgages to landlords, many of whom hold several properties. Once servicing moved in house, borrowers needed somewhere to see their mortgages. Without it, the servicing team answered the same questions again and again.</p>
+        </div>
+
+        <div class="grid-2" style="margin-top:36px">
+          <div class="tile tile--sand">
+            <h3>Every answer needed a call</h3>
+            <p>Borrowers had no online view of their balance, their next payment or their payment history.</p>
+          </div>
+          <div class="tile tile--sand">
+            <h3>Letters only by post</h3>
+            <p>Statements and letters arrived on paper, so a lost letter meant asking for another copy.</p>
+          </div>
+          <div class="tile tile--sand">
+            <h3>Many mortgages, no overview</h3>
+            <p>Portfolio landlords can hold several Landbay mortgages, with no single place to see them all.</p>
+          </div>
+          <div class="tile tile--sand">
+            <h3>Security without friction</h3>
+            <p>This is financial data, so access has to be secure, and still easy for people who log in a few times a year.</p>
+          </div>
+        </div>
+
+        <p class="hmw"><small>The question we set out to answer</small>How might we let borrowers answer their own questions about their mortgage, securely, from any device?</p>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="band band--sand">
+      <div class="container">
+        <h2>How I worked</h2>
+        <ol class="process">
+          <li><strong>Map</strong><span>Sketched everything borrowers might want on a shared FigJam board, then cut it down to a first release.</span></li>
+          <li><strong>Flow</strong><span>Mapped the registration, login and passkey journeys in Lucidchart, including every error and dead end.</span></li>
+          <li><strong>Wireframe</strong><span>Tested the structure in low-fi before any visual design.</span></li>
+          <li><strong>Design</strong><span>Designed every screen in Figma at seven widths, from a 390px phone to a 1920px desktop.</span></li>
+          <li><strong>Prototype</strong><span>Built a coded, clickable prototype in Figma Make that behaves like the real thing.</span></li>
+          <li><strong>Test</strong><span>Put the prototype in front of borrowers to check the journeys before launch.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Scope -->
+    <section class="band">
+      <div class="container">
+        <div class="prose">
+          <h2>From a wishlist to a first release</h2>
+          <p>On the FigJam board we mapped a dozen areas, from account overviews to overpayments and further borrowing. To ship something useful quickly, we chose the few things borrowers ask about most, and left the rest for later releases.</p>
+        </div>
+        <div class="scope" style="margin-top:36px">
+          <div class="tile">
+            <h3>In the first release</h3>
+            <ul class="checklist">
+              <li>Create an account and log in securely</li>
+              <li>See all your mortgages, with portfolio totals</li>
+              <li>Account summary and mortgage details</li>
+              <li>Payment history</li>
+              <li>Letters and documents</li>
+              <li>Personal details</li>
+            </ul>
+          </div>
+          <div class="tile tile--sand">
+            <h3>Mapped for later</h3>
+            <ul>
+              <li>Manage your Direct Debit</li>
+              <li>Make an overpayment</li>
+              <li>Request a redemption figure</li>
+              <li>Apply for further borrowing</li>
+              <li>Get help with payments</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Low-fi to high-fi -->
+    <section class="band band--mist">
+      <div class="container">
+        <h2>From low-fi to high-fi</h2>
+        <div class="prose">
+          <p>The low-fi wireframes gave us a structure to argue about early. Three changes shaped the final design.</p>
+        </div>
+
+        <div class="decision">
+          <div class="decision__head">
+            <div><span class="decision__num">01</span><h3>A hub page became a straight path to your accounts</h3></div>
+            <div>
+              <p>The first dashboard was a hub of tiles that borrowers had to choose between before seeing anything useful. In high-fi, borrowers land straight on their mortgages, with portfolio totals at the top.</p>
+              <p>Landlords with many mortgages can search, and switch between active and redeemed accounts. Accounts in arrears come first and are clearly tagged; the rest are sorted by when their product ends.</p>
+            </div>
+          </div>
+          <div class="pair">
+            <figure class="figure">
+              <span class="stage">Low-fi</span>
+              <img src="/assets/img/brw-lofi-dashboard.png" alt="Low-fi dashboard wireframe with portfolio totals and six navigation tiles such as My portfolio and Messages and documents" width="1000" height="767" loading="lazy" style="border:1px solid #e4e4e4">
+            </figure>
+            <figure class="figure shot">
+              <span class="stage stage--hi">High-fi</span>
+              <img src="/assets/img/brw-accounts.jpg" alt="High-fi accounts page: Active and Redeemed tabs, search, portfolio totals and a list of mortgage cards, the first tagged In arrears" width="1280" height="817" loading="lazy">
+            </figure>
+          </div>
+        </div>
+
+        <div class="decision">
+          <div class="decision__head">
+            <div><span class="decision__num">02</span><h3>Eight menu items became three tabs</h3></div>
+            <div>
+              <p>Inside an account, the low-fi had a side menu of eight sections. For the first release that became three tabs, Summary, Payments and Documents, which work the same way on a phone and on a desktop.</p>
+              <p>The summary answers the most common questions first: balance, monthly payment, payment date, arrears and fees. A tooltip on the payment date explains when a payment will leave the borrower’s account, one of the questions that would otherwise become a call.</p>
+            </div>
+          </div>
+          <div class="pair">
+            <figure class="figure">
+              <span class="stage">Low-fi</span>
+              <img src="/assets/img/brw-lofi-account.png" alt="Low-fi account page with an eight-item side menu, a balance card, mortgage details and a transaction table" width="907" height="1400" loading="lazy" style="border:1px solid #e4e4e4">
+            </figure>
+            <figure class="figure shot">
+              <span class="stage stage--hi">High-fi</span>
+              <img src="/assets/img/brw-summary.jpg" alt="High-fi account summary with Summary, Payments and Documents tabs, the loan balance, monthly payment, payment date, arrears and fees, and mortgage details" width="1280" height="1048" loading="lazy">
+            </figure>
+          </div>
+        </div>
+
+        <div class="decision">
+          <div class="decision__head">
+            <div><span class="decision__num">03</span><h3>A bank-style table became plain language</h3></div>
+            <div>
+              <p>The low-fi transaction table used columns like “Out” and “In” that read like a bank statement. I explored two high-fi options: a list grouped by date that works at any width, and a classic table for wide screens.</p>
+              <p>Borrowers can filter by the past 3 months, 6 months, last year or a custom range, and payments received stand out in colour.</p>
+            </div>
+          </div>
+          <div class="pair">
+            <figure class="figure shot">
+              <span class="stage stage--hi">Option A · List</span>
+              <img src="/assets/img/brw-pay-list.jpg" alt="Transactions as a list grouped by date, each showing charges, payments received and the account balance" width="1440" height="1292" loading="lazy">
+            </figure>
+            <figure class="figure shot">
+              <span class="stage stage--hi">Option B · Table</span>
+              <img src="/assets/img/brw-pay-table.jpg" alt="Transactions as a table with date, description, charges, payments and balance columns" width="1440" height="1024" loading="lazy">
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flows -->
+    <section class="band band--sand">
+      <div class="container">
+        <div class="prose">
+          <h2>Registration and login</h2>
+          <p>Logging in is the first thing every borrower does, and the place most likely to go wrong. We compared six ways to register and log in. Magic links had caused email delivery problems in the Broker Portal, so we chose a username and password, confirmed by a code sent by text, with passkeys offered for faster sign-in.</p>
+          <p>We mapped every journey in Lucidchart, including the error states. These are the main paths.</p>
+        </div>
+
+        <p class="flow-title" style="margin-top:40px">Create an account</p>
+        <ol class="flow">
+          <li><div class="flow__box"><b>Mortgage holder reference</b><span>Sent to borrowers by post, so only they have it</span></div></li>
+          <li><div class="flow__box"><b>Create a username</b><span>At least 6 characters, rules shown up front</span></div></li>
+          <li><div class="flow__box"><b>Create a password</b><span>Rules shown before typing, with a confirm field</span></div></li>
+          <li><div class="flow__box"><b>Choose a mobile</b><span>Only numbers already on file, partly hidden</span></div></li>
+          <li><div class="flow__box"><b>Enter the code</b><span>6 digits, filled in from the text message</span></div></li>
+          <li><div class="flow__box flow__box--end"><b>Account created</b><span>With a confirmation email</span></div></li>
+        </ol>
+        <ul class="flow-notes">
+          <li><b>Code not arrived?</b> Resend after 30 seconds, up to 5 codes in 10 minutes.</li>
+          <li><b>Code expired?</b> Codes last 5 minutes. After 3 wrong codes, borrowers are asked to contact us.</li>
+          <li><b>Number not listed?</b> A clear message tells borrowers to call, rather than leaving them stuck.</li>
+        </ul>
+
+        <p class="flow-title">Log in</p>
+        <ol class="flow">
+          <li><div class="flow__box"><b>Username and password</b><span>With a “Forgot password” route</span></div></li>
+          <li><div class="flow__box"><b>Choose how to verify</b><span>Passkey, or a code by text</span></div></li>
+          <li><div class="flow__box"><b>Enter the code</b><span>Or confirm with the passkey</span></div></li>
+          <li><div class="flow__box"><b>Offer a passkey</b><span>“Sign in faster and more securely”</span></div></li>
+          <li><div class="flow__box flow__box--end"><b>Your accounts</b><span>Straight to your mortgages</span></div></li>
+        </ol>
+        <ul class="flow-notes">
+          <li><b>Too many wrong passwords?</b> The account locks, and the screen gives the number to call.</li>
+          <li><b>Left signed in?</b> Borrowers are logged out automatically after 5 minutes on mobile and 30 on desktop.</li>
+          <li><b>New device?</b> Borrowers can set up a passkey on each device they use.</li>
+        </ul>
+
+        <figure class="figure">
+          <img src="/assets/img/brw-register.jpg" alt="Five phone screens for creating an account: mortgage holder reference, create username, create password, verify your mobile number, and enter verification code" width="2465" height="924" loading="lazy">
+          <figcaption class="note">Creating an account on a phone, one question per screen.</figcaption>
+        </figure>
+        <div class="pair">
+          <figure class="figure shot">
+            <img src="/assets/img/brw-login.jpg" alt="Desktop login screen with username and password fields, and links to create an account or reset a password" width="1680" height="1050" loading="lazy">
+            <figcaption class="note">Log in, with account creation and password reset one click away.</figcaption>
+          </figure>
+          <figure class="figure shot">
+            <img src="/assets/img/brw-passkey.jpg" alt="Passkey screen: Sign in faster and more securely, with Create passkey and Create passkey later buttons" width="1680" height="1050" loading="lazy">
+            <figcaption class="note">Offering a passkey, with an easy way to say “later”.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- High-fi decisions -->
+    <section class="band">
+      <div class="container">
+        <h2>Designing for the phone first</h2>
+
+        <div class="decision">
+          <div class="decision__head">
+            <div><span class="decision__num">04</span><h3>Mobile first, down to 320px</h3></div>
+            <div>
+              <p>Brokers had told us the Broker Portal’s 9-inch minimum screen size got in their way. Borrowers check their mortgage on the go, so this time every screen started on a phone.</p>
+              <p>I set our own type rules from platform guidelines: 16px body text so phones never zoom into fields, tap targets of at least 44px, and contrast that meets WCAG 2.2.</p>
+            </div>
+          </div>
+          <figure class="figure">
+            <img src="/assets/img/brw-mobile.jpg" alt="Four phone screens: the accounts list, a timeframe filter for payments, a documents list with download buttons, and account settings" width="2000" height="1008" loading="lazy">
+            <figcaption class="note">Accounts, payment filters, documents and settings on a phone.</figcaption>
+          </figure>
+        </div>
+
+        <div class="decision">
+          <div class="decision__head">
+            <div><span class="decision__num">05</span><h3>Account cards in the order people look</h3></div>
+            <div>
+              <p>I ordered the details on each mortgage card by how people recognise and check a mortgage: the account number first, then the property, the people on the mortgage, the product and rate, the balance, and finally the next payment, the most time-sensitive detail.</p>
+              <p>On a phone the card keeps only what is needed to pick the right account: account number, balance and address.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="decision">
+          <div class="decision__head">
+            <div><span class="decision__num">06</span><h3>One layout, seven screen sizes</h3></div>
+            <div>
+              <p>I designed each page at seven widths, from a 390px phone to a 1920px desktop, so engineers could see exactly how content moves and wraps rather than guessing between two breakpoints.</p>
+            </div>
+          </div>
+          <figure class="figure">
+            <img src="/assets/img/brw-responsive.jpg" alt="The payments page designed at seven widths: 390, 768, 1024, 1280, 1440, 1680 and 1920 pixels" width="2000" height="470" loading="lazy">
+            <figcaption class="note">The payments page at every width.</figcaption>
+          </figure>
+        </div>
+
+        <div class="decision">
+          <div class="decision__head">
+            <div><span class="decision__num">07</span><h3>Honest about what can’t be changed online</h3></div>
+            <div>
+              <p>In the first release, personal details are read only. Instead of hiding that, the settings page says so and gives the number to call. Borrowers can still change their password and manage their passkey themselves.</p>
+              <p>Documents show only the letters meant for the borrower who is logged in, and can be downloaded one at a time or together.</p>
+            </div>
+          </div>
+          <div class="pair">
+            <figure class="figure shot">
+              <img src="/assets/img/brw-settings.jpg" alt="Account settings with personal details, a blue banner saying to call to update them, and account details with an Edit password link and a Manage passkey button" width="1600" height="1000" loading="lazy">
+              <figcaption class="note">Read-only details, with a clear route to change them.</figcaption>
+            </figure>
+            <figure class="figure shot">
+              <img src="/assets/img/brw-docs.jpg" alt="Documents tab listing letters such as Offers and Redemption statement, each with the date sent and a checkbox, and a download button" width="1440" height="1000" loading="lazy">
+              <figcaption class="note">Letters and documents, ready to download.</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="decision decision--media-side">
+          <div class="decision__head">
+            <div><span class="decision__num">08</span><h3>Navigation borrowers already know</h3></div>
+            <div>
+              <p>The menu sits behind a burger icon at the top right, the pattern borrowers already know from their mobile banking apps. It holds only three things: My cases, Account settings and Help, with Sign out set apart at the bottom.</p>
+            </div>
+          </div>
+          <figure class="figure shot">
+            <img src="/assets/img/brw-menu.jpg" alt="Accounts page with the menu open on the right: My cases, Account settings, Help and support, and a Sign out button" width="1280" height="817" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prototype -->
+    <section class="band band--blue">
+      <div class="container">
+        <div class="prose">
+          <h2>A prototype that behaves like the real thing</h2>
+          <p>Static click-throughs can’t show what happens when someone types the wrong code or forgets a password. So I built the portal as a coded prototype in Figma Make. In it, borrowers can:</p>
+          <ul>
+            <li>create an account, with rules checked as they type</li>
+            <li>log in with a passkey or a code by text, and reset a forgotten password</li>
+            <li>browse their accounts, open a summary and filter payments</li>
+            <li>select and download documents, and check their settings</li>
+          </ul>
+          <p>Because it runs like a real app, the prototype is what we test with borrowers, and engineers can see how each screen should behave, not just how it looks.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Status -->
+    <section class="band band--sand">
+      <div class="container">
+        <div class="prose">
+          <h2>Where it is now</h2>
+          <p>The first release is being built, and we are testing the prototype with borrowers. During design QA, I keep checking the details that make or break a login. For example, the code fields should clear after a wrong code, so borrowers aren’t left editing old digits.</p>
+          <p>Next, we plan to bring in the features we mapped for later, starting with the ones borrowers ask about most.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Project navigation -->
+    <section class="band band--tight">
+      <div class="container">
+        <nav class="project-nav" aria-label="More case studies">
+          <a href="/brokerportal/"><small>Previous case study</small>← Broker portal</a>
+          <a class="next" href="/affordabilitycalculator/"><small>Next case study</small>Affordability calculator →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="copyright">&copy; Sibel Yildizel</p>
+    <div class="footer-contact">
+      <div>
+        <h2>Let's connect</h2>
+        <a href="mailto:sibel.yildizel@gmail.com">sibel.yildizel@gmail.com</a>
+      </div>
+      <div>
+        <h2>Find me on</h2>
+        <a class="social" href="https://www.linkedin.com/in/sibel-yildizel" aria-label="LinkedIn" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="4.6" cy="4.6" r="2.5"/><rect x="2.4" y="8.6" width="4.4" height="13"/><path d="M9.6 8.6h4.2v1.8c.6-1.1 2.1-2.2 4.3-2.2 4.4 0 5.3 2.9 5.3 6.6v6.8H19v-6c0-1.5 0-3.4-2.1-3.4s-2.4 1.6-2.4 3.3v6.1H9.6z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

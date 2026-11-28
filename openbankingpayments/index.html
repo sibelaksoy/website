@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open banking payments | Sibel Yildizel</title>
+  <meta name="description" content="Case study: redesigning Landbay's mortgage fee payments around Pay by Bank with NatWest. 58% of users switched in the first month, with over £100k a year in projected card-fee savings.">
+  <link rel="canonical" href="https://www.sibelyildizel.com/openbankingpayments/">
+  <meta property="og:title" content="Open banking payments | Sibel Yildizel">
+  <meta property="og:description" content="Redesigning mortgage fee payments around Pay by Bank: 58% adoption in the first month and £100k+ projected yearly savings.">
+  <meta property="og:site_name" content="Sibel Yildizel">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.sibelyildizel.com/openbankingpayments/">
+  <meta property="og:image" content="https://www.sibelyildizel.com/assets/img/thumb-open-banking.jpg">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;800&family=Poppins:wght@600;700&display=swap">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="logo" href="/" aria-label="Sibel Yildizel, home">SY</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="/">About</a></li>
+        <li><a href="/case-studies/" aria-current="page">Case studies</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="cs">
+
+    <!-- Hero -->
+    <section class="cs-hero cs-hero--split">
+      <div class="container">
+        <div>
+          <p class="eyebrow">Case study · Landbay · B2B fintech</p>
+          <h1>Open banking payments</h1>
+          <p class="subtitle">Moving mortgage fee payments to Pay by Bank: cheaper for the business, simpler for brokers.</p>
+          <p class="lead">Landbay’s card payment page was being retired and card fees were on track to double. I redesigned the fee payment journey around a new Pay by Bank option with NatWest, made it work on mobile, and helped brokers make the switch. Pay by Bank lets people pay securely, straight from their bank account, without a credit or debit card.</p>
+        </div>
+        <div class="cs-hero__media">
+          <img src="/assets/img/obp-challenges.jpg" alt="Two phones showing the new Landbay payment screens: a fee summary and the Pay by Bank bank list" width="1200" height="1121">
+        </div>
+      </div>
+    </section>
+
+    <!-- Snapshot -->
+    <section class="band band--sand band--tight" aria-label="Project snapshot">
+      <div class="container">
+        <dl class="snapshot">
+          <div><dt>Role</dt><dd>Product Designer</dd></div>
+          <div><dt>What I did</dt><dd>Survey research, user flows, wireframes, usability testing, high-fidelity UI, launch support</dd></div>
+          <div><dt>Users</dt><dd>Mortgage brokers and applicants</dd></div>
+          <div><dt>Partners</dt><dd>NatWest (Pay by Bank) and Acquired (payment provider)</dd></div>
+          <div><dt>Platform</dt><dd>Responsive web, designed mobile-first</dd></div>
+          <div><dt>Tools</dt><dd>Figma, Pendo</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Impact -->
+    <section class="band band--blue">
+      <div class="container">
+        <h2>Impact</h2>
+        <ul class="impact">
+          <li><strong>58%</strong><span>of users chose Pay by Bank in the first month after launch</span></li>
+          <li><strong>£100k+</strong><span>projected yearly saving on card fees at full adoption</span></li>
+          <li><strong>15%</strong><span>faster fee processing for the Finance team, with less manual reconciliation</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Problem -->
+    <section class="band">
+      <div class="container">
+        <div class="prose">
+          <h2>The problem</h2>
+          <p>Brokers and applicants pay fees on each mortgage case, such as valuation, admin and product fees, through Landbay’s platform. The way they paid was costing the business more every year, and it was about to stop working.</p>
+        </div>
+
+        <div class="grid-2" style="margin-top:36px">
+          <div class="tile tile--sand">
+            <h3>A hard deadline</h3>
+            <p>Acquired was phasing out the Hosted Payment Page that Landbay relied on. We had to migrate in time to avoid disrupting payments.</p>
+          </div>
+          <div class="tile tile--sand">
+            <h3>Card fees doubling</h3>
+            <p>Landbay paid £55k in card processing fees in 2024, and that was projected to rise to £112k in 2025.</p>
+          </div>
+          <div class="tile tile--sand">
+            <h3>Manual reconciliation</h3>
+            <p>The Finance team spent considerable time matching payments by hand, which slowed the back office down.</p>
+          </div>
+          <div class="tile tile--sand">
+            <h3>A clunky journey</h3>
+            <p>Paying wasn’t seamless, the platform wasn’t mobile-friendly, and there was no way to pay straight from a bank account.</p>
+          </div>
+        </div>
+
+        <p class="hmw"><small>The question I set out to answer</small>How might we move brokers to a cheaper way of paying, without making paying any harder for them?</p>
+      </div>
+    </section>
+
+    <!-- Goals -->
+    <section class="band band--sand">
+      <div class="container">
+        <h2>Goals</h2>
+        <div class="grid-2">
+          <div class="tile">
+            <h3>For the business</h3>
+            <ul class="checklist">
+              <li>Introduce Pay by Bank with NatWest as a lower-cost way to pay.</li>
+              <li>Cut payment processing costs while keeping reconciliation automated.</li>
+              <li>Move to Acquired’s new Hosted Checkout before the old page was retired.</li>
+            </ul>
+          </div>
+          <div class="tile">
+            <h3>For brokers and applicants</h3>
+            <ul class="checklist">
+              <li>Make paying intuitive and quick.</li>
+              <li>Make it easy to pay on any device, including mobile.</li>
+              <li>Keep a choice of how to pay.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Approach -->
+    <section class="band">
+      <div class="container">
+        <h2>My approach</h2>
+        <ol class="process">
+          <li><strong>Research</strong><span>Surveyed Landbay’s broker network about how they pay today and how they see Pay by Bank.</span></li>
+          <li><strong>Map</strong><span>Mapped the existing payment journey and designed the new flow with Pay by Bank built in.</span></li>
+          <li><strong>Sketch</strong><span>Created low-fidelity mobile wireframes and reviewed them early with stakeholders and brokers.</span></li>
+          <li><strong>Test</strong><span>Ran six remote usability sessions with brokers on a Figma prototype.</span></li>
+          <li><strong>Design</strong><span>Produced high-fidelity mobile designs within Landbay’s design system.</span></li>
+          <li><strong>Launch and measure</strong><span>Supported launch with emails and in-app guides, then tracked adoption.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Research -->
+    <section class="band band--sand">
+      <div class="container">
+        <div class="prose">
+          <h2>Research: would brokers switch?</h2>
+          <p>Before designing anything, I surveyed Landbay’s broker network to test the appeal of Pay by Bank. I asked how they pay today, what they knew and felt about Pay by Bank, whether they had concerns about security, speed or ease of use, and how willing they were to switch.</p>
+        </div>
+
+        <div class="grid-2" style="margin-top:36px">
+          <div class="tile insight">
+            <span class="stat">23%</span>
+            <p class="finding">had already used Pay by Bank. Many others, especially brokers aged 45 and over, knew about it but had never tried it.</p>
+            <p class="so"><b>What it meant</b>Adoption would need encouragement and reassurance, not just a new button.</p>
+          </div>
+          <div class="tile insight">
+            <span class="stat">41%</span>
+            <p class="finding">preferred to pay by credit or debit card, and 7% by bank transfer.</p>
+            <p class="so"><b>What it meant</b>Card payments had to stay available as a fallback.</p>
+          </div>
+          <div class="tile insight">
+            <span class="stat">Nearly all</span>
+            <p class="finding">brokers said having several ways to pay is very important.</p>
+            <p class="so"><b>What it meant</b>Offer a choice, but lead with Pay by Bank.</p>
+          </div>
+          <div class="tile insight">
+            <span class="stat">No major</span>
+            <p class="finding">security concerns were raised about paying by bank.</p>
+            <p class="so"><b>What it meant</b>We could promote Pay by Bank with confidence.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Challenges -->
+    <section class="band">
+      <div class="container">
+        <h2>Two challenges to solve</h2>
+        <div class="grid-2">
+          <div class="tile tile--sand">
+            <h3>1. A platform that wasn’t built for mobile</h3>
+            <p>Landbay’s platform wasn’t mobile-friendly, so I had to redesign the payment flow for small screens and carefully prioritise what people see and do first.</p>
+          </div>
+          <div class="tile tile--sand">
+            <h3>2. An unfamiliar way to pay</h3>
+            <p>Many of Landbay’s brokers are aged 45 and over. Plenty were unfamiliar with Pay by Bank and preferred the payment methods they already knew.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process: flows, wireframes, testing -->
+    <section class="band band--mist">
+      <div class="container">
+        <div class="prose">
+          <h2>From flows to a tested prototype</h2>
+          <h3>Mapping the journey</h3>
+          <p>I mapped the existing payment flow, then designed a new one with Pay by Bank built in, to make paying faster, clearer and more efficient.</p>
+        </div>
+
+        <figure class="figure">
+          <a class="zoom" href="/assets/img/obp-flow-as-is.png" target="_blank" rel="noopener"><img src="/assets/img/obp-flow-as-is.png" alt="Flow diagram of the old payment journey, with card and bank transfer as the only options" width="2000" height="739" loading="lazy"></a>
+          <figcaption class="note">Before: users could only pay by card or bank transfer, and a failed card payment sent them to a bank transfer screen.</figcaption>
+        </figure>
+        <figure class="figure">
+          <a class="zoom" href="/assets/img/obp-flow-to-be.png" target="_blank" rel="noopener"><img src="/assets/img/obp-flow-to-be.png" alt="Flow diagram of the new payment journey, where users choose Pay by Bank or card" width="2000" height="671" loading="lazy"></a>
+          <figcaption class="note">After: users choose Pay by Bank or card, and a failed payment brings them back to the main screen to try again.</figcaption>
+        </figure>
+
+        <div class="prose" style="margin-top:56px">
+          <h3>Low-fidelity wireframes and early feedback</h3>
+          <p>With the new flow agreed, I created low-fidelity mobile wireframes to test the structure and priorities early. I shared them with stakeholders and brokers for quick feedback, which helped me refine the flow before investing in detailed design.</p>
+        </div>
+        <figure class="figure">
+          <a class="zoom" href="/assets/img/obp-lofi.png" target="_blank" rel="noopener"><img src="/assets/img/obp-lofi.png" alt="Low-fidelity mobile wireframes for the payment flow and for portfolio cases" width="2000" height="697" loading="lazy"></a>
+        </figure>
+
+        <div class="prose" style="margin-top:56px">
+          <h3>Usability testing</h3>
+          <p>I then ran six remote usability sessions with brokers using a Figma prototype. Their feedback, together with stakeholder input, shaped the high-fidelity designs, which I built within Landbay’s design system.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key design decisions -->
+    <section class="band">
+      <div class="container">
+        <h2>Key design decisions</h2>
+
+        <div class="decision">
+          <div class="decision__head">
+            <div><span class="decision__num">01</span><h3>Lead with Pay by Bank, keep card as a fallback</h3></div>
+            <div>
+              <p>Brokers told us they value choice, but the business needed them on Pay by Bank. So choosing a bank is the main path, and paying by card is a quieter link at the bottom of the bank list: “I cannot find my bank. Pay by card.”</p>
+              <p>Nobody is blocked from paying, and the cheapest option is always the most visible one.</p>
+            </div>
+          </div>
+          <figure class="figure">
+            <a class="zoom" href="/assets/img/obp-card-flow.png" target="_blank" rel="noopener"><img src="/assets/img/obp-card-flow.png" alt="Four phone screens: the bank list with a pay-by-card link at the bottom, then billing details and card details" width="2000" height="1032" loading="lazy"></a>
+            <figcaption class="note">The card journey, reached from the bottom of the bank list.</figcaption>
+          </figure>
+        </div>
+
+        <div class="decision">
+          <div class="decision__head">
+            <div><span class="decision__num">02</span><h3>Show the banks brokers actually use</h3></div>
+            <div>
+              <p>The bank list opens with the 12 banks brokers use most, with search for everything else, so most people find their bank straight away instead of scrolling a long list.</p>
+              <p>The journey for a single case takes users from choosing the fee to choosing their bank, with the amount to pay always visible at the top.</p>
+            </div>
+          </div>
+          <figure class="figure">
+            <a class="zoom" href="/assets/img/obp-single-case.png" target="_blank" rel="noopener"><img src="/assets/img/obp-single-case.png" alt="Four phone screens: the case overview, selecting the valuation fee, the bank list, and NatWest selected" width="1605" height="802" loading="lazy"></a>
+            <figcaption class="note">Single case: select the fee, see the total, pick a bank and continue to payment.</figcaption>
+          </figure>
+        </div>
+
+        <div class="decision">
+          <div class="decision__head">
+            <div><span class="decision__num">03</span><h3>Pay for several cases at once</h3></div>
+            <div>
+              <p>Brokers and applicants can have more than one case with Landbay. “Add cases” shows all of them and lets people select all or just some, then settle everything in a single payment.</p>
+            </div>
+          </div>
+          <figure class="figure">
+            <a class="zoom" href="/assets/img/obp-multiple-cases.png" target="_blank" rel="noopener"><img src="/assets/img/obp-multiple-cases.png" alt="Five phone screens showing how to add cases, select them, choose fees and continue to one payment" width="2000" height="869" loading="lazy"></a>
+            <figcaption class="note">Multiple cases: add cases, pick the fees to pay and pay once.</figcaption>
+          </figure>
+        </div>
+
+        <div class="decision">
+          <div class="decision__head">
+            <div><span class="decision__num">04</span><h3>Make the outcome unmistakable</h3></div>
+            <div>
+              <p>Every payment ends on a clear screen. If it worked, users see what was paid and what happens next. If it failed, they see that the payment was declined and how to try again.</p>
+            </div>
+          </div>
+          <figure class="figure" style="max-width:520px">
+            <img src="/assets/img/obp-outcome.png" alt="Two phone screens: a failed payment message and a payment confirmation with a summary" width="805" height="802" loading="lazy">
+            <div class="captioned note"><span>Failed payment</span><span>Successful payment</span></div>
+          </figure>
+        </div>
+
+        <div class="decision decision--media-side">
+          <div class="decision__head">
+            <div><span class="decision__num">05</span><h3>Help people trust a new way to pay</h3></div>
+            <div>
+              <p>Because many brokers had never used Pay by Bank, good screens weren’t enough on their own. Before launch we emailed users to introduce it, and I prepared Pendo guides inside the Broker Portal to walk brokers through the new journey.</p>
+            </div>
+          </div>
+          <figure class="figure">
+            <img src="/assets/img/obp-pendo-guide.png" alt="In-app guide titled Pay by Bank with Landbay: Fast. Secure. Built for mobile." width="1000" height="1046" loading="lazy">
+            <figcaption class="note">The in-app guide brokers saw in the Broker Portal.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results -->
+    <section class="band band--blue">
+      <div class="container">
+        <div class="prose">
+          <h2>Results</h2>
+          <p>One month after launch, 58% of users chose Pay by Bank, and Landbay started saving on card fees straight away. The Finance team now processes fees 15% faster, with less manual reconciliation.</p>
+        </div>
+
+        <div class="compare" role="group" aria-label="Card fee costs before and after Pay by Bank">
+          <div><strong>£112k</strong><span>projected card fees for 2025</span></div>
+          <div class="arrow" aria-hidden="true">→</div>
+          <div><strong>~£2.5k</strong><span>estimated cost with full adoption of Pay by Bank</span></div>
+        </div>
+
+        <div class="prose">
+          <p>The next goal is over 90% adoption, to get the most out of the savings for the business.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next steps and reflection -->
+    <section class="band band--sand">
+      <div class="container">
+        <div class="prose">
+            <h2>What’s next</h2>
+            <ul class="checklist">
+              <li>Keep tracking Pay by Bank usage and gathering feedback to find improvements.</li>
+              <li>Explore Google Pay and Apple Pay, balancing cost against what users prefer.</li>
+              <li>Iterate on the mobile flow based on real-world use and accessibility feedback.</li>
+              <li>Add more in-app guidance for users less familiar with digital payments.</li>
+            </ul>
+          </div>
+      </div>
+    </section>
+
+    <!-- Project navigation -->
+    <section class="band band--tight">
+      <div class="container">
+        <nav class="project-nav" aria-label="More case studies">
+          <a href="/case-studies/"><small>Back to</small>All case studies</a>
+          <a class="next" href="/brokerportal/"><small>Next case study</small>Broker portal →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="copyright">&copy; Sibel Yildizel</p>
+    <div class="footer-contact">
+      <div>
+        <h2>Let's connect</h2>
+        <a href="mailto:sibel.yildizel@gmail.com">sibel.yildizel@gmail.com</a>
+      </div>
+      <div>
+        <h2>Find me on</h2>
+        <a class="social" href="https://www.linkedin.com/in/sibel-yildizel" aria-label="LinkedIn" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="4.6" cy="4.6" r="2.5"/><rect x="2.4" y="8.6" width="4.4" height="13"/><path d="M9.6 8.6h4.2v1.8c.6-1.1 2.1-2.2 4.3-2.2 4.4 0 5.3 2.9 5.3 6.6v6.8H19v-6c0-1.5 0-3.4-2.1-3.4s-2.4 1.6-2.4 3.3v6.1H9.6z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
