@@ -395,7 +395,6 @@ a { color: inherit; }
 .project {
   display: grid;
   grid-template-columns: 568px 1fr;
-  min-height: 437px;
   background: var(--white);
   box-shadow: var(--shadow);
   margin-bottom: 50px;
@@ -404,28 +403,34 @@ a { color: inherit; }
 
 .project-body {
   position: relative;
-  padding: 66px 70px 50px 37px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* equal space above and below the text, whatever the card height */
+  align-items: flex-start;
+  padding: 54px 70px 54px 48px;
 }
-.project-body::before {
+/* Blue bar beside the title and tagline, as tall as both */
+.project-head { position: relative; margin-bottom: 22px; }
+.project-head::before {
   content: "";
   position: absolute;
-  left: 0;
-  top: 70px;
-  width: 10px;
-  height: 50px;
+  left: -48px;
+  top: 0;
+  bottom: 0;
+  width: 6px;
   background: var(--blue);
 }
 .project h2 {
   margin: 0 0 10px;
   font-family: var(--font-display);
   font-weight: 600;
-  font-size: 21px;
+  font-size: 24px;
   color: var(--blue);
 }
 .project .tagline {
-  margin: 0 0 22px;
+  margin: 0;
   font-weight: 800;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.5;
 }
 .project p { margin: 0; font-size: 16px; line-height: 1.66; }
@@ -433,8 +438,9 @@ a { color: inherit; }
 .project .live-link a { color: var(--blue); }
 .project .btn { margin-top: 22px; }
 
-.project-media { overflow: hidden; }
-.project-media img { width: 100%; height: 100%; object-fit: cover; }
+/* The image fills its side without setting the card height, so the text sets it: 54px above and below */
+.project-media { position: relative; overflow: hidden; }
+.project-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 
 /* =========================================================
    Case study pages
@@ -575,7 +581,7 @@ a { color: inherit; }
   gap: 56px;
   align-items: center;
 }
-.cs-hero--split h1 { font-size: 58px; }
+.cs-hero--split h1 { font-size: 40px; }
 .cs-hero__media img { width: 100%; max-height: 500px; object-fit: cover; }
 
 /* Project snapshot */
@@ -1017,7 +1023,7 @@ figcaption.note {
   .project { grid-template-columns: 1fr; min-height: 0; }
   .project-media { order: -1; aspect-ratio: 4 / 3; }
   .project-body { padding: 36px 26px 40px 34px; }
-  .project-body::before { top: 38px; }
+  .project-head::before { left: -34px; }
 
   .cs-hero { padding: 56px 0 44px; }
   .cs-hero h1 { font-size: 40px; }
