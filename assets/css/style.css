@@ -178,6 +178,12 @@ a { color: inherit; }
   border-color: var(--ink);
   color: var(--ink);
 }
+/* Lists with a bold label at the start of each item (Borrower portal prototype section) */
+.cs .labelled strong { font-weight: 700; }
+.cs .labelled li + li { margin-top: 8px; }
+/* White button for blue sections (Borrower portal "Try the prototype") */
+.btn--light,
+.band--blue .btn--light { background: var(--white); border-color: var(--white); color: var(--blue); font-weight: 800; }
 
 /* =========================================================
    About (home)
@@ -937,9 +943,7 @@ figcaption.note {
   margin-bottom: 6px;
   font-weight: 800;
   font-size: 14px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--blue);
+  color: var(--blue); /* sentence case: "Step 1", "Done" (her request 2026-11-29) */
 }
 .flow__box b {
   display: block;
@@ -1128,6 +1132,10 @@ figcaption.note {
 .journey p + p { margin-top: 24px; } /* same paragraph spacing as the section intros */
 .journey--single { grid-template-columns: 1fr; max-width: 840px; } /* a numbered block without a card: text at the usual reading width */
 @media (max-width: 900px) { .journey { grid-template-columns: 1fr; gap: 32px; } }
+/* Three designs side by side, e.g. low-fi options and the high-fi result (Borrower portal "Design evolution"); stacked at 900px or less */
+.trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: start; }
+.trio .figure { margin: 0; }
+@media (max-width: 900px) { .trio { grid-template-columns: 1fr; gap: 32px; } }
 /* Desktop screens in a grid of three, two on smaller screens (Borrower portal registration) */
 .screens-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 @media (max-width: 900px) { .screens-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

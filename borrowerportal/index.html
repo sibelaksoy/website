@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap">
-  <link rel="stylesheet" href="/assets/css/style.css?v=03475ec1d9">
+  <link rel="stylesheet" href="/assets/css/style.css?v=88fe56006f">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -311,28 +311,41 @@
     <!-- Low-fi to high-fi -->
     <section class="band band--mist">
       <div class="container">
-        <h2>From low-fi to high-fi</h2>
         <div class="prose">
-          <p>The low-fi wireframes gave us a structure to argue about early. Three changes shaped the final design.</p>
+          <h2>Design evolution</h2>
+          <p class="section-sub">From wireframes to a clearer borrower experience</p>
+          <p>The low-fi wireframes helped establish the portal’s structure and identify opportunities to improve how borrowers access and manage their mortgage information. As I moved into high-fidelity design, I refined the layout, information hierarchy and interactions to make the experience more intuitive, particularly for borrowers managing multiple accounts.</p>
         </div>
 
         <div class="decision">
           <div class="decision__head">
-            <div><span class="decision__num">01</span><h3>A hub page became a straight path to your accounts</h3></div>
+            <div><span class="decision__num">01 — Dashboard</span><h3>Bringing mortgage accounts front and centre</h3></div>
             <div>
-              <p>The first dashboard was a hub of tiles that borrowers had to choose between before seeing anything useful. In high-fi, borrowers land straight on their mortgages, with portfolio totals at the top.</p>
-              <p>Landlords with many mortgages can search, and switch between active and redeemed accounts. Accounts in arrears come first and are clearly tagged; the rest are sorted by when their product ends.</p>
+              <p>I replaced the tile-based landing page with a consolidated mortgage overview, so borrowers could see their accounts as soon as they logged in.</p>
             </div>
           </div>
-          <div class="pair">
+          <div class="trio">
             <figure class="figure">
-              <span class="stage">Low-fi</span>
-              <img src="/assets/img/brw-lofi-dashboard.png" alt="Low-fi dashboard wireframe with portfolio totals and six navigation tiles such as My portfolio and Messages and documents" width="1000" height="767" loading="lazy" style="border:1px solid #e4e4e4">
+              <span class="stage">Low-fi · Option A</span>
+              <a class="zoom" href="/assets/img/brw-lofi-dashboard.png" target="_blank" rel="noopener"><img src="/assets/img/brw-lofi-dashboard.png" alt="Low-fi dashboard wireframe with portfolio totals and six navigation tiles such as My portfolio and Messages and documents" width="1000" height="767" loading="lazy" style="border:1px solid #e4e4e4"></a>
+            </figure>
+            <figure class="figure">
+              <span class="stage">Low-fi · Option B</span>
+              <a class="zoom" href="/assets/img/brw-lofi-accounts.png" target="_blank" rel="noopener"><img src="/assets/img/brw-lofi-accounts.png" alt="Low-fi accounts wireframe: an Active mortgages filter, search and sort, and a list of My mortgages showing account number, balance and property for each" width="1396" height="900" loading="lazy" style="border:1px solid #e4e4e4"></a>
             </figure>
             <figure class="figure shot">
               <span class="stage stage--hi">High-fi</span>
-              <img src="/assets/img/brw-accounts.jpg" alt="High-fi accounts page: Active and Redeemed tabs, search, portfolio totals and a list of mortgage cards, the first tagged In arrears" width="1280" height="817" loading="lazy">
+              <a class="zoom" href="/assets/img/brw-accounts.jpg" target="_blank" rel="noopener"><img src="/assets/img/brw-accounts.jpg" alt="High-fi accounts page: Active and Redeemed tabs, search, portfolio totals and a list of mortgage cards, the first tagged In arrears" width="1280" height="817" loading="lazy"></a>
             </figure>
+          </div>
+          <div class="prose" style="margin-top:44px">
+            <p class="flow-title">What changed</p>
+            <ul class="checklist labelled">
+              <li><strong>Direct access to mortgages</strong> — removed the intermediary hub of tiles and made the account overview the landing page.</li>
+              <li><strong>Portfolio-level visibility</strong> — introduced summary information to help borrowers understand their mortgages at a glance.</li>
+              <li><strong>Better account navigation</strong> — added search and active/redeemed account filtering for borrowers managing multiple mortgages.</li>
+              <li><strong>Prioritised account information</strong> — surfaced accounts in arrears and organised remaining accounts by product end date.</li>
+            </ul>
           </div>
         </div>
 
@@ -459,14 +472,17 @@
       <div class="container">
         <div class="prose">
           <h2>A prototype that behaves like the real thing</h2>
-          <p>Static click-throughs can’t show what happens when someone types the wrong code or forgets a password. So I built the portal as a coded prototype in Figma Make. In it, borrowers can:</p>
-          <ul>
-            <li>create an account, with rules checked as they type</li>
-            <li>log in with a passkey or a code by text, and reset a forgotten password</li>
-            <li>browse their accounts, open a summary and filter payments</li>
-            <li>select and download documents, and check their settings</li>
+          <p>Static prototypes can show how a screen looks, but they don’t capture how the experience responds to user input, errors or different scenarios. I used Figma Make to turn the Borrower Portal designs into a coded, interactive prototype.</p>
+          <p>Borrowers could:</p>
+          <ul class="labelled">
+            <li><strong>Register:</strong> Create an account with validation rules responding as they type.</li>
+            <li><strong>Sign in:</strong> Authenticate using a password, passkey or SMS verification code.</li>
+            <li><strong>Recover access:</strong> Reset a forgotten password and navigate verification steps.</li>
+            <li><strong>Explore their accounts:</strong> Browse mortgage accounts, view summaries and filter payment history.</li>
+            <li><strong>Manage their information:</strong> Access documents, download letters and explore account settings.</li>
           </ul>
-          <p>Because it runs like a real app, the prototype is what we test with borrowers, and engineers can see how each screen should behave, not just how it looks.</p>
+          <p>The prototype brought the experience beyond static screens, allowing us to test realistic journeys with borrowers and give engineers a clearer understanding of how the interface, interactions and states should behave.</p>
+          <p style="margin-top:32px"><a class="btn btn--light" href="https://knee-payer-46618095.figma.site" target="_blank" rel="noopener">Try the prototype</a></p>
         </div>
       </div>
     </section>
