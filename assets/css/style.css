@@ -623,6 +623,15 @@ a { color: inherit; }
   .snapshot { grid-template-columns: repeat(4, auto); justify-content: space-between; column-gap: 32px; }
   .snapshot > div { max-width: 220px; }
 }
+/* Five snapshot items (Broker portal): five columns on desktop */
+@media (min-width: 901px) {
+  .snapshot--5 { grid-template-columns: repeat(5, auto); }
+  .snapshot--5 > div { max-width: 180px; }
+}
+/* A long first item ("What I did"): a wider first column, so it takes fewer lines */
+@media (min-width: 901px) {
+  .snapshot--wide-first > div:first-child { max-width: 400px; }
+}
 
 /* Big impact numbers */
 .impact {
@@ -823,7 +832,7 @@ figcaption.note {
   text-decoration: none;
   font-family: var(--font-display);
   font-weight: 600;
-  font-size: 20px;
+  font-size: 17px;
   color: var(--blue);
 }
 .project-nav a:hover { text-decoration: underline; }
@@ -831,10 +840,8 @@ figcaption.note {
   display: block;
   margin-bottom: 4px;
   font-family: var(--font-body);
-  font-weight: 800;
+  font-weight: 600;
   font-size: 14px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: var(--ink);
 }
 .project-nav .next { text-align: right; }
