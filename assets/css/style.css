@@ -1133,7 +1133,7 @@ figcaption.note {
 .journey--single { grid-template-columns: 1fr; max-width: 840px; } /* a numbered block without a card: text at the usual reading width */
 @media (max-width: 900px) { .journey { grid-template-columns: 1fr; gap: 32px; } }
 /* Three designs side by side, e.g. low-fi options and the high-fi result (Borrower portal "Design evolution"); stacked at 900px or less */
-.trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: start; }
+.trio { display: grid; grid-template-columns: var(--trio-cols, repeat(3, minmax(0, 1fr))); gap: 32px; align-items: start; } /* --trio-cols: columns in proportion to each image's width/height, so all three are the same height */
 .trio .figure { margin: 0; }
 @media (max-width: 900px) { .trio { grid-template-columns: 1fr; gap: 32px; } }
 /* Desktop screens in a grid of three, two on smaller screens (Borrower portal registration) */

@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap">
-  <link rel="stylesheet" href="/assets/css/style.css?v=88fe56006f">
+  <link rel="stylesheet" href="/assets/css/style.css?v=4a16b4573e">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -313,7 +313,6 @@
       <div class="container">
         <div class="prose">
           <h2>Design evolution</h2>
-          <p class="section-sub">From wireframes to a clearer borrower experience</p>
           <p>The low-fi wireframes helped establish the portal’s structure and identify opportunities to improve how borrowers access and manage their mortgage information. As I moved into high-fidelity design, I refined the layout, information hierarchy and interactions to make the experience more intuitive, particularly for borrowers managing multiple accounts.</p>
         </div>
 
@@ -321,10 +320,10 @@
           <div class="decision__head">
             <div><span class="decision__num">01 — Dashboard</span><h3>Bringing mortgage accounts front and centre</h3></div>
             <div>
-              <p>I replaced the tile-based landing page with a consolidated mortgage overview, so borrowers could see their accounts as soon as they logged in.</p>
+              <p>I explored different dashboard layouts in low-fi, focusing on how borrowers could navigate the portal and access their mortgage information. Following team feedback, I reworked the landing page to make mortgage accounts the primary focus, reducing the reliance on navigation tiles and giving borrowers immediate visibility of their mortgages after login.</p>
             </div>
           </div>
-          <div class="trio">
+          <div class="trio" style="--trio-cols: minmax(0, 1.3038fr) minmax(0, 1.5511fr) minmax(0, 1.5667fr)">
             <figure class="figure">
               <span class="stage">Low-fi · Option A</span>
               <a class="zoom" href="/assets/img/brw-lofi-dashboard.png" target="_blank" rel="noopener"><img src="/assets/img/brw-lofi-dashboard.png" alt="Low-fi dashboard wireframe with portfolio totals and six navigation tiles such as My portfolio and Messages and documents" width="1000" height="767" loading="lazy" style="border:1px solid #e4e4e4"></a>
@@ -351,10 +350,10 @@
 
         <div class="decision">
           <div class="decision__head">
-            <div><span class="decision__num">02</span><h3>Eight menu items became three tabs</h3></div>
+            <div><span class="decision__num">02</span><h3>Simplifying account navigation</h3></div>
             <div>
-              <p>Inside an account, the low-fi had a side menu of eight sections. For the first release that became three tabs, Summary, Payments and Documents, which work the same way on a phone and on a desktop.</p>
-              <p>The summary answers the most common questions first: balance, monthly payment, payment date, arrears and fees. A tooltip on the payment date explains when a payment will leave the borrower’s account, one of the questions that would otherwise become a call.</p>
+              <p>The initial low-fi design included eight sections within the account side menu, making the experience feel more fragmented. After refining the structure, I grouped the core account information into three tabs: Summary, Payments and Documents, creating a simpler and more consistent way to navigate the account across desktop and mobile.</p>
+              <p>The Summary tab brings the most important mortgage information together, including the outstanding balance, monthly payment, payment date, arrears and fees. I also added contextual tooltips to clarify details such as when the next payment would be taken, helping borrowers understand their account without needing to contact support.</p>
             </div>
           </div>
           <div class="pair">
@@ -371,10 +370,10 @@
 
         <div class="decision">
           <div class="decision__head">
-            <div><span class="decision__num">03</span><h3>A bank-style table became plain language</h3></div>
+            <div><span class="decision__num">03</span><h3>Making payment history easier to scan</h3></div>
             <div>
-              <p>The low-fi transaction table used columns like “Out” and “In” that read like a bank statement. I explored two high-fi options: a list grouped by date that works at any width, and a classic table for wide screens.</p>
-              <p>Borrowers can filter by the past 3 months, 6 months, last year or a custom range, and payments received stand out in colour.</p>
+              <p>The initial wireframes presented transactions in a bank-style table, using labels such as “In” and “Out”. I explored alternative ways to present payment history, comparing a date-grouped list with a traditional table to find a format that was easier to read and worked across different screen sizes.</p>
+              <p>I also introduced date-range filters, allowing borrowers to view transactions from the past three or six months, the previous year or a custom period. Payments received are highlighted to help distinguish them from other account transactions.</p>
             </div>
           </div>
           <div class="pair">
@@ -398,10 +397,10 @@
 
         <div class="decision">
           <div class="decision__head">
-            <div><span class="decision__num">04</span><h3>Mobile first, down to 320px</h3></div>
+            <div><span class="decision__num">04</span><h3>Designing mobile-first, down to 320px</h3></div>
             <div>
-              <p>Brokers had told us the Broker Portal’s 9-inch minimum screen size got in their way. Borrowers check their mortgage on the go, so this time every screen started on a phone.</p>
-              <p>I set our own type rules from platform guidelines: 16px body text so phones never zoom into fields, tap targets of at least 44px, and contrast that meets WCAG 2.2.</p>
+              <p>Borrowers need to access their mortgage information wherever they are, so I approached the Borrower Portal with a mobile-first mindset. Rather than adapting a desktop layout afterwards, I started designing for smaller screens and worked up to desktop, ensuring the experience remained consistent across devices.</p>
+              <p>I set clear design rules for readability and accessibility, including a minimum 16px body text size, touch targets of at least 44px and colour contrast aligned with WCAG 2.2. I also designed and tested layouts down to 320px wide, ensuring the portal worked on smaller devices without requiring users to zoom.</p>
             </div>
           </div>
           <figure class="figure">
@@ -412,19 +411,19 @@
 
         <div class="decision">
           <div class="decision__head">
-            <div><span class="decision__num">05</span><h3>Account cards in the order people look</h3></div>
+            <div><span class="decision__num">05</span><h3>Prioritising information on mortgage cards</h3></div>
             <div>
-              <p>I ordered the details on each mortgage card by how people recognise and check a mortgage: the account number first, then the property, the people on the mortgage, the product and rate, the balance, and finally the next payment, the most time-sensitive detail.</p>
-              <p>On a phone the card keeps only what is needed to pick the right account: account number, balance and address.</p>
+              <p>I prioritised the information on each mortgage card based on what borrowers need to identify and compare their accounts. The desktop layout presents key details in a clear hierarchy, from the account number and property address to mortgage holders, product details, balance and next payment.</p>
+              <p>On mobile, I simplified the cards to show only the essential information needed to identify an account: the account number, balance and property address.</p>
             </div>
           </div>
         </div>
 
         <div class="decision">
           <div class="decision__head">
-            <div><span class="decision__num">06</span><h3>One layout, seven screen sizes</h3></div>
+            <div><span class="decision__num">06</span><h3>Designing across seven screen sizes</h3></div>
             <div>
-              <p>I designed each page at seven widths, from a 390px phone to a 1920px desktop, so engineers could see exactly how content moves and wraps rather than guessing between two breakpoints.</p>
+              <p>Rather than relying on a couple of fixed breakpoints, I designed the portal across seven screen widths, from 390px mobile screens to 1920px desktop. This allowed me to account for how content, layouts and components adapt at different sizes, giving developers a clearer reference when implementing the responsive experience.</p>
             </div>
           </div>
           <figure class="figure">
@@ -435,10 +434,10 @@
 
         <div class="decision">
           <div class="decision__head">
-            <div><span class="decision__num">07</span><h3>Honest about what can’t be changed online</h3></div>
+            <div><span class="decision__num">07</span><h3>Clear guidance where self-service has limits</h3></div>
             <div>
-              <p>In the first release, personal details are read only. Instead of hiding that, the settings page says so and gives the number to call. Borrowers can still change their password and manage their passkey themselves.</p>
-              <p>Documents show only the letters meant for the borrower who is logged in, and can be downloaded one at a time or together.</p>
+              <p>Not every account detail could be changed online in the first release. Rather than leaving borrowers unsure of what to do, I made these limitations explicit within the account settings, providing a clear contact route for changes to personal information.</p>
+              <p>Borrowers could still manage their password and passkeys independently. I also designed the Documents area so borrowers could access letters relevant to their account, select individual documents or download them together.</p>
             </div>
           </div>
           <div class="pair">
@@ -455,9 +454,10 @@
 
         <div class="decision decision--media-side">
           <div class="decision__head">
-            <div><span class="decision__num">08</span><h3>Navigation borrowers already know</h3></div>
+            <div><span class="decision__num">08</span><h3>Keeping navigation simple and familiar</h3></div>
             <div>
-              <p>The menu sits behind a burger icon at the top right, the pattern borrowers already know from their mobile banking apps. It holds only three things: My cases, Account settings and Help, with Sign out set apart at the bottom.</p>
+              <p>I kept secondary navigation tucked away behind a menu icon, allowing the main dashboard to remain focused on mortgage information. The menu brings together the key areas borrowers may need outside their mortgage accounts: My cases, Account settings and Help &amp; support, with Sign out separated at the bottom.</p>
+              <p>By keeping these options in one place, I avoided adding unnecessary navigation to the main experience while making account management and support easy to access.</p>
             </div>
           </div>
           <figure class="figure shot">
