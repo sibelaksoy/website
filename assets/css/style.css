@@ -894,12 +894,12 @@ figcaption.note {
 /* User flows, redrawn from Lucidchart */
 .flow-title {
   margin: 0 0 16px;
-  font-weight: 800;
-  font-size: 14px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
   color: var(--blue);
-}
+} /* sentence case, same type as the block subtitles, e.g. "Creating an account, one step at a time" (her request 2026-11-29) */
 .flow {
   display: flex;
   list-style: none;
@@ -1114,5 +1114,37 @@ figcaption.note {
 .band--blue .hmw small { color: var(--white); }
 /* Numbered card headings, e.g. "01." in blue (Borrower portal "The problem") */
 .tile__num { display: block; margin-bottom: 8px; color: var(--blue); } /* number on its own line above the card heading */
+/* Section title with a subtitle under it (Borrower portal "How I approached the design"):
+   8px from title to subtitle, then the usual 32px to the text */
+.cs h2:has(+ .section-sub) { margin-bottom: 8px; }
+.cs .section-sub { margin: 0 0 32px; font-family: var(--font-display); font-weight: 600; font-size: 19px; line-height: 1.35; }
+/* Journey block (Borrower portal "Mapping the borrower journeys"): title, then text on the
+   left and a "Key considerations" card on the right; stacked at 900px or less */
+.journey { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; align-items: start; margin-top: 44px; }
+.cs .journey__title { margin: 0 0 24px; font-size: 21px; } /* top of the left column, level with the top of the card */
+.cs .journey__title:has(+ .journey__sub) { margin-bottom: 8px; }
+.cs .journey p.journey__sub { margin: 0 0 24px; font-family: var(--font-display); font-weight: 600; font-size: 16px; line-height: 24px; color: var(--blue); } /* subtitle under a block title */
+.journey p { margin: 0; }
+.journey p + p { margin-top: 24px; } /* same paragraph spacing as the section intros */
+.journey--single { grid-template-columns: 1fr; max-width: 840px; } /* a numbered block without a card: text at the usual reading width */
+@media (max-width: 900px) { .journey { grid-template-columns: 1fr; gap: 32px; } }
+/* Desktop screens in a grid of three, two on smaller screens (Borrower portal registration) */
+.screens-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+@media (max-width: 900px) { .screens-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.cs .considerations h3 { margin: 0 0 16px; font-size: 21px; } /* same size as the block title beside it */
+.cs .considerations ul { margin: 0; }
+.cs .considerations strong { font-weight: 700; } /* bold labels, like the flow notes */
+/* Process steps numbered like those cards: "01" in blue Poppins 19px above the step title (Borrower portal "How I worked") */
+.process--num li::before {
+  content: counter(step, decimal-leading-zero);
+  display: block;
+  width: auto;
+  height: auto;
+  margin-bottom: 8px;
+  background: none;
+  color: var(--blue);
+  font-size: 19px;
+  line-height: 1.35;
+}
 /* Line breaks that only apply on desktop */
 @media (max-width: 900px) { .br-desktop { display: none; } }

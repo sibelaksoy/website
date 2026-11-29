@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap">
-  <link rel="stylesheet" href="/assets/css/style.css?v=0f93171d14">
+  <link rel="stylesheet" href="/assets/css/style.css?v=03475ec1d9">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -124,14 +124,18 @@
     <!-- Process -->
     <section class="band band--sand">
       <div class="container">
-        <h2>How I worked</h2>
-        <ol class="process">
-          <li><strong>Map</strong><span>Sketched everything borrowers might want on a shared FigJam board, then cut it down to a first release.</span></li>
-          <li><strong>Flow</strong><span>Mapped the registration, login and passkey journeys in Lucidchart, including every error and dead end.</span></li>
-          <li><strong>Wireframe</strong><span>Tested the structure in low-fi before any visual design.</span></li>
-          <li><strong>Design</strong><span>Designed every screen in Figma at seven widths, from a 390px phone to a 1920px desktop.</span></li>
-          <li><strong>Prototype</strong><span>Built a coded, clickable prototype in Figma Make that behaves like the real thing.</span></li>
-          <li><strong>Test</strong><span>Put the prototype in front of borrowers to check the journeys before launch.</span></li>
+        <div class="prose">
+          <h2>How I approached the design</h2>
+          <p class="section-sub">From discovery to the first design draft</p>
+          <p>I worked with Product Managers and developers to explore borrower needs, define the initial scope and understand technical and security constraints. Through journey mapping, design exploration and collaboration with the wider product team, I developed the first high-fidelity design draft and interactive prototype, ready to test with borrowers.</p>
+        </div>
+        <ol class="process process--num" style="margin-top:44px">
+          <li><strong>Explore borrower needs</strong><span>Mapped potential features and borrower needs in FigJam, exploring what borrowers would need to manage their mortgage accounts and prioritising functionality for the first release.</span></li>
+          <li><strong>Align on feasibility</strong><span>Worked with Product Managers and developers to understand requirements, technical constraints, authentication options and security considerations, helping shape the initial scope.</span></li>
+          <li><strong>Map user journeys</strong><span>Mapped registration, login and passkey journeys, including edge cases, verification steps and recovery scenarios, to align the proposed experience with technical and security requirements.</span></li>
+          <li><strong>Design the experience</strong><span>Translated the journeys into responsive high-fidelity designs in Figma, exploring layouts, content hierarchy and interactions across different screen sizes.</span></li>
+          <li><strong>Collaborate and refine the first draft</strong><span>Shared early design iterations in team show-and-tells, gathering feedback from Product Designers and Product Managers and incorporating it into the first design draft.</span></li>
+          <li><strong>Build an interactive prototype</strong><span>Used Figma Make to create a coded, interactive prototype of the proposed experience, bringing the key journeys to life and preparing the design for borrower testing.</span></li>
         </ol>
       </div>
     </section>
@@ -141,31 +145,166 @@
       <div class="container">
         <div class="prose">
           <h2>From a wishlist to a first release</h2>
-          <p>On the FigJam board we mapped a dozen areas, from account overviews to overpayments and further borrowing. To ship something useful quickly, we chose the few things borrowers ask about most, and left the rest for later releases.</p>
+          <p>Working closely with the Product Manager, we explored a range of features for the borrower portal, from account management to overpayments and further borrowing. Together, we prioritised the features that would deliver the most value to borrowers in the first release, while keeping additional functionality in mind for future iterations.</p>
         </div>
         <div class="scope" style="margin-top:36px">
           <div class="tile">
-            <h3>In the first release</h3>
+            <h3>First release</h3>
             <ul class="checklist">
-              <li>Create an account and log in securely</li>
-              <li>See all your mortgages, with portfolio totals</li>
-              <li>Account summary and mortgage details</li>
+              <li>Registration and login flow</li>
+              <li>Overview of all mortgage accounts</li>
+              <li>Mortgage account details and balances</li>
               <li>Payment history</li>
               <li>Letters and documents</li>
-              <li>Personal details</li>
+              <li>Account management</li>
             </ul>
           </div>
-          <div class="tile tile--sand">
-            <h3>Mapped for later</h3>
-            <ul>
-              <li>Manage your Direct Debit</li>
-              <li>Make an overpayment</li>
-              <li>Request a redemption figure</li>
+          <div class="tile">
+            <h3>Future iterations</h3>
+            <ul class="checklist">
+              <li>Manage Direct Debits</li>
+              <li>Make overpayments</li>
+              <li>Request redemption figures</li>
               <li>Apply for further borrowing</li>
-              <li>Get help with payments</li>
+              <li>Contact support</li>
             </ul>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- Journey mapping -->
+    <section class="band band--sand">
+      <div class="container">
+        <div class="prose">
+          <h2>Mapping the borrower journeys</h2>
+          <p>Before moving into high-fidelity design, I mapped the registration and login journeys to understand how borrowers would securely access their mortgage accounts. Working with Product Managers and developers, I explored authentication options, mapped key journeys and considered edge cases around verification, recovery and device access.</p>
+        </div>
+
+        <div class="journey journey--single">
+          <div>
+            <h3 class="journey__title">01 — Finding the right authentication approach</h3>
+            <p>We considered different ways borrowers could register and securely access their mortgage accounts, balancing ease of use, reliability and the security requirements of a mortgage servicing platform.</p>
+            <p>Having previously experienced email delivery issues with magic links in the Broker Portal, we took this into consideration when evaluating the approach for Borrower Portal.</p>
+            <p class="hmw" style="margin-top:32px"><small>Our preferred option</small>We settled on username and password authentication, verified through a one-time code sent by SMS, with passkeys explored as an optional way to make future sign-ins quicker.</p>
+          </div>
+        </div>
+
+        <div class="journey journey--single">
+          <div>
+            <h3 class="journey__title">02 — Registration flow</h3>
+            <p>The registration flow needed to be straightforward while ensuring borrowers could securely identify themselves before accessing their mortgage information. Borrowers enter their Mortgage Reference Number (MHR), create a username and password, and verify their mobile number using a One-Time Passcode (OTP).</p>
+            <p>I also mapped scenarios such as expired or incorrect codes, resending verification codes and borrowers whose registered mobile number was no longer accessible.</p>
+          </div>
+        </div>
+        <p class="flow-title" style="margin-top:44px">Lucidchart mapping</p>
+        <figure class="figure shot">
+          <a class="zoom" href="/assets/img/brw-flow-registration.png" target="_blank" rel="noopener"><img src="/assets/img/brw-flow-registration.png" alt="Registration flow in Lucidchart: entering the MHR, creating a username and password, choosing a mobile number and entering a one-time passcode, with paths for a missing number, a wrong code, resending a code and a locked account" width="2200" height="830" loading="lazy"></a>
+          <figcaption class="note">The registration flow, mapped in Lucidchart.</figcaption>
+        </figure>
+        <p class="flow-title" style="margin-top:44px">Create an account</p>
+        <ol class="flow">
+          <li><div class="flow__box"><b>Mortgage holder reference</b><span>Sent to borrowers by post, so only they have it</span></div></li>
+          <li><div class="flow__box"><b>Create a username</b><span>At least 6 characters, rules shown up front</span></div></li>
+          <li><div class="flow__box"><b>Create a password</b><span>Rules shown before typing, with a confirm field</span></div></li>
+          <li><div class="flow__box"><b>Choose a mobile</b><span>Only numbers already on file, partly hidden</span></div></li>
+          <li><div class="flow__box"><b>Enter the code</b><span>6 digits, filled in from the text message</span></div></li>
+          <li><div class="flow__box flow__box--end"><b>Account created</b><span>With a confirmation email</span></div></li>
+        </ol>
+        <ul class="flow-notes">
+          <li><b>Code not arrived?</b> Resend after 30 seconds, up to 5 codes in 10 minutes.</li>
+          <li><b>Code expired?</b> Codes last 5 minutes. After 3 wrong codes, borrowers are asked to contact us.</li>
+          <li><b>Number not listed?</b> A clear message tells borrowers to call, rather than leaving them stuck.</li>
+        </ul>
+        <p class="flow-title" style="margin-top:44px">Hi-fi mobile designs</p>
+        <figure class="figure">
+          <img src="/assets/img/brw-register.jpg" alt="Five phone screens for creating an account: mortgage holder reference, create username, create password, verify your mobile number, and enter verification code" width="2465" height="924" loading="lazy">
+          <figcaption class="note">Creating an account on a phone, one question per screen.</figcaption>
+        </figure>
+        <p class="flow-title" style="margin-top:44px">Hi-fi desktop designs</p>
+        <figure class="figure shot">
+          <div class="screens-3">
+            <a class="zoom" href="/assets/img/brw-reg-desktop-1-account.jpg" target="_blank" rel="noopener"><img src="/assets/img/brw-reg-desktop-1-account.jpg" alt="Desktop Create account screen with the mortgage holder reference filled in" width="1440" height="900" loading="lazy"></a>
+            <a class="zoom" href="/assets/img/brw-reg-desktop-2-username.jpg" target="_blank" rel="noopener"><img src="/assets/img/brw-reg-desktop-2-username.jpg" alt="Desktop Create username screen with a username filled in" width="1440" height="900" loading="lazy"></a>
+            <a class="zoom" href="/assets/img/brw-reg-desktop-3-password.jpg" target="_blank" rel="noopener"><img src="/assets/img/brw-reg-desktop-3-password.jpg" alt="Desktop Create password screen with the password entered and confirmed" width="1440" height="900" loading="lazy"></a>
+            <a class="zoom" href="/assets/img/brw-reg-desktop-4-mobile.jpg" target="_blank" rel="noopener"><img src="/assets/img/brw-reg-desktop-4-mobile.jpg" alt="Desktop Verify your mobile number screen with partly hidden numbers on file, one selected, and a note on what to do if a number is missing" width="1440" height="900" loading="lazy"></a>
+            <a class="zoom" href="/assets/img/brw-reg-desktop-5-code.jpg" target="_blank" rel="noopener"><img src="/assets/img/brw-reg-desktop-5-code.jpg" alt="Desktop Enter verification code screen with a six-digit code entered and a link to resend the code" width="1440" height="900" loading="lazy"></a>
+            <a class="zoom" href="/assets/img/brw-reg-desktop-6-code-error.jpg" target="_blank" rel="noopener"><img src="/assets/img/brw-reg-desktop-6-code-error.jpg" alt="Desktop Enter verification code screen showing the message that the code didn’t match" width="1440" height="900" loading="lazy"></a>
+          </div>
+          <figcaption class="note">Creating an account on desktop: the same five steps, and the message when a code doesn’t match.</figcaption>
+        </figure>
+
+        <div class="journey journey--single">
+          <div>
+            <h3 class="journey__title">03 — Login and account recovery</h3>
+            <p>For returning borrowers, I designed the login experience around username and password, with a clear route to reset forgotten passwords and alternative verification options. I mapped additional verification, password recovery, unsuccessful attempts, session timeouts and account lockout scenarios.</p>
+          </div>
+        </div>
+        <p class="flow-title" style="margin-top:44px">Lucidchart mapping</p>
+        <figure class="figure shot">
+          <a class="zoom" href="/assets/img/brw-flow-login.png" target="_blank" rel="noopener"><img src="/assets/img/brw-flow-login.png" alt="Login flow in Lucidchart: entering a username, choosing a passkey or a password, verifying with a code sent to a chosen mobile number, with paths for an unrecognised device, a wrong code and a forgotten password" width="1930" height="1410" loading="lazy"></a>
+          <figcaption class="note">The login and account recovery flow, mapped in Lucidchart.</figcaption>
+        </figure>
+        <p class="flow-title" style="margin-top:44px">Log in</p>
+        <ol class="flow">
+          <li><div class="flow__box"><b>Username and password</b><span>With a “Forgot password” route</span></div></li>
+          <li><div class="flow__box"><b>Choose how to verify</b><span>Passkey, or a code by text</span></div></li>
+          <li><div class="flow__box"><b>Enter the code</b><span>Or confirm with the passkey</span></div></li>
+          <li><div class="flow__box"><b>Offer a passkey</b><span>“Sign in faster and more securely”</span></div></li>
+          <li><div class="flow__box flow__box--end"><b>Your accounts</b><span>Straight to your mortgages</span></div></li>
+        </ol>
+        <ul class="flow-notes">
+          <li><b>Too many wrong passwords?</b> The account locks, and the screen gives the number to call.</li>
+          <li><b>Left signed in?</b> Borrowers are logged out automatically after 5 minutes on mobile and 30 on desktop.</li>
+          <li><b>New device?</b> Borrowers can set up a passkey on each device they use.</li>
+        </ul>
+        <p class="flow-title" style="margin-top:44px">Hi-fi desktop designs</p>
+        <div class="pair">
+          <figure class="figure shot">
+            <img src="/assets/img/brw-login.jpg" alt="Desktop login screen with username and password fields, and links to create an account or reset a password" width="1680" height="1050" loading="lazy">
+            <figcaption class="note">Log in, with account creation and password reset one click away.</figcaption>
+          </figure>
+          <figure class="figure shot">
+            <img src="/assets/img/brw-passkey.jpg" alt="Passkey screen: Sign in faster and more securely, with Create passkey and Create passkey later buttons" width="1680" height="1050" loading="lazy">
+            <figcaption class="note">Offering a passkey, with an easy way to say “later”.</figcaption>
+          </figure>
+        </div>
+
+        <div class="journey journey--single">
+          <div>
+            <h3 class="journey__title">04 — Exploring passkeys</h3>
+            <p>Alongside the standard login journey, I explored passkeys as an alternative way for borrowers to authenticate. The experience introduced passkeys without making them mandatory, allowing borrowers to set one up for quicker future access while keeping the existing login journey available.</p>
+            <p>I also mapped how passkeys could work across devices, including what borrowers would experience when accessing the portal from a device without an existing passkey.</p>
+          </div>
+        </div>
+        <p class="flow-title" style="margin-top:44px">Lucidchart mapping</p>
+        <figure class="figure shot">
+          <a class="zoom" href="/assets/img/brw-flow-passkey.png" target="_blank" rel="noopener"><img src="/assets/img/brw-flow-passkey.png" alt="Passkey flow in Lucidchart: on their second login, borrowers choose whether to create a passkey; if they do, they complete the passkey flow and a passkey is created for the current device, otherwise they go straight to the borrower portal" width="2280" height="545" loading="lazy"></a>
+          <figcaption class="note">The passkey flow, mapped in Lucidchart.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Wider portal mapping -->
+    <section class="band">
+      <div class="container">
+        <div class="prose">
+          <h2>Mapping the wider borrower portal</h2>
+          <p>With the registration and login flow defined, I turned my attention to the wider borrower portal experience. I explored how borrowers would navigate their mortgage accounts, access important information and manage their accounts without needing to contact Landbay.</p>
+          <p>I mapped the key areas of the portal and considered how information and functionality should be organised to make the experience straightforward and easy to navigate.</p>
+        </div>
+
+        <div class="journey journey--single">
+          <div>
+            <h3 class="journey__title">01 — Exploring the portal structure</h3>
+            <p>I used FigJam to explore the portal’s structure and how the different areas would connect. This helped me visualise the experience beyond individual screens, considering what borrowers would need to see first, where they could find key information and how they would move between different account-related tasks.</p>
+          </div>
+        </div>
+        <p class="flow-title" style="margin-top:44px">FigJam ideation</p>
+        <figure class="figure shot">
+          <a class="zoom" href="/assets/img/brw-figjam-structure.png" target="_blank" rel="noopener"><img src="/assets/img/brw-figjam-structure.png" alt="FigJam ideation board: low-fi screens for the portal home, accounts, account details, payments, documents and settings, connected by arrows to show how the areas link, with sticky notes" width="2625" height="679" loading="lazy"></a>
+          <figcaption class="note">Exploring the portal structure in FigJam.</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -235,61 +374,6 @@
               <img src="/assets/img/brw-pay-table.jpg" alt="Transactions as a table with date, description, charges, payments and balance columns" width="1440" height="1024" loading="lazy">
             </figure>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Flows -->
-    <section class="band band--sand">
-      <div class="container">
-        <div class="prose">
-          <h2>Registration and login</h2>
-          <p>Logging in is the first thing every borrower does, and the place most likely to go wrong. We compared six ways to register and log in. Magic links had caused email delivery problems in the Broker Portal, so we chose a username and password, confirmed by a code sent by text, with passkeys offered for faster sign-in.</p>
-          <p>We mapped every journey in Lucidchart, including the error states. These are the main paths.</p>
-        </div>
-
-        <p class="flow-title" style="margin-top:40px">Create an account</p>
-        <ol class="flow">
-          <li><div class="flow__box"><b>Mortgage holder reference</b><span>Sent to borrowers by post, so only they have it</span></div></li>
-          <li><div class="flow__box"><b>Create a username</b><span>At least 6 characters, rules shown up front</span></div></li>
-          <li><div class="flow__box"><b>Create a password</b><span>Rules shown before typing, with a confirm field</span></div></li>
-          <li><div class="flow__box"><b>Choose a mobile</b><span>Only numbers already on file, partly hidden</span></div></li>
-          <li><div class="flow__box"><b>Enter the code</b><span>6 digits, filled in from the text message</span></div></li>
-          <li><div class="flow__box flow__box--end"><b>Account created</b><span>With a confirmation email</span></div></li>
-        </ol>
-        <ul class="flow-notes">
-          <li><b>Code not arrived?</b> Resend after 30 seconds, up to 5 codes in 10 minutes.</li>
-          <li><b>Code expired?</b> Codes last 5 minutes. After 3 wrong codes, borrowers are asked to contact us.</li>
-          <li><b>Number not listed?</b> A clear message tells borrowers to call, rather than leaving them stuck.</li>
-        </ul>
-
-        <p class="flow-title">Log in</p>
-        <ol class="flow">
-          <li><div class="flow__box"><b>Username and password</b><span>With a “Forgot password” route</span></div></li>
-          <li><div class="flow__box"><b>Choose how to verify</b><span>Passkey, or a code by text</span></div></li>
-          <li><div class="flow__box"><b>Enter the code</b><span>Or confirm with the passkey</span></div></li>
-          <li><div class="flow__box"><b>Offer a passkey</b><span>“Sign in faster and more securely”</span></div></li>
-          <li><div class="flow__box flow__box--end"><b>Your accounts</b><span>Straight to your mortgages</span></div></li>
-        </ol>
-        <ul class="flow-notes">
-          <li><b>Too many wrong passwords?</b> The account locks, and the screen gives the number to call.</li>
-          <li><b>Left signed in?</b> Borrowers are logged out automatically after 5 minutes on mobile and 30 on desktop.</li>
-          <li><b>New device?</b> Borrowers can set up a passkey on each device they use.</li>
-        </ul>
-
-        <figure class="figure">
-          <img src="/assets/img/brw-register.jpg" alt="Five phone screens for creating an account: mortgage holder reference, create username, create password, verify your mobile number, and enter verification code" width="2465" height="924" loading="lazy">
-          <figcaption class="note">Creating an account on a phone, one question per screen.</figcaption>
-        </figure>
-        <div class="pair">
-          <figure class="figure shot">
-            <img src="/assets/img/brw-login.jpg" alt="Desktop login screen with username and password fields, and links to create an account or reset a password" width="1680" height="1050" loading="lazy">
-            <figcaption class="note">Log in, with account creation and password reset one click away.</figcaption>
-          </figure>
-          <figure class="figure shot">
-            <img src="/assets/img/brw-passkey.jpg" alt="Passkey screen: Sign in faster and more securely, with Create passkey and Create passkey later buttons" width="1680" height="1050" loading="lazy">
-            <figcaption class="note">Offering a passkey, with an easy way to say “later”.</figcaption>
-          </figure>
         </div>
       </div>
     </section>
