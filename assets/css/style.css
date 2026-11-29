@@ -481,7 +481,7 @@ a { color: inherit; }
   .cs .band, .cs .band--tight { padding: 56px 0; }
 }
 .cs .band .container > :last-child,
-.cs .band .container > :last-child > :last-child,
+.cs .band .container > :last-child > :last-child:not(small),
 .cs .band .container > .pair:last-child > .figure,
 .cs .band .container > :last-child > .pair:last-child > .figure { margin-bottom: 0; }
 
@@ -489,7 +489,7 @@ a { color: inherit; }
 .prose--wide { max-width: 890px; }
 
 .cs h2 {
-  margin: 0 0 30px;
+  margin: 0 0 32px;
   font-family: var(--font-display);
   font-weight: 600;
   font-size: 32px;
@@ -643,7 +643,7 @@ a { color: inherit; }
 .tile {
   background: var(--white);
   box-shadow: var(--shadow);
-  padding: 30px 32px;
+  padding: 32px;
 }
 .tile--sand { background: var(--sand); box-shadow: none; }
 .cs .tile h3 { margin: 0 0 10px; font-size: 19px; }
@@ -654,10 +654,10 @@ a { color: inherit; }
   position: relative;
   margin: 56px 0 0;
   padding: 4px 0 4px 34px;
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-size: 26px;
-  line-height: 1.35;
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
 }
 .hmw::before {
   content: "";
@@ -671,12 +671,10 @@ a { color: inherit; }
 .cs .hmw { margin: 56px 0 0; }
 .hmw small {
   display: block;
-  margin-bottom: 8px;
-  font-family: var(--font-body);
-  font-weight: 800;
-  font-size: 14px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  margin-bottom: 10px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 19px;
   color: var(--blue);
 }
 
@@ -1068,7 +1066,6 @@ figcaption.note {
   .impact { grid-template-columns: 1fr; gap: 30px; }
   .impact strong { font-size: 46px; }
   .grid-2 { grid-template-columns: 1fr; }
-  .hmw { font-size: 21px; }
   .process { grid-template-columns: 1fr 1fr; }
   .decision__head { grid-template-columns: 1fr; gap: 14px; }
   .decision--media-side { grid-template-columns: 1fr; gap: 28px; }
@@ -1109,3 +1106,13 @@ figcaption.note {
 .cs .impact span,
 .cs-hero .live-links { font-size: 16px; line-height: 26px; }
 .cs .process strong { line-height: 1.5; } /* step titles keep their own line height */
+/* Case studies: body text lines of about 18-20 words (measured 18.3-19.3 on average at 840px) */
+.cs .prose { max-width: 840px; }
+/* Content inside blue sections stays readable (e.g. Borrower portal "The problem") */
+.band--blue .tile { color: var(--ink); }
+.band--blue .hmw::before { background: var(--white); }
+.band--blue .hmw small { color: var(--white); }
+/* Numbered card headings, e.g. "01." in blue (Borrower portal "The problem") */
+.tile__num { display: block; margin-bottom: 8px; color: var(--blue); } /* number on its own line above the card heading */
+/* Line breaks that only apply on desktop */
+@media (max-width: 900px) { .br-desktop { display: none; } }
