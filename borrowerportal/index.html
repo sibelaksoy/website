@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap">
-  <link rel="stylesheet" href="/assets/css/style.css?v=17106b4f75">
+  <link rel="stylesheet" href="/assets/css/style.css?v=750cf1d76e">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -39,8 +39,8 @@
         <div>
           <h1>Borrower portal</h1>
           <p class="subtitle">A simpler way for landlords to manage their mortgages</p>
-          <p class="lead">When Landbay brought mortgage servicing in-house, borrowers had no online access to their mortgage accounts. Everyday questions about balances, payments or documents meant contacting the servicing team.</p>
-          <p class="lead" style="margin-top:18px">I designed the Borrower Portal from the initial exploration and user flows through to high-fidelity responsive designs across seven screen sizes. I also built an interactive prototype in Figma Make to bring key journeys to life and support usability testing with borrowers.</p>
+          <p class="lead">When Landbay brought mortgage servicing in-house, landlords had no online access to their mortgage accounts. Routine enquiries about balances, payments and documents had to be handled by the servicing team.</p>
+          <p class="lead" style="margin-top:18px">I designed Landbay’s Borrower Portal from the ground up, translating complex mortgage servicing requirements into a mobile-first self-service experience. I worked with product managers and engineers to define the first release, design secure account access and build an interactive prototype for borrower testing.</p>
         </div>
         <div class="cs-hero__media">
           <img src="/assets/img/thumb-borrower-portal.jpg" alt="The Borrower Portal accounts page on a laptop and on a phone, on a yellow background" width="1000" height="1000">
@@ -52,9 +52,9 @@
     <section class="band band--sand band--tight" aria-label="Project snapshot">
       <div class="container">
         <dl class="snapshot">
-          <div><dt>My role</dt><dd>End-to-end UX/UI design, user flows, wireframes, responsive UI and interactive prototyping in Figma Make.</dd></div>
+          <div><dt>My role</dt><dd>End-to-end product design, feature prioritisation, authentication journeys, responsive UX/UI, interactive prototyping in Figma Make and user testing.</dd></div>
           <div><dt>Users</dt><dd>Buy-to-let landlords with one or multiple Landbay mortgage accounts.</dd></div>
-          <div><dt>Platform</dt><dd>Mobile-first responsive web portal, designed to work from 320px and up.</dd></div>
+          <div><dt>Platform</dt><dd>Mobile-first responsive web portal: seven reference layouts from 390px to 1920px, checked down to 320px.</dd></div>
           <div><dt>Status</dt><dd>In development, with borrower usability testing underway.</dd></div>
         </dl>
       </div>
@@ -65,45 +65,39 @@
       <div class="container">
         <div class="prose">
           <h2>The problem</h2>
-          <p>When Landbay brought mortgage servicing in-house, borrowers had no digital way to access their mortgage information. They relied on the servicing team to answer routine questions about their balances, payments, account details and correspondence.</p>
-          <p>For landlords managing multiple mortgages, this meant limited visibility across their accounts and no convenient way to access important information independently. Landbay needed a secure, accessible self-service experience that gave borrowers greater control over their mortgage accounts while reducing reliance on the servicing team.</p>
+          <p>Borrowers had no digital way to see their mortgage information, so every question about balances, payments, account details or letters went to the servicing team. Landlords with several mortgages had no single view of their accounts.</p>
+          <p>The business objective was to reduce routine servicing enquiries and support a growing mortgage portfolio without a proportional increase in manual servicing workload.</p>
         </div>
 
         <div class="grid-2" style="margin-top:44px">
           <div class="tile tile--sand">
             <h3><span class="tile__num">01</span>Limited account visibility</h3>
-            <p>Borrowers had no central place to view their mortgage accounts, balances, payment information or mortgage details.</p>
+            <p>No single place to see mortgage accounts, balances, payments or mortgage details.</p>
           </div>
           <div class="tile tile--sand">
             <h3><span class="tile__num">02</span>Dependence on servicing</h3>
-            <p>Routine enquiries about payments, balances and account information required borrowers to contact the servicing team.</p>
+            <p>Every routine question about a payment or balance meant contacting the servicing team.</p>
           </div>
           <div class="tile tile--sand">
             <h3><span class="tile__num">03</span>Scattered communications</h3>
-            <p>Borrowers lacked a central digital place to review mortgage correspondence and access important account documents.</p>
+            <p>No digital place to review letters and account documents.</p>
           </div>
           <div class="tile tile--sand">
             <h3><span class="tile__num">04</span>Secure access needed</h3>
-            <p>Accessing sensitive financial information required a secure, straightforward experience for logging in, managing credentials and protecting account sessions.</p>
+            <p>Sensitive financial information needed secure, straightforward sign-in, credential management and session protection.</p>
           </div>
         </div>
-
-        <p class="hmw"><small>The design challenge</small>How might we give borrowers access to their key mortgage information independently, while reducing reliance<br class="br-desktop"> on the servicing team and supporting scalable digital servicing?</p>
       </div>
     </section>
 
     <!-- Goals -->
     <section class="band band--mist">
       <div class="container">
-        <div class="prose">
-          <h2>Goals</h2>
-          <p>The goal was to give borrowers greater control over their mortgages through a secure, accessible self-service portal, while reducing reliance on the servicing team.</p>
-        </div>
-
-        <div class="grid-2" style="margin-top:44px">
+        <h2>Goals</h2>
+        <div class="grid-2">
           <div class="tile">
             <h3><span class="tile__num">01</span>Self-service</h3>
-            <p>Give borrowers independent access to their mortgage information without needing to contact Landbay.</p>
+            <p>Let borrowers find their mortgage information without contacting Landbay.</p>
           </div>
           <div class="tile">
             <h3><span class="tile__num">02</span>Account clarity</h3>
@@ -126,16 +120,14 @@
       <div class="container">
         <div class="prose">
           <h2>How I approached the design</h2>
-          <p class="section-sub">From discovery to the first design draft</p>
-          <p>I worked with Product Managers and developers to explore borrower needs, define the initial scope and understand technical and security constraints. Through journey mapping, design exploration and collaboration with the wider product team, I developed the first high-fidelity design draft and interactive prototype, ready to test with borrowers.</p>
+          <p>I worked closely with Product Managers, engineers and the servicing team to define the first release and understand where borrowers needed the most support. By reviewing common enquiries and using servicing data to identify recurring issues and complaints, I could better understand what borrowers struggled with and what the portal needed to address.</p>
+          <p>I used these insights to prioritise features for the first release, map key journeys and work with engineers to understand technical constraints early in the process. From there, I developed the high-fidelity designs and an interactive prototype to bring the experience to life.</p>
         </div>
-        <ol class="process process--num" style="margin-top:44px">
-          <li><strong>Explore borrower needs</strong><span>Mapped potential features and borrower needs in FigJam, exploring what borrowers would need to manage their mortgage accounts and prioritising functionality for the first release.</span></li>
-          <li><strong>Align on feasibility</strong><span>Worked with Product Managers and developers to understand requirements, technical constraints, authentication options and security considerations, helping shape the initial scope.</span></li>
-          <li><strong>Map user journeys</strong><span>Mapped registration, login and passkey journeys, including edge cases, verification steps and recovery scenarios, to align the proposed experience with technical and security requirements.</span></li>
-          <li><strong>Design the experience</strong><span>Translated the journeys into responsive high-fidelity designs in Figma, exploring layouts, content hierarchy and interactions across different screen sizes.</span></li>
-          <li><strong>Collaborate and refine the first draft</strong><span>Shared early design iterations in team show-and-tells, gathering feedback from Product Designers and Product Managers and incorporating it into the first design draft.</span></li>
-          <li><strong>Build an interactive prototype</strong><span>Used Figma Make to create a coded, interactive prototype of the proposed experience, bringing the key journeys to life and preparing the design for borrower testing.</span></li>
+        <ol class="process process--num process--2" style="margin-top:44px">
+          <li><strong>Prioritise the first release</strong><span>Mapped potential features in FigJam and worked with the Product Manager to decide what borrowers needed first.</span></li>
+          <li><strong>Shape secure access</strong><span>Worked through authentication options, security requirements and technical constraints with product managers and engineers, then mapped registration, login and recovery, including edge cases.</span></li>
+          <li><strong>Design mobile-first</strong><span>Designed for small screens first, refined the designs through team show-and-tells, and created seven reference layouts for engineers.</span></li>
+          <li><strong>Prototype for testing</strong><span>Built an interactive prototype in Figma Make to test borrower journeys and error states, and to give engineers a working reference.</span></li>
         </ol>
       </div>
     </section>
@@ -145,7 +137,7 @@
       <div class="container">
         <div class="prose">
           <h2>From a wishlist to a first release</h2>
-          <p>Working closely with the Product Manager, we explored a range of features for the borrower portal, from account management to overpayments and further borrowing. Together, we prioritised the features that would deliver the most value to borrowers in the first release, while keeping additional functionality in mind for future iterations.</p>
+          <p>With the Product Manager, I mapped a wishlist of features, from account management to overpayments and further borrowing. For the first release, we prioritised giving borrowers access to their existing mortgage information. More complex transactional features, such as overpayments and further borrowing, were deferred to later releases.</p>
         </div>
         <div class="scope" style="margin-top:36px">
           <div class="tile">
@@ -157,6 +149,7 @@
               <li>Payment history</li>
               <li>Letters and documents</li>
               <li>Account management</li>
+              <li>Help and contact details</li>
             </ul>
           </div>
           <div class="tile">
@@ -166,7 +159,7 @@
               <li>Make overpayments</li>
               <li>Request redemption figures</li>
               <li>Apply for further borrowing</li>
-              <li>Contact support</li>
+              <li>Message support from the portal</li>
             </ul>
           </div>
         </div>
@@ -178,33 +171,33 @@
       <div class="container">
         <div class="prose">
           <h2>Mapping the borrower journeys</h2>
-          <p>Before moving into high-fidelity design, I mapped the registration and login journeys to understand how borrowers would securely access their mortgage accounts. Working with Product Managers and developers, I explored authentication options, mapped key journeys and considered edge cases around verification, recovery and device access.</p>
+          <p>Before high-fidelity design, I worked with product managers and engineers to decide how borrowers would register and sign in securely, and mapped the edge cases around verification, recovery and new devices.</p>
         </div>
 
         <div class="journey journey--single">
           <div>
             <h3 class="journey__title">01 — Finding the right authentication approach</h3>
-            <p>We considered different ways borrowers could register and securely access their mortgage accounts, balancing ease of use, reliability and the security requirements of a mortgage servicing platform.</p>
-            <p>Having previously experienced email delivery issues with magic links in the Broker Portal, we took this into consideration when evaluating the approach for Borrower Portal.</p>
-            <p class="hmw" style="margin-top:32px"><small>Our preferred option</small>We settled on username and password authentication, verified through a one-time code sent by SMS, with passkeys explored as an optional way to make future sign-ins quicker.</p>
+            <p>Sign-in had to balance ease of use, reliability and the security a mortgage servicing platform needs. Email delivery issues with magic links in the Broker Portal had highlighted the risks of relying on email-based authentication, and we used this learning to shape the Borrower Portal’s approach.</p>
+            <p class="hmw" style="margin-top:32px"><small>Our preferred option</small>Username and password, verified by a one-time code sent by SMS, with passkeys offered from the second <span style="white-space:nowrap">sign-in</span> as an optional, quicker alternative.</p>
           </div>
         </div>
 
         <div class="journey journey--single">
           <div>
             <h3 class="journey__title">02 — Registration flow</h3>
-            <p>The registration flow needed to be straightforward while ensuring borrowers could securely identify themselves before accessing their mortgage information. Borrowers enter their Mortgage Reference Number (MHR), create a username and password, and verify their mobile number using a One-Time Passcode (OTP).</p>
-            <p>I also mapped scenarios such as expired or incorrect codes, resending verification codes and borrowers whose registered mobile number was no longer accessible.</p>
+            <p>Borrowers prove who they are with their mortgage holder reference (MHR), create a username and password, and verify their mobile number with a One-Time Passcode (OTP). I also mapped expired and incorrect codes, resending codes, and borrowers who can no longer access their registered mobile number.</p>
           </div>
         </div>
-        <p class="flow-title" style="margin-top:44px">Lucidchart mapping</p>
+        <details class="more">
+          <summary>See the full registration flow (Lucidchart)</summary>
         <figure class="figure shot">
           <a class="zoom" href="/assets/img/brw-flow-registration.png" target="_blank" rel="noopener"><img src="/assets/img/brw-flow-registration.png" alt="Registration flow in Lucidchart: entering the MHR, creating a username and password, choosing a mobile number and entering a one-time passcode, with paths for a missing number, a wrong code, resending a code and a locked account" width="2200" height="830" loading="lazy"></a>
           <figcaption class="note">The registration flow, mapped in Lucidchart.</figcaption>
         </figure>
+        </details>
         <p class="flow-title" style="margin-top:44px">Create an account</p>
         <ol class="flow">
-          <li><div class="flow__box"><b>Mortgage holder reference</b><span>Sent to borrowers by post, so only they have it</span></div></li>
+          <li><div class="flow__box"><b>Mortgage holder reference</b><span>Provided to borrowers in their mortgage correspondence</span></div></li>
           <li><div class="flow__box"><b>Create a username</b><span>At least 6 characters, rules shown up front</span></div></li>
           <li><div class="flow__box"><b>Create a password</b><span>Rules shown before typing, with a confirm field</span></div></li>
           <li><div class="flow__box"><b>Choose a mobile</b><span>Only numbers already on file, partly hidden</span></div></li>
@@ -237,20 +230,22 @@
         <div class="journey journey--single">
           <div>
             <h3 class="journey__title">03 — Login and account recovery</h3>
-            <p>For returning borrowers, I designed the login experience around username and password, with a clear route to reset forgotten passwords and alternative verification options. I mapped additional verification, password recovery, unsuccessful attempts, session timeouts and account lockout scenarios.</p>
+            <p>Returning borrowers sign in with their username and password, then verify with a code sent by SMS or, once they have set one up, a passkey. I mapped password recovery, wrong codes, unrecognised devices, session timeouts and account lockout.</p>
           </div>
         </div>
-        <p class="flow-title" style="margin-top:44px">Lucidchart mapping</p>
+        <details class="more">
+          <summary>See the login flow (Lucidchart)</summary>
         <figure class="figure shot">
           <a class="zoom" href="/assets/img/brw-flow-login.png" target="_blank" rel="noopener"><img src="/assets/img/brw-flow-login.png" alt="Login flow in Lucidchart: entering a username, choosing a passkey or a password, verifying with a code sent to a chosen mobile number, with paths for an unrecognised device, a wrong code and a forgotten password" width="1930" height="1410" loading="lazy"></a>
-          <figcaption class="note">The login and account recovery flow, mapped in Lucidchart.</figcaption>
+          <figcaption class="note">An earlier iteration of the login and recovery flow, where borrowers chose a passkey or password after entering their username. The agreed journey is shown below.</figcaption>
         </figure>
+        </details>
         <p class="flow-title" style="margin-top:44px">Log in</p>
         <ol class="flow">
           <li><div class="flow__box"><b>Username and password</b><span>With a “Forgot password” route</span></div></li>
           <li><div class="flow__box"><b>Choose how to verify</b><span>Passkey, or a code by text</span></div></li>
           <li><div class="flow__box"><b>Enter the code</b><span>Or confirm with the passkey</span></div></li>
-          <li><div class="flow__box"><b>Offer a passkey</b><span>“Sign in faster and more securely”</span></div></li>
+          <li><div class="flow__box"><b>Offer a passkey</b><span>From the second <span style="white-space:nowrap">sign-in</span>, with “Later” always available</span></div></li>
           <li><div class="flow__box flow__box--end"><b>Your accounts</b><span>Straight to your mortgages</span></div></li>
         </ol>
         <ul class="flow-notes">
@@ -273,15 +268,16 @@
         <div class="journey journey--single">
           <div>
             <h3 class="journey__title">04 — Exploring passkeys</h3>
-            <p>Alongside the standard login journey, I explored passkeys as an alternative way for borrowers to authenticate. The experience introduced passkeys without making them mandatory, allowing borrowers to set one up for quicker future access while keeping the existing login journey available.</p>
-            <p>I also mapped how passkeys could work across devices, including what borrowers would experience when accessing the portal from a device without an existing passkey.</p>
+            <p>Passkeys are offered from the second sign-in as an optional, quicker way to verify, without replacing the password journey. I also mapped what borrowers see on a device that doesn’t have a passkey yet.</p>
           </div>
         </div>
-        <p class="flow-title" style="margin-top:44px">Lucidchart mapping</p>
+        <details class="more">
+          <summary>See the passkey flow (Lucidchart)</summary>
         <figure class="figure shot">
           <a class="zoom" href="/assets/img/brw-flow-passkey.png" target="_blank" rel="noopener"><img src="/assets/img/brw-flow-passkey.png" alt="Passkey flow in Lucidchart: on their second login, borrowers choose whether to create a passkey; if they do, they complete the passkey flow and a passkey is created for the current device, otherwise they go straight to the borrower portal" width="2280" height="545" loading="lazy"></a>
           <figcaption class="note">The passkey flow, mapped in Lucidchart.</figcaption>
         </figure>
+        </details>
       </div>
     </section>
 
@@ -290,15 +286,7 @@
       <div class="container">
         <div class="prose">
           <h2>Mapping the wider borrower portal</h2>
-          <p>With the registration and login flow defined, I turned my attention to the wider borrower portal experience. I explored how borrowers would navigate their mortgage accounts, access important information and manage their accounts without needing to contact Landbay.</p>
-          <p>I mapped the key areas of the portal and considered how information and functionality should be organised to make the experience straightforward and easy to navigate.</p>
-        </div>
-
-        <div class="journey journey--single">
-          <div>
-            <h3 class="journey__title">01 — Exploring the portal structure</h3>
-            <p>I used FigJam to explore the portal’s structure and how the different areas would connect. This helped me visualise the experience beyond individual screens, considering what borrowers would need to see first, where they could find key information and how they would move between different account-related tasks.</p>
-          </div>
+          <p>With sign-in defined, I used FigJam to map the relationships between the portfolio overview, individual mortgage accounts, payments, documents and account settings, and to decide what borrowers should see first after signing in.</p>
         </div>
         <p class="flow-title" style="margin-top:44px">FigJam ideation</p>
         <figure class="figure shot">
@@ -313,14 +301,15 @@
       <div class="container">
         <div class="prose">
           <h2>Design evolution</h2>
-          <p>The low-fi wireframes helped establish the portal’s structure and identify opportunities to improve how borrowers access and manage their mortgage information. As I moved into high-fidelity design, I refined the layout, information hierarchy and interactions to make the experience more intuitive, particularly for borrowers managing multiple accounts.</p>
+          <p>The initial wireframes revealed opportunities to simplify navigation and make important mortgage information more visible. In high-fidelity design, I refined the layout, information hierarchy and interactions, particularly for borrowers with several mortgages.</p>
         </div>
 
         <div class="decision">
           <div class="decision__head">
             <div><span class="decision__num">01 — Dashboard</span><h3>Bringing mortgage accounts front and centre</h3></div>
             <div>
-              <p>I explored different dashboard layouts in low-fi, focusing on how borrowers could navigate the portal and access their mortgage information. Following team feedback, I reworked the landing page to make mortgage accounts the primary focus, reducing the reliance on navigation tiles and giving borrowers immediate visibility of their mortgages after login.</p>
+              <p>I explored different dashboard layouts in low-fi. Following team feedback, I made the mortgage accounts the landing page, replacing the hub of navigation tiles so borrowers see their mortgages straight after signing in.</p>
+              <p>Rather than treating all accounts equally, I prioritised mortgages that might require a borrower’s attention, particularly those in arrears or approaching their product end date.</p>
             </div>
           </div>
           <div class="trio" style="--trio-cols: minmax(0, 1.3038fr) minmax(0, 1.5511fr) minmax(0, 1.5667fr)">
@@ -350,10 +339,10 @@
 
         <div class="decision">
           <div class="decision__head">
-            <div><span class="decision__num">02</span><h3>Simplifying account navigation</h3></div>
+            <div><span class="decision__num">02</span><h3>Reducing eight navigation sections to three</h3></div>
             <div>
-              <p>The initial low-fi design included eight sections within the account side menu, making the experience feel more fragmented. After refining the structure, I grouped the core account information into three tabs: Summary, Payments and Documents, creating a simpler and more consistent way to navigate the account across desktop and mobile.</p>
-              <p>The Summary tab brings the most important mortgage information together, including the outstanding balance, monthly payment, payment date, arrears and fees. I also added contextual tooltips to clarify details such as when the next payment would be taken, helping borrowers understand their account without needing to contact support.</p>
+              <p>The low-fi account page had eight sections in a side menu, which made a single mortgage feel fragmented. I grouped the core information into three tabs, Summary, Payments and Documents, which work the same way on desktop and mobile.</p>
+              <p>The Summary tab brings together the outstanding balance, monthly payment, payment date, arrears and fees, with tooltips that explain details such as when the next payment will be taken.</p>
             </div>
           </div>
           <div class="pair">
@@ -372,17 +361,17 @@
           <div class="decision__head">
             <div><span class="decision__num">03</span><h3>Making payment history easier to scan</h3></div>
             <div>
-              <p>The initial wireframes presented transactions in a bank-style table, using labels such as “In” and “Out”. I explored alternative ways to present payment history, comparing a date-grouped list with a traditional table to find a format that was easier to read and worked across different screen sizes.</p>
-              <p>I also introduced date-range filters, allowing borrowers to view transactions from the past three or six months, the previous year or a custom period. Payments received are highlighted to help distinguish them from other account transactions.</p>
+              <p>The initial wireframes showed transactions in a bank-style table with “In” and “Out” labels. I compared a date-grouped list with a traditional table and chose the list for every screen size: it was easier to scan and fitted small screens without sideways scrolling.</p>
+              <p>I also added date-range filters for the past three or six months, the previous year or a custom period, and highlighted payments received so they stand out from charges.</p>
             </div>
           </div>
           <div class="pair">
             <figure class="figure shot">
-              <span class="stage stage--hi">Option A · List</span>
+              <span class="stage stage--hi">Chosen · Date-grouped list</span>
               <img src="/assets/img/brw-pay-list.jpg" alt="Transactions as a list grouped by date, each showing charges, payments received and the account balance" width="1440" height="1292" loading="lazy">
             </figure>
             <figure class="figure shot">
-              <span class="stage stage--hi">Option B · Table</span>
+              <span class="stage">Explored · Table</span>
               <img src="/assets/img/brw-pay-table.jpg" alt="Transactions as a table with date, description, charges, payments and balance columns" width="1440" height="1024" loading="lazy">
             </figure>
           </div>
@@ -399,8 +388,7 @@
           <div class="decision__head">
             <div><span class="decision__num">04</span><h3>Designing mobile-first, down to 320px</h3></div>
             <div>
-              <p>Borrowers need to access their mortgage information wherever they are, so I approached the Borrower Portal with a mobile-first mindset. Rather than adapting a desktop layout afterwards, I started designing for smaller screens and worked up to desktop, ensuring the experience remained consistent across devices.</p>
-              <p>I set clear design rules for readability and accessibility, including a minimum 16px body text size, touch targets of at least 44px and colour contrast aligned with WCAG 2.2. I also designed and tested layouts down to 320px wide, ensuring the portal worked on smaller devices without requiring users to zoom.</p>
+              <p>I designed for smaller screens first, then adapted the layouts for desktop. I set rules for readability and accessibility: body text of at least 16px, touch targets of at least 44px, and colours guided by the WCAG 2.2 AA contrast requirements. I also checked that the layouts adapted down to 320px wide without borrowers needing to zoom.</p>
             </div>
           </div>
           <figure class="figure">
@@ -413,8 +401,8 @@
           <div class="decision__head">
             <div><span class="decision__num">05</span><h3>Prioritising information on mortgage cards</h3></div>
             <div>
-              <p>I prioritised the information on each mortgage card based on what borrowers need to identify and compare their accounts. The desktop layout presents key details in a clear hierarchy, from the account number and property address to mortgage holders, product details, balance and next payment.</p>
-              <p>On mobile, I simplified the cards to show only the essential information needed to identify an account: the account number, balance and property address.</p>
+              <p>On desktop, each mortgage card runs from the account number and property address to the mortgage holders, product, balance and next payment.</p>
+              <p>On mobile, I retained the account number, outstanding balance and property address, allowing landlords to distinguish between mortgages without having to scan dense cards. Additional information remained accessible within each account.</p>
             </div>
           </div>
         </div>
@@ -423,7 +411,7 @@
           <div class="decision__head">
             <div><span class="decision__num">06</span><h3>Designing across seven screen sizes</h3></div>
             <div>
-              <p>Rather than relying on a couple of fixed breakpoints, I designed the portal across seven screen widths, from 390px mobile screens to 1920px desktop. This allowed me to account for how content, layouts and components adapt at different sizes, giving developers a clearer reference when implementing the responsive experience.</p>
+              <p>I created seven reference layouts, from 390px to 1920px, to document how components, navigation and content should adapt across screen widths, and checked that the layouts adapted down to 320px. They gave engineers a clear reference for building the responsive portal.</p>
             </div>
           </div>
           <figure class="figure">
@@ -434,10 +422,10 @@
 
         <div class="decision">
           <div class="decision__head">
-            <div><span class="decision__num">07</span><h3>Clear guidance where self-service has limits</h3></div>
+            <div><span class="decision__num">07</span><h3>Handling tasks that still require servicing support</h3></div>
             <div>
-              <p>Not every account detail could be changed online in the first release. Rather than leaving borrowers unsure of what to do, I made these limitations explicit within the account settings, providing a clear contact route for changes to personal information.</p>
-              <p>Borrowers could still manage their password and passkeys independently. I also designed the Documents area so borrowers could access letters relevant to their account, select individual documents or download them together.</p>
+              <p>Not every detail can be changed online in the first release. Rather than leaving borrowers unsure, the account settings say so and show how to contact Landbay to change personal information, while passwords and passkeys can be managed in the portal.</p>
+              <p>In Documents, borrowers can select individual letters or download several at once.</p>
             </div>
           </div>
           <div class="pair">
@@ -454,10 +442,10 @@
 
         <div class="decision decision--media-side">
           <div class="decision__head">
-            <div><span class="decision__num">08</span><h3>Keeping navigation simple and familiar</h3></div>
+            <div><span class="decision__num">08</span><h3>Keeping the dashboard focused on mortgage accounts</h3></div>
             <div>
-              <p>I kept secondary navigation tucked away behind a menu icon, allowing the main dashboard to remain focused on mortgage information. The menu brings together the key areas borrowers may need outside their mortgage accounts: My cases, Account settings and Help &amp; support, with Sign out separated at the bottom.</p>
-              <p>By keeping these options in one place, I avoided adding unnecessary navigation to the main experience while making account management and support easy to access.</p>
+              <p>I placed secondary navigation behind a menu icon, so the dashboard stays focused on mortgage accounts. The menu holds My cases, Account settings and Help &amp; support, with Sign out separated at the bottom.</p>
+              <p>In the first release, Help &amp; support offers guidance and Landbay’s contact details. Messaging support from the portal is planned for a later release.</p>
             </div>
           </div>
           <figure class="figure shot">
@@ -471,17 +459,9 @@
     <section class="band band--blue">
       <div class="container">
         <div class="prose">
-          <h2>A prototype that behaves like the real thing</h2>
-          <p>Static prototypes can show how a screen looks, but they don’t capture how the experience responds to user input, errors or different scenarios. I used Figma Make to turn the Borrower Portal designs into a coded, interactive prototype.</p>
-          <p>Borrowers could:</p>
-          <ul class="labelled">
-            <li><strong>Register:</strong> Create an account with validation rules responding as they type.</li>
-            <li><strong>Sign in:</strong> Authenticate using a password, passkey or SMS verification code.</li>
-            <li><strong>Recover access:</strong> Reset a forgotten password and navigate verification steps.</li>
-            <li><strong>Explore their accounts:</strong> Browse mortgage accounts, view summaries and filter payment history.</li>
-            <li><strong>Manage their information:</strong> Access documents, download letters and explore account settings.</li>
-          </ul>
-          <p>The prototype brought the experience beyond static screens, allowing us to test realistic journeys with borrowers and give engineers a clearer understanding of how the interface, interactions and states should behave.</p>
+          <h2>Prototyping realistic borrower journeys</h2>
+          <p>I used Figma Make to turn the first draft of the Borrower Portal into an interactive prototype, bringing key journeys and interactions to life. It simulates form validation, verification codes, account recovery, payment filters and document interactions, allowing borrowers to experience the portal more realistically as we test the initial designs.</p>
+          <p>The prototype also provides developers with a clearer reference for how components, interactions and different states should behave, helping reduce back-and-forth during implementation.</p>
           <p style="margin-top:32px"><a class="btn btn--light" href="https://knee-payer-46618095.figma.site" target="_blank" rel="noopener">Try the prototype</a></p>
         </div>
       </div>
@@ -491,13 +471,12 @@
     <section class="band band--sand">
       <div class="container">
         <div class="prose">
-          <h2>Where it is now</h2>
-          <p>The first release is being built, and we are testing the prototype with borrowers. During design QA, I keep checking the details that make or break a login. For example, the code fields should clear after a wrong code, so borrowers aren’t left editing old digits.</p>
-          <p>Next, we plan to bring in the features we mapped for later, starting with the ones borrowers ask about most.</p>
+          <h2>Outcome and next steps</h2>
+          <p>The first draft of the Borrower Portal is now ready, and we are beginning to test the experience with borrowers before moving further into development. The interactive prototype allows us to explore key journeys, identify areas for improvement and refine the experience based on feedback.</p>
+          <p>The next step is to use these insights to iterate on the design and continue working closely with the engineering team as the portal moves towards its first release.</p>
         </div>
       </div>
     </section>
-
 
     <!-- Project navigation -->
     <section class="band band--tight">

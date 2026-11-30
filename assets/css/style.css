@@ -1162,3 +1162,45 @@ figcaption.note {
 }
 /* Line breaks that only apply on desktop */
 @media (max-width: 900px) { .br-desktop { display: none; } }
+
+/* Four highlights in a row (Borrower portal), and highlight figures in blue
+   when the band isn't blue */
+@media (min-width: 901px) {
+  .impact--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; }
+}
+.band:not(.band--blue) .impact strong { color: var(--blue); }
+
+/* Four process steps as two columns on desktop */
+@media (min-width: 901px) {
+  .process--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 40px; }
+}
+
+/* Extras that stay folded until opened: full Lucidchart maps, extra screens */
+.cs details.more { margin-top: 44px; }
+.cs details.more > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--blue);
+}
+.cs details.more > summary::-webkit-details-marker { display: none; }
+.cs details.more > summary::before {
+  content: "+";
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border: 2px solid var(--blue);
+  font-size: 16px;
+  line-height: 1;
+}
+.cs details.more[open] > summary::before { content: "\2212"; }
+.cs details.more > summary:hover { text-decoration: underline; }
+.cs details.more > .figure { margin-top: 24px; }
