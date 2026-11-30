@@ -38,8 +38,8 @@
       <div class="container">
         <div>
           <h1>Affordability calculator</h1>
-          <p class="subtitle">A finance tool created for brokers to calculate affordability instantly.</p>
-          <p class="lead">The affordability calculator is designed for Landbay’s buy-to-let platform. It helps brokers and landlords check mortgage eligibility without choosing a product first. I improved Landbay’s existing products page and designed a new product-free calculator, so users can work out their maximum loan amount and minimum monthly rental income. I ran the research behind it: a review of other calculators on the market, surveys of brokers and Landbay’s own teams, broker interviews and usability testing.</p>
+          <p class="subtitle">Helping brokers assess mortgage affordability without choosing a product first.</p>
+          <p class="lead">The affordability calculator is designed for Landbay’s buy-to-let platform. It helps brokers and landlords see how much could be borrowed, and on which products, without choosing a product first. Research showed brokers valued the existing calculator on Landbay’s products page, so I improved it rather than replacing it, and designed a new <span style="white-space:nowrap">product-free</span> calculator as a separate page, where users can work out their maximum loan amount and minimum monthly rental income. I led the research, including competitor analysis, broker surveys and interviews, internal stakeholder research and usability testing.</p>
           <p class="live-links">Live on Landbay’s website: <a href="https://landbay.co.uk/affordability-calculator/" target="_blank" rel="noopener">Affordability calculator</a> · <a href="https://landbay.co.uk/intermediaries/products-and-btl-calculator/" target="_blank" rel="noopener">BTL products</a></p>
         </div>
         <div class="cs-hero__media">
@@ -65,7 +65,7 @@
       <div class="container">
         <h2>Impact</h2>
         <ul class="impact impact--words">
-          <li><strong>~5%</strong><span>of the sales team’s time saved every week, with fewer calls from brokers asking for clarification</span></li>
+          <li><strong>~5%</strong><span>of the sales team’s weekly time saved, through fewer calls from brokers asking for clarification</span></li>
           <li><strong>Product-free</strong><span>brokers see what they can borrow, and on which products, without choosing one first</span></li>
           <li><strong>Live</strong><span>on Landbay’s website, for brokers and landlords</span></li>
         </ul>
@@ -82,8 +82,8 @@
             <li>Brokers could only calculate affordability for a limited number of products.</li>
             <li>Brokers needed to have a product in mind before calculating affordability.</li>
             <li>Brokers were confused by the product fee being shown separately, and by “Maximum net loan”, despite the tooltip. Some asked to see the gross loan amount instead.</li>
-            <li>The comparison feature on the product cards didn’t stand out.</li>
-            <li>Product result cards were missing key information, such as total cost and maximum net loan.</li>
+            <li>On the products page, the option to compare products didn’t stand out.</li>
+            <li>Product result cards were missing key information, such as the total cost.</li>
             <li>Brokers couldn’t easily see how much they could get without fees included.</li>
             <li>Brokers couldn’t calculate the minimum monthly rental income.</li>
           </ul>
@@ -99,9 +99,8 @@
         <h2>Goals</h2>
         <div class="tile">
           <ul class="checklist">
-            <li>Create a new calculator so users can calculate affordability without selecting a product, and see the products they’re eligible for.</li>
+            <li>Create a <span style="white-space:nowrap">product-free</span> calculator, so users can check how much could be borrowed without selecting a product, and see which products fit.</li>
             <li>Let users sort and filter results to find the products they need.</li>
-            <li>Update the advanced filters so they are future-proof.</li>
             <li>Show both the maximum net and gross loan amounts.</li>
             <li>Show the total cost over the initial period for each product.</li>
             <li>Make the comparison feature clear, so users can select products and compare affordability side by side on the products page.</li>
@@ -124,7 +123,7 @@
           <figcaption class="note">Comparing other calculators: mobile support, product-free flows, progressive disclosure, live updates, help, and which loan amounts they show.</figcaption>
         </figure>
 
-        <h3 class="h-mid">What brokers told us</h3>
+        <h3 class="h-mid">What brokers told us in interviews</h3>
         <div class="prose" style="margin-bottom:28px">
           <p>Brokers were generally happy with the existing product calculator. They found it accurate, easy to use and better than most competitors’.</p>
         </div>
@@ -152,8 +151,8 @@
         <h3 class="h-mid">Overall findings</h3>
         <div class="grid-2">
           <div class="tile insight">
-            <span class="stat">4 in 5</span>
-            <p class="finding">calculators on the market don’t ask for a product upfront.</p>
+            <span class="stat">5 of 6</span>
+            <p class="finding">calculators I reviewed offered a product-free flow.</p>
           </div>
           <div class="tile insight">
             <span class="stat">Satisfied</span>
@@ -164,8 +163,8 @@
             <p class="finding">Brokers mainly use the calculator on a desktop.</p>
           </div>
           <div class="tile insight">
-            <span class="stat">Keep it</span>
-            <p class="finding">Despite some personal preferences, brokers felt the existing calculator shouldn’t change.</p>
+            <span class="stat">Improve, not replace</span>
+            <p class="finding">Brokers valued the existing calculator and preferred targeted improvements rather than a complete replacement.</p>
           </div>
         </div>
         <div class="tile insight" style="margin-top:24px">
@@ -181,6 +180,7 @@
         <div class="prose">
           <h2>Wireframes</h2>
           <p>Before starting the high-fidelity designs, I mapped the flow for the product-free calculator’s two calculations: the maximum amount that can be borrowed, and the minimum rental income required. The research set out what it needed to ask: property value, rental income, applicant type, property type, product fee, landlord experience and whether the property is near commercial premises, with sorting and filtering for the results.</p>
+          <p>The early wireframes still asked for product details: the product type, initial rate, maximum LTV, maximum loan and stress rate. I removed them from the final design. Brokers now enter only the property value, the rent or loan needed and a few details about the applicant and property, and the results show which products fit, with each product’s rate, fees and loan amounts.</p>
         </div>
         <figure class="figure shot" style="margin-top:36px">
           <img src="/assets/img/afc-wireframes.jpg" alt="Two wireframes side by side: Max amount that can be borrowed and Min rental income required, each with loan, product, and application and property details, and a calculation result" width="2000" height="1284" loading="lazy">
@@ -198,17 +198,17 @@
           <div class="decision__head">
             <div><span class="decision__num">01</span><h3>Maximum loan amount</h3></div>
             <div>
-              <p>Brokers enter the property value, the expected monthly rent and a few details about the applicant and property. All fields need to be completed before the maximum loan amount can be calculated.</p>
+              <p>Brokers enter the property value, the expected monthly rent and a few details about the applicant and property, and choose whether to add the product fee. The Calculate button only becomes active once every field is filled in.</p>
             </div>
           </div>
           <div class="pair">
             <figure class="figure shot">
               <img src="/assets/img/afc-max-empty.jpg" alt="Affordability calculator, Max loan amount tab, with empty fields and the Calculate button disabled" width="1635" height="1099" loading="lazy">
-              <figcaption class="note">All fields need to be completed before calculating the maximum loan amount.</figcaption>
+              <figcaption class="note">Empty form, with Calculate disabled.</figcaption>
             </figure>
             <figure class="figure shot">
               <img src="/assets/img/afc-max-filled.jpg" alt="Max loan amount tab with all fields completed and the Calculate button enabled" width="1635" height="1099" loading="lazy">
-              <figcaption class="note">This view appears when all the required fields are completed.</figcaption>
+              <figcaption class="note">Completed form, ready to calculate.</figcaption>
             </figure>
           </div>
         </div>
@@ -217,7 +217,7 @@
           <div class="decision__head">
             <div><span class="decision__num">02</span><h3>Every product that fits, in one list</h3></div>
             <div>
-              <p>Once the user clicks Calculate, every product that matches their affordability appears on the screen. Users can:</p>
+              <p>Once the user clicks Calculate, every product that fits the details entered appears on the screen. Users can:</p>
               <ul class="checklist">
                 <li>filter products by product range, product type and maximum LTV (loan to value), and sort them, for example by lowest product fee</li>
                 <li>download the results and share them with their clients</li>
@@ -225,7 +225,8 @@
                 <li>see the total cost of borrowing, including fees, over the initial term</li>
                 <li>view the product criteria if they want to</li>
               </ul>
-              <p>The improved product result cards saved the sales team around 5% of their time each week. The information was clearer for brokers, so they needed to call sales for clarification less often.</p>
+              <p>On the products page, where brokers choose products first, a product Landbay can’t lend on shows the reasons on its card instead.</p>
+              <p>The improved product result cards saved the sales team around 5% of its weekly time, through fewer calls from brokers asking for clarification.</p>
             </div>
           </div>
           <figure class="figure shot">
@@ -237,17 +238,17 @@
           <div class="decision__head">
             <div><span class="decision__num">03</span><h3>Minimum monthly rental income</h3></div>
             <div>
-              <p>The second tab works the other way round. Brokers enter the property value and the loan they need, and the calculator shows the minimum monthly rent required. All fields need to be completed before it can be calculated.</p>
+              <p>The second tab works the other way round. Brokers enter the property value and the net loan they need, and the calculator shows the minimum monthly rent required.</p>
             </div>
           </div>
           <div class="pair">
             <figure class="figure shot">
               <img src="/assets/img/afc-min-empty.jpg" alt="Min monthly rental income tab with empty fields and the Calculate button disabled" width="1618" height="1024" loading="lazy">
-              <figcaption class="note">All fields need to be completed before calculating the minimum monthly rental income.</figcaption>
+              <figcaption class="note">The second tab, empty.</figcaption>
             </figure>
             <figure class="figure shot">
               <img src="/assets/img/afc-min-filled.jpg" alt="Min monthly rental income tab with all fields completed and the Calculate button enabled" width="2000" height="1136" loading="lazy">
-              <figcaption class="note">This view appears when all the required fields are completed.</figcaption>
+              <figcaption class="note">Completed form, ready to calculate.</figcaption>
             </figure>
           </div>
         </div>
@@ -259,14 +260,14 @@
       <div class="container">
         <div class="prose">
           <h2>Usability testing</h2>
-          <p>I tested the improved calculator and the new <span style="white-space:nowrap">product-free</span> calculator with 3 brokers over screen share. I gave them tasks such as finding 5-year fixed products, comparing several products and telling me how much a client could borrow without the product fee.</p>
+          <p>I tested the improved products page and the new <span style="white-space:nowrap">product-free</span> calculator with 3 brokers over screen share. I gave them tasks such as finding 5-year fixed products, comparing several products and telling me how much a client could borrow without the product fee.</p>
         </div>
 
         <div class="grid-2" style="margin-top:44px">
           <div class="tile insight">
             <span class="stat">3 of 3</span>
             <p class="finding">Found the loan amount without the product fee, filtered to 5-year fixed products, sorted by lowest fee and downloaded the product list.</p>
-            <p class="so"><b>What it meant</b>The new result cards, filters and sorting worked as intended.</p>
+            <p class="so"><b>What it meant</b>All three participants completed these tasks.</p>
           </div>
           <div class="tile insight">
             <span class="stat">2 of 3</span>
@@ -281,15 +282,15 @@
           <div class="tile insight">
             <span class="stat">Saves time</span>
             <p class="finding">Brokers liked the <span style="white-space:nowrap">product-free</span> calculator because it saves them time. They’d use it when a client knows how much they want to borrow but not which product.</p>
-            <p class="so"><b>What it meant</b>The <span style="white-space:nowrap">product-free</span> calculator earned its place as a separate page.</p>
+            <p class="so"><b>What it meant</b>Broker feedback supported keeping the <span style="white-space:nowrap">product-free</span> calculator as a separate tool.</p>
           </div>
         </div>
 
         <h3 class="h-mid">Brokers also told us</h3>
         <ul class="checklist">
           <li>They liked seeing the total cost of each product on the result cards.</li>
-          <li>The result cards gave them enough information, with nothing missing.</li>
-          <li>When Landbay can’t lend on a product, the reasons on the card were clear.</li>
+          <li>They didn’t identify any missing information on the result cards.</li>
+          <li>On the products page, when Landbay can’t lend on a product they’ve chosen, the reasons on the card were clear.</li>
           <li>They knew where to find the filter and sort options.</li>
         </ul>
       </div>
@@ -299,8 +300,9 @@
     <section class="band band--sand">
       <div class="container">
         <div class="prose">
-          <h2>What’s next</h2>
-          <p>The calculator is live, and work on the next stage of the project is in progress. In the interviews, brokers also suggested portfolio and stress test calculators, which some competitors offer.</p>
+          <h2>Outcome and next steps</h2>
+          <p>The improved products page and the new <span style="white-space:nowrap">product-free</span> calculator are live on Landbay’s website. Brokers can see how much could be borrowed before choosing a product, compare borrowing costs, and find clearer information about loan amounts and fees. The improved product cards have also reduced the time the sales team spends answering routine broker questions.</p>
+          <p>Work on the next stage of the project is in progress. Broker interviews also showed demand for portfolio and stress test calculators, which could inform future development.</p>
         </div>
       </div>
     </section>
