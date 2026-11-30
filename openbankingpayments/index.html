@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Open banking payments | Sibel Yildizel</title>
-  <meta name="description" content="Case study: redesigning Landbay's mortgage fee payments around Pay by Bank with NatWest. 58% of users switched in the first month, with over £100k a year in projected card-fee savings.">
+  <meta name="description" content="Case study: redesigning Landbay's mortgage fee payments around Pay by Bank with NatWest. Pay by Bank adoption grew from 58% in the first month to 85%, with over £100k a year in projected card-fee savings.">
   <link rel="canonical" href="https://www.sibelyildizel.com/openbankingpayments/">
   <meta property="og:title" content="Open banking payments | Sibel Yildizel">
-  <meta property="og:description" content="Redesigning mortgage fee payments around Pay by Bank: 58% adoption in the first month and £100k+ projected yearly savings.">
+  <meta property="og:description" content="Redesigning mortgage fee payments around Pay by Bank: 85% adoption, up from 58% in the first month, and £100k+ projected yearly savings.">
   <meta property="og:site_name" content="Sibel Yildizel">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://www.sibelyildizel.com/openbankingpayments/">
@@ -39,7 +39,7 @@
         <div>
           <h1>Open Banking Payments</h1>
           <p class="subtitle">Reducing mortgage payment costs while retaining payment choice.</p>
-          <p class="lead">Landbay’s existing card payment page was being retired, while annual card processing costs were projected to more than double. I redesigned the mortgage fee payment journey to introduce Pay by Bank through NatWest, making the checkout mobile-friendly while retaining card payments as an alternative. My work covered broker research, payment journey design, usability testing, launch support and post-launch analysis. As the sole designer, I worked closely with the product owner and the engineering team.</p>
+          <p class="lead">Landbay’s existing card payment page was being retired, while annual card processing costs were projected to more than double. I redesigned the mortgage fee payment journey for brokers and borrowers to introduce Pay by Bank through NatWest, making the checkout mobile-friendly while retaining card payments as an alternative. My work covered broker research, payment journey design, usability testing, launch support and post-launch analysis. As the sole designer, I worked closely with the product owner and the engineering team.</p>
         </div>
         <div class="cs-hero__media">
           <img src="/assets/img/obp-challenges.jpg" alt="Two phones showing the new Landbay payment screens: a fee summary and the Pay by Bank bank list" width="1200" height="1121">
@@ -52,7 +52,7 @@
       <div class="container">
         <dl class="snapshot snapshot--wide-first">
           <div style="max-width:440px"><dt>What I did</dt><dd>End-to-end product design, broker research, payment journey design, usability testing, responsive UX/UI, launch support and <span style="white-space:nowrap">post-launch</span> performance analysis</dd></div>
-          <div><dt>Users</dt><dd>Borrowers, who pay through a link sent by their broker</dd></div>
+          <div><dt>Users</dt><dd>Brokers and borrowers, who pay fees during a mortgage application</dd></div>
           <div><dt>Platform</dt><dd>Responsive web, designed mobile-first</dd></div>
           <div><dt>Status</dt><dd>Live</dd></div>
         </dl>
@@ -64,7 +64,7 @@
       <div class="container">
         <h2>Impact</h2>
         <ul class="impact">
-          <li><strong>58%</strong><span>of users chose Pay by Bank in the first month after launch</span></li>
+          <li><strong>85%</strong><span>of users now choose Pay by Bank, up from 58% in the first month after launch</span></li>
           <li><strong>£100k+</strong><span>potential annual savings in card processing fees at full adoption</span></li>
           <li><strong>15%</strong><span>faster fee processing for the Finance team, with less manual reconciliation</span></li>
         </ul>
@@ -76,21 +76,21 @@
       <div class="container">
         <div class="prose">
           <h2>The problem</h2>
-          <p>Borrowers pay fees such as valuation, administration and product fees during their mortgage application, using a payment link their broker sends them. Landbay’s existing payment setup was becoming increasingly costly, and the checkout itself had clear limitations.</p>
+          <p>Brokers and borrowers pay fees such as valuation, administration and product fees during a mortgage application. Brokers either pay these themselves or send their client a payment link. Landbay’s existing payment setup was becoming increasingly costly, and the checkout itself had clear limitations.</p>
         </div>
 
         <div class="grid-2" style="margin-top:44px">
           <div class="tile tile--sand">
             <h3>A hard deadline</h3>
-            <p>Acquired was phasing out its Hosted Payment Page, which Landbay relied on to process payments. We needed to migrate before the service was discontinued to avoid disruption to fee payments.</p>
+            <p>Acquired, Landbay’s card payment provider, would stop supporting its Hosted Payment Page after November 2025. Landbay had to move to Acquired’s new Hosted Checkout before then to avoid disruption to fee payments.</p>
           </div>
           <div class="tile tile--sand">
             <h3>Rising card fees</h3>
-            <p>Landbay paid £55k in card processing fees in 2026, with costs projected to rise to £112k in 2027.</p>
+            <p>Landbay paid £55k in card processing fees in 2024. With application volumes expected to grow sharply, costs were projected to reach £112k in 2025.</p>
           </div>
           <div class="tile tile--sand">
             <h3>Manual reconciliation</h3>
-            <p>The Finance team spent significant time manually matching incoming payments to mortgage cases, creating unnecessary administrative work and slowing down <span style="white-space:nowrap">back-office</span> processes.</p>
+            <p>Bank transfers had to be matched to mortgage cases by hand, which slowed down the Finance team. The year before, Landbay had moved from bank transfers to card payments so that payments reconciled automatically, but every card payment carries a processing fee.</p>
           </div>
           <div class="tile tile--sand">
             <h3>A fragmented payment experience</h3>
@@ -98,7 +98,7 @@
           </div>
         </div>
 
-        <p class="hmw"><small>The design challenge</small>How might we encourage borrowers to choose a lower-cost payment method without adding friction to the payment experience?</p>
+        <p class="hmw"><small>The design challenge</small>How might we encourage brokers and borrowers to choose a lower-cost payment method without adding friction to the payment experience?</p>
       </div>
     </section>
 
@@ -111,12 +111,12 @@
             <h3>For the business</h3>
             <ul class="checklist">
               <li>Introduce Pay by Bank through NatWest as a <span style="white-space:nowrap">lower-cost</span> payment method.</li>
-              <li>Reduce transaction fees while improving payment reconciliation and reducing manual effort for Finance.</li>
-              <li>Move to a new checkout before the existing Hosted Payment Page was retired.</li>
+              <li>Reduce transaction fees while keeping payments reconciled automatically, without extra work for Finance.</li>
+              <li>Move to the new Hosted Checkout before the old Hosted Payment Page was retired in November 2025.</li>
             </ul>
           </div>
           <div class="tile">
-            <h3>For borrowers</h3>
+            <h3>For brokers and borrowers</h3>
             <ul class="checklist">
               <li>Make fee payments simple and straightforward.</li>
               <li>Make the payment journey work well on mobile as well as desktop.</li>
@@ -132,7 +132,7 @@
       <div class="container">
         <h2>My approach</h2>
         <ol class="process process--num">
-          <li><strong>Research</strong><span>Surveyed Landbay’s broker network, who send borrowers their payment links, to understand how fees are paid today and their views on Pay by Bank.</span></li>
+          <li><strong>Research</strong><span>Surveyed brokers, who either pay fees themselves or send their clients a payment link, to understand how they and their clients prefer to pay and their views on Pay by Bank.</span></li>
           <li><strong>Map</strong><span>Mapped the existing payment journey and explored how Pay by Bank could be integrated into the new checkout experience.</span></li>
           <li><strong>Sketch</strong><span>Created low-fidelity mobile wireframes to explore the payment flow and layout, sharing early concepts with stakeholders and brokers.</span></li>
           <li><strong>Design</strong><span>Developed high-fidelity mobile designs within Landbay’s design system.</span></li>
@@ -147,30 +147,30 @@
       <div class="container">
         <div class="prose">
           <h2>Research: Were brokers ready for Pay by Bank?</h2>
-          <p>Before designing anything, I surveyed Landbay’s broker network. Brokers send borrowers the link to pay their fees, so I asked how fees are paid today, how familiar they were with Pay by Bank, their concerns around security, speed and ease of use, and how willing they were to adopt it.</p>
-          <p class="hmw" style="margin-top:44px">21 of 32 brokers responded to the survey.</p>
+          <p>Before designing anything, I surveyed Landbay’s brokers. Brokers either pay fees themselves or send their client a payment link, so they see both sides of the journey. I asked how they and their clients prefer to pay, which devices their clients use, how familiar they were with Pay by Bank and what concerns they had about it.</p>
+          <p class="hmw" style="margin-top:44px">8 brokers responded to the survey.</p>
         </div>
 
         <div class="grid-2" style="margin-top:44px">
           <div class="tile insight">
-            <span class="stat">About a quarter</span>
-            <p class="finding">Had already used Pay by Bank. Many other brokers were familiar with it but hadn’t tried it.</p>
+            <span class="stat">2 of 8</span>
+            <p class="finding">Had used Pay by Bank, and none had used it to pay a lender. Three more knew of it but hadn’t tried it.</p>
             <p class="so"><b>What it meant</b>Adoption would need encouragement and reassurance, not just a new payment option.</p>
           </div>
           <div class="tile insight">
-            <span class="stat">About 4 in 10</span>
-            <p class="finding">Preferred paying by credit or debit card, while a small number preferred bank transfer.</p>
-            <p class="so"><b>What it meant</b>Card payments needed to remain available as an alternative.</p>
+            <span class="stat">All 8</span>
+            <p class="finding">Said offering clients several ways to pay was important, and 6 would want other options if Pay by Bank were the only one.</p>
+            <p class="so"><b>What it meant</b>Keep card available, while making Pay by Bank the primary option.</p>
           </div>
           <div class="tile insight">
-            <span class="stat">Nearly all</span>
-            <p class="finding">Brokers said offering borrowers several ways to pay was important.</p>
-            <p class="so"><b>What it meant</b>Offer choice, while making Pay by Bank the primary option.</p>
+            <span class="stat">None</span>
+            <p class="finding">Named Pay by Bank as their preferred way to pay; card was the favourite. The barrier was habit more than security: 2 simply preferred card, and only 1 saw card as more secure.</p>
+            <p class="so"><b>What it meant</b>Pay by Bank had to feel as quick and familiar as card, with guidance on how it works.</p>
           </div>
           <div class="tile insight">
-            <span class="stat">No major security concerns</span>
-            <p class="finding">Security did not emerge as a major concern among survey respondents.</p>
-            <p class="so"><b>What it meant</b>Pay by Bank could be introduced as the main option, with guidance focused on how it works.</p>
+            <span class="stat">4 of 8</span>
+            <p class="finding">Said their clients mostly pay on their phone. None said desktop; the rest didn’t know.</p>
+            <p class="so"><b>What it meant</b>Design mobile-first, so the journey works where clients pay and hands off smoothly to their banking app.</p>
           </div>
         </div>
       </div>
@@ -182,6 +182,7 @@
         <div class="prose">
           <h2>From flow to interface</h2>
           <p>With the payment journey mapped out, I moved into designing the experience. Before creating the first high-fidelity draft, I worked closely with developers on the technical constraints of the new checkout. I then focused on making Pay by Bank the primary option, keeping card payments available as a fallback, and simplifying the journey across mobile screens. I developed the designs within Landbay’s design system, working with stakeholders and developers to refine the flow.</p>
+          <p>The main constraint was that people approve a Pay by Bank payment in their own bank, outside Landbay’s screens. On desktop, they log in to online banking or scan a QR code to use their banking app; on mobile, they go straight to the app. So the hand-off and the return had to be clear. When people come back, a page confirms they’ve returned from their bank and updates automatically once the payment is confirmed. In rare cases, a payment can take an hour or two to confirm, so that page tells people to wait rather than pay again.</p>
         </div>
 
         <figure class="figure" style="margin-top:44px">
@@ -216,9 +217,19 @@
 
         <div class="decision">
           <div class="decision__head">
-            <div><span class="decision__num">02</span><h3>Show the banks borrowers use most</h3></div>
+            <div><span class="decision__num">02</span><h3>Remove options that no longer earned their place</h3></div>
             <div>
-              <p>The bank list opens with the 12 banks Landbay received the most payments from, based on its transaction data, with search for every other bank, so borrowers don’t have to scroll through a long list.</p>
+              <p>Alongside card, the old checkout offered bank transfer and the option to pay the valuation fee later. We removed both. Pay by Bank does the same job as a bank transfer, but payments are confirmed and reconciled automatically. Only 28% of people chose to pay the valuation fee later, and it was hard to maintain.</p>
+              <p>We also chose not to enable Apple Pay and Google Pay for now, as they would have steered people back towards card payments.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="decision">
+          <div class="decision__head">
+            <div><span class="decision__num">03</span><h3>Show the banks people use most</h3></div>
+            <div>
+              <p>The bank list opens with the 12 banks Landbay received the most payments from, based on its transaction data, with search for every other bank, so people don’t have to scroll through a long list.</p>
               <p>The journey for a single case takes users from choosing the fee to choosing their bank, with the amount to pay always visible at the top.</p>
             </div>
           </div>
@@ -230,9 +241,9 @@
 
         <div class="decision">
           <div class="decision__head">
-            <div><span class="decision__num">03</span><h3>Pay for several cases at once</h3></div>
+            <div><span class="decision__num">04</span><h3>Pay for several cases at once</h3></div>
             <div>
-              <p>Borrowers can have several applications with Landbay at the same time, each with its own fees. Paying for several cases at once already existed; I brought it into the new checkout, where “Add cases” shows all of a borrower’s cases, lets them select all or just some, and pay for everything in a single payment.</p>
+              <p>Brokers and borrowers can have several applications with Landbay at the same time, each with its own fees. Paying for several cases at once already existed; I brought it into the new checkout, where “Add cases” shows all their cases, lets them select all or just some, and pay for everything in a single payment.</p>
             </div>
           </div>
           <figure class="figure">
@@ -243,9 +254,9 @@
 
         <div class="decision">
           <div class="decision__head">
-            <div><span class="decision__num">04</span><h3>Clear confirmation and recovery</h3></div>
+            <div><span class="decision__num">05</span><h3>Clear confirmation and recovery</h3></div>
             <div>
-              <p>After a successful payment, users see what was paid and what happens next. If a payment fails, or they cancel in their banking app, they come back to the main payment page and can try again, rather than being sent to a separate bank transfer screen as before.</p>
+              <p>After a successful payment, people see what was paid and what happens next, on the same confirmation screen used for card payments. If a payment fails, or they cancel in their banking app, the page tells them no money has been taken and takes them back to the main payment page to try again, rather than to a separate bank transfer screen as before.</p>
             </div>
           </div>
           <figure class="figure" style="max-width:520px">
@@ -256,9 +267,9 @@
 
         <div class="decision decision--media-side">
           <div class="decision__head">
-            <div><span class="decision__num">05</span><h3>Help people trust a new way to pay</h3></div>
+            <div><span class="decision__num">06</span><h3>Help people trust a new way to pay</h3></div>
             <div>
-              <p>Only about a quarter of surveyed brokers had used Pay by Bank before, so the screens alone weren’t enough. Before launch, we emailed users to introduce it, and I created Pendo guides in the Broker Portal that walked brokers through the new journey and explained that paying by bank is fast and secure.</p>
+              <p>Only 2 of the 8 brokers surveyed had used Pay by Bank, and none had used it to pay a lender, so the screens alone weren’t enough. Before launch, we emailed users to introduce it, and I created Pendo guides in the Broker Portal that walked brokers through the new journey and explained that paying by bank is fast and secure.</p>
             </div>
           </div>
           <figure class="figure">
@@ -274,12 +285,12 @@
       <div class="container">
         <div class="prose">
           <h2>Results</h2>
-          <p>In the first month after launch, 58% of users chose Pay by Bank, shifting payments away from higher-cost card transactions. The Finance team also reported fee processing 15% faster, with less manual reconciliation.</p>
-          <p>Based on projected 2027 transaction volumes, full Pay by Bank adoption could reduce annual card processing costs from £112k to around £2.5k, potential savings of over £100k a year.</p>
+          <p>In the first month after launch, 58% of users chose Pay by Bank, shifting payments away from higher-cost card transactions. Adoption has since grown to 85%. The Finance team also reported fee processing 15% faster, with less manual reconciliation.</p>
+          <p>Based on projected 2025 volumes, full Pay by Bank adoption could reduce annual card processing costs from £112k to around £2.5k, potential savings of over £100k a year. Even after the cost of building it, first-year savings at full adoption were estimated at around £93k.</p>
         </div>
 
         <div class="compare" role="group" aria-label="Card fee costs before and after Pay by Bank">
-          <div><strong>£112k</strong><span>projected card fees for 2027</span></div>
+          <div><strong>£112k</strong><span>projected card fees for 2025</span></div>
           <div class="arrow" aria-hidden="true">→</div>
           <div><strong>~£2.5k</strong><span>estimated cost with full adoption of Pay by Bank</span></div>
         </div>
