@@ -647,7 +647,7 @@ a { color: inherit; }
   margin-bottom: 10px;
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: 56px;
+  font-size: 48px;
   line-height: 1;
 }
 .impact span { display: block; max-width: 270px; font-size: 17px; line-height: 1.5; }
@@ -1073,7 +1073,7 @@ figcaption.note {
   .cs-hero--split h1 { font-size: 40px; }
   .snapshot { grid-template-columns: 1fr 1fr; gap: 24px; }
   .impact { grid-template-columns: 1fr; gap: 30px; }
-  .impact strong { font-size: 46px; }
+  .impact strong { font-size: 40px; }
   .grid-2 { grid-template-columns: 1fr; }
   .process { grid-template-columns: 1fr 1fr; }
   .decision__head { grid-template-columns: 1fr; gap: 14px; }
@@ -1147,6 +1147,7 @@ figcaption.note {
 .cs .considerations h3 { margin: 0 0 16px; font-size: 21px; } /* same size as the block title beside it */
 .cs .considerations ul { margin: 0; }
 .cs .considerations strong { font-weight: 700; } /* bold labels, like the flow notes */
+.cs .hmw strong { font-weight: 700; } /* a bold label inside a blue-line callout, e.g. "After:" */
 /* Process steps numbered like those cards: "01" in blue Poppins 19px above the step title (Borrower portal "How I worked") */
 .process--num li::before {
   content: counter(step, decimal-leading-zero);
