@@ -152,6 +152,7 @@
               <li>Letters and documents</li>
               <li>Account management</li>
               <li>Help and contact details</li>
+              <li>View ongoing mortgage applications</li>
             </ul>
           </div>
           <div class="tile">
@@ -180,7 +181,7 @@
           <div>
             <h3 class="journey__title">01 — Finding the right authentication approach</h3>
             <p>Sign-in had to balance ease of use, reliability and the security a mortgage servicing platform needs. In the Broker Portal, we had used magic links as a secure way to log in, but they led to a high volume of calls and complaints from brokers whose links didn’t arrive or didn’t work.</p>
-            <p>I raised this learning early, and we worked through the options in a series of engineering and technical meetings. Rather than rely on magic link again, we chose SMS verification, with passkeys as a faster and more reliable way to sign in.</p>
+            <p>I raised this learning early, and we worked through the options in a series of engineering and technical meetings. Rather than rely on magic links again, we chose SMS verification, with passkeys as a faster and more reliable way to sign in.</p>
             <p class="hmw" style="margin-top:32px"><small>Our preferred option</small>Username and password, verified by a one-time code sent by SMS, with passkeys offered from the second <span style="white-space:nowrap">sign-in</span> as an optional, quicker alternative.</p>
           </div>
         </div>
@@ -188,7 +189,7 @@
         <div class="journey journey--single">
           <div>
             <h3 class="journey__title">02 — Registration flow</h3>
-            <p>Borrowers prove who they are with their mortgage holder reference (MHR), create a username and password, and verify their mobile number with a One-Time Passcode (OTP). I also mapped expired and incorrect codes, resending codes, and borrowers who can no longer access their registered mobile number.</p>
+            <p>Borrowers enter their mortgage holder reference (MHR), create a username and password, and verify their registered mobile number using a one-time passcode (OTP). I also mapped expired and incorrect codes, resending codes, and borrowers who can no longer access their registered mobile number.</p>
           </div>
         </div>
         <details class="more">
@@ -248,7 +249,7 @@
           <li><div class="flow__box"><b>Username and password</b><span>With a “Forgot password” route</span></div></li>
           <li><div class="flow__box"><b>Choose how to verify</b><span>Passkey, or a code by text</span></div></li>
           <li><div class="flow__box"><b>Enter the code</b><span>Or confirm with the passkey</span></div></li>
-          <li><div class="flow__box"><b>Offer a passkey</b><span>From the second <span style="white-space:nowrap">sign-in</span>, with “Later” always available</span></div></li>
+          <li><div class="flow__box"><b>Offer a passkey</b><span>Offered from the second sign-in to borrowers without a passkey, with the option to set one up later</span></div></li>
           <li><div class="flow__box flow__box--end"><b>Your accounts</b><span>Straight to your mortgages</span></div></li>
         </ol>
         <ul class="flow-notes">
@@ -312,7 +313,7 @@
             <div><span class="decision__num">01 — Dashboard</span><h3>Bringing mortgage accounts front and centre</h3></div>
             <div>
               <p>I explored different dashboard layouts in low-fi. Following team feedback, I made the mortgage accounts the landing page, replacing the hub of navigation tiles so borrowers see their mortgages straight after signing in.</p>
-              <p>Because many landlords own several properties, the page brings all their mortgages into one view, with portfolio totals at the top, so they no longer need to contact the servicing team about each account separately.</p>
+              <p>Because many landlords own several properties, the page brings all their mortgages into one view, with portfolio totals at the top, reducing the need to contact the servicing team about individual accounts.</p>
               <p>Rather than treating all accounts equally, I prioritised mortgages that might require a borrower’s attention, particularly those in arrears or approaching their product end date.</p>
             </div>
           </div>
@@ -476,8 +477,8 @@
       <div class="container">
         <div class="prose">
           <h2>Outcome and next steps</h2>
-          <p>The first design draft of the Borrower Portal is now ready, and we are beginning to test the experience with borrowers before moving further into development. The interactive prototype allows us to walk borrowers through the main journeys, identify areas for improvement and refine the experience based on feedback.</p>
-          <p>The next step is to use these insights to iterate on the design and continue working closely with the engineering team as the portal moves towards its first release.</p>
+          <p>The first design draft is complete, covering secure account access, mortgage portfolio management, payment history and documents across desktop and mobile. The interactive prototype is now being used to test the experience with borrowers before further development.</p>
+          <p>The next step is to refine the designs based on borrower feedback and work with engineers towards the first release. The longer-term objective is to increase self-service adoption and reduce routine servicing enquiries.</p>
         </div>
       </div>
     </section>
