@@ -746,7 +746,7 @@ a { color: inherit; }
   margin-bottom: 8px;
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: 40px;
+  font-size: 32px;
   line-height: 1.1;
   color: var(--blue);
 }
@@ -761,8 +761,6 @@ a { color: inherit; }
   margin-bottom: 4px;
   font-weight: 800;
   font-size: 14px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: var(--blue);
 }
 
