@@ -1204,3 +1204,13 @@ figcaption.note {
 .cs details.more[open] > summary::before { content: "\2212"; }
 .cs details.more > summary:hover { text-decoration: underline; }
 .cs details.more > .figure { margin-top: 24px; }
+
+/* Printing: keep the coloured sections (blue Impact and Results bands, sand
+   and mist bands, tiles) even when "Background graphics" is off, so white text
+   never disappears on paper or in a saved PDF. Screen styles are unchanged. */
+@media print {
+  .band, .cs-hero, .tile, .snapshot, .impact, .compare, .hmw, .flow__box, .stage, .btn {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

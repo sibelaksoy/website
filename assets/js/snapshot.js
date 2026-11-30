@@ -23,3 +23,14 @@
   window.addEventListener('load', fit);
   window.addEventListener('resize', later);
 })();
+
+/* Printing and "Save as PDF": once the page has loaded, also load the images
+   further down (they load lazily while scrolling), so a printed copy is never
+   missing screenshots. Added 2026-11-30 after a reviewer's PDF had gaps. */
+(function () {
+  function loadAll() {
+    document.querySelectorAll('img[loading="lazy"]').forEach(function (img) { img.loading = 'eager'; });
+  }
+  window.addEventListener('load', function () { setTimeout(loadAll, 1500); });
+  window.addEventListener('beforeprint', loadAll);
+})();
