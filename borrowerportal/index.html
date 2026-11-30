@@ -122,10 +122,11 @@
           <h2>How I approached the design</h2>
           <p>I worked closely with product managers, engineers and the servicing team to define the first release and understand where borrowers needed the most support. By reviewing common enquiries and using servicing data to identify recurring issues and complaints, I could better understand what borrowers struggled with and what the portal needed to address.</p>
           <p>I used these insights to prioritise features for the first release, map the main borrower journeys and work with engineers to understand technical constraints early in the process. From there, I developed the high-fidelity designs and an interactive prototype to test with borrowers.</p>
+          <p>I also defined the messages sent to borrowers, from verification texts to portal notifications, and had them reviewed by compliance and the head of servicing.</p>
         </div>
         <ol class="process process--num process--2" style="margin-top:44px">
           <li><strong>Prioritise the first release</strong><span>Mapped potential features in FigJam and worked with the product manager to decide what borrowers needed first.</span></li>
-          <li><strong>Shape secure access</strong><span>Worked through authentication options, security requirements and technical constraints with product managers and engineers, then mapped registration, login and recovery, including edge cases.</span></li>
+          <li><strong>Shape secure access</strong><span>Worked through authentication options, security requirements and technical constraints with product managers and engineers in regular technical meetings, then mapped registration, login and recovery, including edge cases.</span></li>
           <li><strong>Design mobile-first</strong><span>Designed for small screens first, refined the designs through team show-and-tells, and created seven reference layouts for engineers.</span></li>
           <li><strong>Prototype for testing</strong><span>Built an interactive prototype in Figma Make to test borrower journeys and error states, and to give engineers a working reference.</span></li>
         </ol>
@@ -178,7 +179,8 @@
         <div class="journey journey--single">
           <div>
             <h3 class="journey__title">01 — Finding the right authentication approach</h3>
-            <p>Sign-in had to balance ease of use, reliability and the security a mortgage servicing platform needs. Email delivery issues with magic links in the Broker Portal had highlighted the risks of relying on email-based authentication, and we used this learning to shape the Borrower Portal’s approach.</p>
+            <p>Sign-in had to balance ease of use, reliability and the security a mortgage servicing platform needs. In the Broker Portal, we had used magic links as a secure way to log in, but they led to a high volume of calls and complaints from brokers whose links didn’t arrive or didn’t work.</p>
+            <p>I raised this learning early, and we worked through the options in a series of engineering and technical meetings. Rather than rely on magic link again, we chose SMS verification, with passkeys as a faster and more reliable way to sign in.</p>
             <p class="hmw" style="margin-top:32px"><small>Our preferred option</small>Username and password, verified by a one-time code sent by SMS, with passkeys offered from the second <span style="white-space:nowrap">sign-in</span> as an optional, quicker alternative.</p>
           </div>
         </div>
