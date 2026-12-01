@@ -785,7 +785,7 @@ a { color: inherit; }
 .cs .decision h3 { margin: 0; font-size: 24px; }
 .decision__head p { margin: 0; }
 .decision__head p + p { margin-top: 16px; }
-/* Callout for a change made because of user testing */
+/* Callout for a change made because of user testing (Open Banking decisions) */
 .tested {
   margin: 20px 0;
   padding: 18px 22px 20px 24px;
