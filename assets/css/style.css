@@ -785,6 +785,23 @@ a { color: inherit; }
 .cs .decision h3 { margin: 0; font-size: 24px; }
 .decision__head p { margin: 0; }
 .decision__head p + p { margin-top: 16px; }
+/* Callout for a change made because of user testing */
+.tested {
+  margin: 20px 0;
+  padding: 18px 22px 20px 24px;
+  background: #eef1fc;
+  border-left: 6px solid var(--blue);
+}
+.tested__label {
+  display: block;
+  margin-bottom: 6px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.4;
+  color: var(--blue);
+}
+.decision__head .tested + p { margin-top: 0; }
 .decision--media-side {
   display: grid;
   grid-template-columns: 1fr 340px;
@@ -798,6 +815,7 @@ figcaption.note {
   font-size: 15px;
   color: #4a4a4a;
 }
+.band--blue figcaption.note { color: rgba(255, 255, 255, 0.85); }
 .zoom { display: block; cursor: zoom-in; }
 
 /* Before / after cost comparison */

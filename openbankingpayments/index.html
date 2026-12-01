@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap">
-  <link rel="stylesheet" href="/assets/css/style.css?v=cafad50495">
+  <link rel="stylesheet" href="/assets/css/style.css?v=ff5342fb39">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -205,7 +205,11 @@
           <div class="decision__head">
             <div><span class="decision__num">01</span><h3>Lead with Pay by Bank, keep card as a fallback</h3></div>
             <div>
-              <p>Brokers valued payment choice, while Landbay needed to reduce its reliance on higher-cost card payments. In the first design, we hid the card option, the most expensive for Landbay. In usability testing, people really struggled to find it, so I brought it back and made it easier to spot, while keeping Pay by Bank the most prominent option.</p>
+              <p>Brokers valued payment choice, while Landbay needed to reduce its reliance on higher-cost card payments.</p>
+              <div class="tested">
+                <span class="tested__label">Changed after usability testing</span>
+                <p>In the first design, we hid the card option, the most expensive for Landbay. In usability testing, people really struggled to find it, so I brought it back and made it easier to spot, while keeping Pay by Bank the most prominent option.</p>
+              </div>
               <p>Choosing a bank is the main path, and paying by card is a link at the bottom of the bank list: “I cannot find my bank. Pay by card.”</p>
             </div>
           </div>
@@ -220,7 +224,10 @@
             <div><span class="decision__num">02</span><h3>Simplify the options, but keep what people needed</h3></div>
             <div>
               <p>Alongside card, the old checkout offered bank transfer and the option to pay the valuation fee later. Only 28% of people chose to pay the valuation fee later, and it was hard to maintain, so we removed it.</p>
-              <p>At first, we removed bank transfer too: Pay by Bank does the same job, but payments are confirmed and reconciled automatically. Testing with users showed that removing it caused confusion and made paying harder for some people, so we brought it back, while keeping Pay by Bank the option that stands out most.</p>
+              <div class="tested">
+                <span class="tested__label">Changed after testing with users</span>
+                <p>At first, we removed bank transfer too: Pay by Bank does the same job, but payments are confirmed and reconciled automatically. Testing with users showed that removing it caused confusion and made paying harder for some people, so we brought it back, while keeping Pay by Bank the option that stands out most.</p>
+              </div>
               <p>We also chose not to enable Apple Pay and Google Pay for now, as they would have steered people back towards card payments.</p>
             </div>
           </div>
@@ -287,50 +294,9 @@
         <div class="prose">
           <h2>Results</h2>
           <p>Pay by Bank launched in June 2025. By July, it had overtaken card as the most-used payment method, with more than half of all payments, and it has stayed the most-used method every month since. From September 2025 it has held steady at around 60% of payments. Card fell from almost 90% of payments before launch to about a third, moving payments away from the higher-cost option. Measured by the amount paid rather than the number of payments, the picture is the same. The Finance team also reported fee processing 15% faster, with less manual reconciliation.</p>
-          <figure class="share-chart">
-            <figcaption>
-              <span class="share-chart__title">Share of fee payments by payment method</span>
-              <span class="share-chart__sub">Each month, January 2025 to November 2026</span>
-            </figcaption>
-            <ul class="share-chart__legend">
-              <li><i style="background:#257de0"></i>Pay by Bank</li>
-              <li><i style="background:#f47230"></i>Card</li>
-              <li><i style="background:#8c8c8c"></i>Bank transfer</li>
-            </ul>
-            <div class="share-chart__plot" tabindex="0" role="img" aria-label="Line chart of the share of fee payments by payment method, January 2025 to November 2026. Before Pay by Bank launched in June 2025, card made up 85% to 92% of payments. Pay by Bank overtook card in July 2025 and has stayed at around 60% since September 2025, while card fell to about a third and bank transfer stayed below 15%."></div>
-            <script type="application/json" class="share-chart__data">{"months":["Jan 2025","Feb 2025","Mar 2025","Apr 2025","May 2025","Jun 2025","Jul 2025","Aug 2025","Sep 2025","Oct 2025","Nov 2025","Dec 2025","Jan 2026","Feb 2026","Mar 2026","Apr 2026","May 2026","Jun 2026","Jul 2026","Aug 2026","Sep 2026","Oct 2026","Nov 2026"],"series":[{"name":"Pay by Bank","color":"#257de0","values":[null,null,null,null,null,21,55,52,61,59,60,63,63,64,63,61,57,60,61,60,59,61,60]},{"name":"Card","color":"#f47230","values":[92,90,86,87,85,69,38,43,33,35,36,33,31,29,33,33,36,33,29,29,31,33,33]},{"name":"Bank transfer","color":"#8c8c8c","values":[8,10,14,13,15,10,7,5,6,6,4,4,6,7,4,6,7,7,10,11,10,6,7]}],"launch":5,"launchLabel":"Pay by Bank launched"}</script>
-            <details class="share-chart__table">
-              <summary>Show the monthly figures</summary>
-              <table>
-                <thead><tr><th scope="col">Month</th><th scope="col">Pay by Bank</th><th scope="col">Card</th><th scope="col">Bank transfer</th></tr></thead>
-                <tbody>
-                <tr><th scope="row">Jan 2025</th><td>–</td><td>92%</td><td>8%</td></tr>
-                <tr><th scope="row">Feb 2025</th><td>–</td><td>90%</td><td>10%</td></tr>
-                <tr><th scope="row">Mar 2025</th><td>–</td><td>86%</td><td>14%</td></tr>
-                <tr><th scope="row">Apr 2025</th><td>–</td><td>87%</td><td>13%</td></tr>
-                <tr><th scope="row">May 2025</th><td>–</td><td>85%</td><td>15%</td></tr>
-                <tr><th scope="row">Jun 2025</th><td>21%</td><td>69%</td><td>10%</td></tr>
-                <tr><th scope="row">Jul 2025</th><td>55%</td><td>38%</td><td>7%</td></tr>
-                <tr><th scope="row">Aug 2025</th><td>52%</td><td>43%</td><td>5%</td></tr>
-                <tr><th scope="row">Sep 2025</th><td>61%</td><td>33%</td><td>6%</td></tr>
-                <tr><th scope="row">Oct 2025</th><td>59%</td><td>35%</td><td>6%</td></tr>
-                <tr><th scope="row">Nov 2025</th><td>60%</td><td>36%</td><td>4%</td></tr>
-                <tr><th scope="row">Dec 2025</th><td>63%</td><td>33%</td><td>4%</td></tr>
-                <tr><th scope="row">Jan 2026</th><td>63%</td><td>31%</td><td>6%</td></tr>
-                <tr><th scope="row">Feb 2026</th><td>64%</td><td>29%</td><td>7%</td></tr>
-                <tr><th scope="row">Mar 2026</th><td>63%</td><td>33%</td><td>4%</td></tr>
-                <tr><th scope="row">Apr 2026</th><td>61%</td><td>33%</td><td>6%</td></tr>
-                <tr><th scope="row">May 2026</th><td>57%</td><td>36%</td><td>7%</td></tr>
-                <tr><th scope="row">Jun 2026</th><td>60%</td><td>33%</td><td>7%</td></tr>
-                <tr><th scope="row">Jul 2026</th><td>61%</td><td>29%</td><td>10%</td></tr>
-                <tr><th scope="row">Aug 2026</th><td>60%</td><td>29%</td><td>11%</td></tr>
-                <tr><th scope="row">Sep 2026</th><td>59%</td><td>31%</td><td>10%</td></tr>
-                <tr><th scope="row">Oct 2026</th><td>61%</td><td>33%</td><td>6%</td></tr>
-                <tr><th scope="row">Nov 2026</th><td>60%</td><td>33%</td><td>7%</td></tr>
-                </tbody>
-              </table>
-            </details>
-            <p class="share-chart__note">Share of the number of payments each month, rounded to the nearest percent. Source: Landbay’s payments dashboard.</p>
+          <figure class="figure" style="margin-top:44px; max-width:672px">
+            <a class="zoom" href="/assets/img/obp-payments-share.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-payments-share.jpg" alt="Two area charts from the payments dashboard showing each payment method’s share since January 2025, by number of payments and by amount paid. After Pay by Bank launches in June 2025, card falls from about 90% to about a third, while Pay by Bank rises to around 60% and stays there." width="672" height="671" loading="lazy"></a>
+            <figcaption class="note">From Landbay’s payments dashboard: each payment method’s share of the number of payments (top) and of the amount paid (bottom), January 2025 to December 2026. Pay by Bank (green) overtook card (pink) the month after launch. December 2026 is a partial month.</figcaption>
           </figure>
           <p>The business case was based on projected 2025 volumes: full Pay by Bank adoption could reduce annual card processing costs from £112k to around £2.5k, potential savings of over £100k a year. Even after the cost of building it, first-year savings at full adoption were estimated at around £93k.</p>
         </div>
@@ -394,6 +360,5 @@
     </div>
   </footer>
   <script src="/assets/js/snapshot.js" defer></script>
-  <script src="/assets/js/share-chart.js" defer></script>
 </body>
 </html>
