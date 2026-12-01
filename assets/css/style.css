@@ -203,6 +203,13 @@ a { color: inherit; }
   background: var(--beige);
 }
 
+/* About fills the screen on desktop, so the footer shows without scrolling */
+@media (min-width: 901px) {
+  .page-about { display: flex; flex-direction: column; min-height: 100vh; min-height: 100svh; }
+  .page-about main { flex: 1 0 auto; display: flex; flex-direction: column; }
+  .page-about .hero-about { flex: 1 0 auto; min-height: 0; padding: 40px 0; }
+}
+
 .hero-about .container {
   position: relative;
   display: grid;
