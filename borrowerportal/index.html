@@ -37,7 +37,7 @@
     <section class="cs-hero cs-hero--split">
       <div class="container">
         <div>
-          <h1>Borrower portal</h1>
+          <h1>Borrower Portal</h1>
           <p class="subtitle">A simpler way for landlords to manage their mortgages</p>
           <p class="lead">When Landbay brought mortgage servicing in-house, landlords had no online access to their mortgage accounts. Routine enquiries about balances, payments and documents had to be handled by the servicing team.</p>
           <p class="lead" style="margin-top:18px">I designed Landbay’s Borrower Portal from the ground up, translating complex mortgage servicing requirements into a mobile-first self-service experience. I worked with product managers and engineers to define the first release, design secure account access and build an interactive prototype for borrower testing.</p>
@@ -52,10 +52,10 @@
     <section class="band band--sand band--tight" aria-label="Project snapshot">
       <div class="container">
         <dl class="snapshot">
-          <div><dt>My role</dt><dd>End-to-end product design, feature prioritisation, authentication journeys, responsive UX/UI, interactive prototyping in Figma Make and user testing.</dd></div>
-          <div><dt>Users</dt><dd>Buy-to-let landlords with one or multiple Landbay mortgage accounts.</dd></div>
-          <div><dt>Platform</dt><dd>Mobile-first responsive web portal: seven reference layouts from 390px to 1920px, checked down to 320px.</dd></div>
-          <div><dt>Status</dt><dd>First design draft complete, with borrower testing starting.</dd></div>
+          <div><dt>What I did</dt><dd>End-to-end product design, feature prioritisation, authentication journeys, responsive UX/UI, interactive prototyping in Figma Make and user testing</dd></div>
+          <div><dt>Users</dt><dd>Buy-to-let landlords with one or multiple Landbay mortgage accounts</dd></div>
+          <div><dt>Platform</dt><dd>Mobile-first responsive web portal: seven reference layouts from 390px to 1920px, checked down to 320px</dd></div>
+          <div><dt>Status</dt><dd>First design draft complete, with borrower testing starting</dd></div>
         </dl>
       </div>
     </section>
@@ -179,7 +179,7 @@
 
         <div class="journey journey--single">
           <div>
-            <h3 class="journey__title">01 — Finding the right authentication approach</h3>
+            <h3 class="journey__title">01 – Finding the right authentication approach</h3>
             <p>Sign-in had to balance ease of use, reliability and the security a mortgage servicing platform needs. In the Broker Portal, we had used magic links as a secure way to log in, but they led to a high volume of calls and complaints from brokers whose links didn’t arrive or didn’t work.</p>
             <p>I raised this learning early, and we worked through the options in a series of engineering and technical meetings. Rather than rely on magic links again, we chose SMS verification, with passkeys as a faster and more reliable way to sign in.</p>
             <p class="hmw" style="margin-top:32px"><small>Our preferred option</small>Username and password, verified by a one-time code sent by SMS, with passkeys offered from the second <span style="white-space:nowrap">sign-in</span> as an optional, quicker alternative.</p>
@@ -188,7 +188,7 @@
 
         <div class="journey journey--single">
           <div>
-            <h3 class="journey__title">02 — Registration flow</h3>
+            <h3 class="journey__title">02 – Registration flow</h3>
             <p>Borrowers enter their mortgage holder reference (MHR), create a username and password, and verify their registered mobile number using a one-time passcode (OTP). I also mapped expired and incorrect codes, resending codes, and borrowers who can no longer access their registered mobile number.</p>
           </div>
         </div>
@@ -213,12 +213,12 @@
           <li><b>Code expired?</b> Codes last 5 minutes. After 3 wrong codes, borrowers are asked to contact us.</li>
           <li><b>Number not listed?</b> A clear message tells borrowers to call, rather than leaving them stuck.</li>
         </ul>
-        <p class="flow-title" style="margin-top:44px">Hi-fi mobile designs</p>
+        <p class="flow-title" style="margin-top:44px">High-fi mobile designs</p>
         <figure class="figure">
           <img src="/assets/img/brw-register.jpg" alt="Five phone screens for creating an account: mortgage holder reference, create username, create password, verify your mobile number, and enter verification code" width="2465" height="924" loading="lazy">
           <figcaption class="note">Creating an account on a phone, one question per screen.</figcaption>
         </figure>
-        <p class="flow-title" style="margin-top:44px">Hi-fi desktop designs</p>
+        <p class="flow-title" style="margin-top:44px">High-fi desktop designs</p>
         <figure class="figure shot">
           <div class="screens-3">
             <a class="zoom" href="/assets/img/brw-reg-desktop-1-account.jpg" target="_blank" rel="noopener"><img src="/assets/img/brw-reg-desktop-1-account.jpg" alt="Desktop Create account screen with the mortgage holder reference filled in" width="1440" height="900" loading="lazy"></a>
@@ -233,7 +233,7 @@
 
         <div class="journey journey--single">
           <div>
-            <h3 class="journey__title">03 — Login and account recovery</h3>
+            <h3 class="journey__title">03 – Login and account recovery</h3>
             <p>Returning borrowers sign in with their username and password, then verify with a code sent by SMS or, once they have set one up, a passkey. I mapped password recovery, wrong codes, unrecognised devices, session timeouts and account lockout.</p>
           </div>
         </div>
@@ -257,21 +257,21 @@
           <li><b>Left signed in?</b> Borrowers are logged out automatically after 5 minutes on mobile and 30 on desktop.</li>
           <li><b>New device?</b> Borrowers can set up a passkey on each device they use.</li>
         </ul>
-        <p class="flow-title" style="margin-top:44px">Hi-fi desktop designs</p>
+        <p class="flow-title" style="margin-top:44px">High-fi desktop designs</p>
         <div class="pair">
           <figure class="figure shot">
             <img src="/assets/img/brw-login.jpg" alt="Desktop login screen with username and password fields, and links to create an account or reset a password" width="1680" height="1050" loading="lazy">
             <figcaption class="note">Log in, with account creation and password reset one click away.</figcaption>
           </figure>
           <figure class="figure shot">
-            <img src="/assets/img/brw-passkey.jpg" alt="Passkey screen: Sign in faster and more securely, with Create passkey and Create passkey later buttons" width="1680" height="1050" loading="lazy">
+            <img src="/assets/img/brw-passkey.jpg" alt="Passkey screen: Sign in faster and more securely, with a Create passkey button and a Create passkey later link" width="1680" height="1050" loading="lazy">
             <figcaption class="note">Offering a passkey, with an easy way to say “later”.</figcaption>
           </figure>
         </div>
 
         <div class="journey journey--single">
           <div>
-            <h3 class="journey__title">04 — Passkeys</h3>
+            <h3 class="journey__title">04 – Passkeys</h3>
             <p>Passkeys are offered from the second sign-in as an optional, quicker way to verify, without replacing the password journey. I also mapped what borrowers see on a device that doesn’t have a passkey yet.</p>
           </div>
         </div>
@@ -289,7 +289,7 @@
     <section class="band">
       <div class="container">
         <div class="prose">
-          <h2>Mapping the wider borrower portal</h2>
+          <h2>Mapping the wider Borrower Portal</h2>
           <p>With sign-in defined, I used FigJam to map the relationships between the portfolio overview, individual mortgage accounts, payments, documents and account settings, and to decide what borrowers should see first after signing in.</p>
         </div>
         <p class="flow-title" style="margin-top:44px">FigJam ideation</p>
@@ -310,7 +310,7 @@
 
         <div class="decision">
           <div class="decision__head">
-            <div><span class="decision__num">01 — Dashboard</span><h3>Bringing mortgage accounts front and centre</h3></div>
+            <div><span class="decision__num">01 – Dashboard</span><h3>Bringing mortgage accounts front and centre</h3></div>
             <div>
               <p>I explored different dashboard layouts in low-fi. Following team feedback, I made the mortgage accounts the landing page, replacing the hub of navigation tiles so borrowers see their mortgages straight after signing in.</p>
               <p>Because many landlords own several properties, the page brings all their mortgages into one view, with portfolio totals at the top, reducing the need to contact the servicing team about individual accounts.</p>
@@ -393,7 +393,7 @@
           <div class="decision__head">
             <div><span class="decision__num">04</span><h3>Designing mobile-first, down to 320px</h3></div>
             <div>
-              <p>I designed for smaller screens first, then adapted the layouts for desktop. I set rules for readability and accessibility: body text of at least 16px, touch targets of at least 44px, and colours guided by the WCAG 2.2 AA contrast requirements. I also checked that the layouts adapted down to 320px wide without borrowers needing to zoom.</p>
+              <p>I designed for smaller screens first, then adapted the layouts for desktop. I set rules for readability and accessibility: body text of at least 16px, touch targets of at least 44px and colours guided by the WCAG 2.2 AA contrast requirements. I also checked that the layouts adapted down to 320px wide without borrowers needing to zoom.</p>
             </div>
           </div>
           <figure class="figure">
@@ -488,7 +488,7 @@
       <div class="container">
         <nav class="project-nav" aria-label="More case studies">
           <a href="/openbankingpayments/"><small>Previous case study</small>← Open banking payments</a>
-          <a class="next" href="/brokerportal/"><small>Next case study</small>Broker portal →</a>
+          <a class="next" href="/brokerportal/"><small>Next case study</small>Broker Portal →</a>
         </nav>
       </div>
     </section>
@@ -498,7 +498,7 @@
     <p class="copyright">&copy; Sibel Yildizel</p>
     <div class="footer-contact">
       <div>
-        <h2>Let's connect</h2>
+        <h2>Let’s connect</h2>
         <a href="mailto:sibel.yildizel@gmail.com">sibel.yildizel@gmail.com</a>
       </div>
       <div>
