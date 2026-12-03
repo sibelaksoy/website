@@ -1224,6 +1224,7 @@ figcaption.note {
 @media (min-width: 901px) {
   .impact--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; }
   .impact--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .impact--2 span { max-width: none; } /* use the full column so each line of text fits on 2 lines */
 }
 .band:not(.band--blue) .impact strong { color: var(--blue); }
 
