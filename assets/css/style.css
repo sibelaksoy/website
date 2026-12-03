@@ -420,7 +420,7 @@ a { color: inherit; }
   flex-direction: column;
   justify-content: center; /* equal space above and below the text, whatever the card height */
   align-items: flex-start;
-  padding: 54px 70px 54px 48px;
+  padding: 40px 70px 40px 48px; /* 54px before the "Impact:" line was added; trimmed so the cards, and the image crops, stay the same height */
 }
 /* Blue bar beside the title and tagline, as tall as both */
 .project-head { position: relative; margin-bottom: 22px; }
@@ -450,8 +450,12 @@ a { color: inherit; }
 .project .live-link { margin-top: 18px; }
 .project .live-link a { color: var(--blue); }
 .project .btn { margin-top: 22px; }
+/* One line on each case study card: "Impact: …" (or "Status: …") */
+.project .project-impact { margin-top: 14px; line-height: 26px; }
+.project-impact .label { font-family: var(--font-display); font-weight: 600; color: var(--blue); }
+.project-impact b { font-weight: 700; }
 
-/* The image fills its side without setting the card height, so the text sets it: 54px above and below */
+/* The image fills its side without setting the card height, so the text sets it: 40px above and below */
 .project-media { position: relative; overflow: hidden; }
 .project-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 
@@ -1219,6 +1223,7 @@ figcaption.note {
    when the band isn't blue */
 @media (min-width: 901px) {
   .impact--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; }
+  .impact--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 .band:not(.band--blue) .impact strong { color: var(--blue); }
 
