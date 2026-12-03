@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap">
-  <link rel="stylesheet" href="/assets/css/style.css?v=72955ab708">
+  <link rel="stylesheet" href="/assets/css/style.css?v=5621dfd0e2">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -40,6 +40,7 @@
           <h1>Design system</h1>
           <p class="subtitle">An atomic Figma component library shared across Landbay’s broker, borrower and internal products</p>
           <p class="lead">I built and maintained Landbay’s design system in Figma, from colours and type to buttons, form fields and complete modal templates. It follows atomic design: small atoms combine into form items, and form items into templates. Designers reuse the same parts on every product, and each component has specs that show engineers its sizes, states and spacing.</p>
+          <p class="live-links">Now in React: <a href="#react">see the button working ↓</a></p>
         </div>
         <div class="cs-hero__media">
           <img src="/assets/img/thumb-design-system.jpg" alt="Components from the design system on a yellow background: notifications, a six-digit code input, progress steps and purple buttons in every state" width="1000" height="1000">
@@ -192,9 +193,40 @@
     <section class="band band--sand">
       <div class="container">
         <div class="prose">
-          <h2>From Figma to code</h2>
+          <h2 id="react">From Figma to code</h2>
           <p>I’m now building a React component library from this design system, starting with the button. Its design tokens mirror the Figma variables, so colours, spacing and radius keep the same names in design and in code.</p>
+          <p>This is the button as a working React component. Hover over it, press it, or move to it with the Tab key to see the same states as in Figma.</p>
         </div>
+
+        <figure class="figure react-demo">
+          <iframe src="/designsystem/react/" title="The button built in React: primary, secondary and disabled, each in large, medium and small" height="300" loading="lazy"></iframe>
+          <figcaption class="note">The button in React, styled with the same tokens as in Figma. Campton is a licensed font, so the web version uses Poppins.</figcaption>
+        </figure>
+
+        <h3 class="h-mid">Figma properties become React props</h3>
+        <div class="prop-map-grid">
+          <dl class="prop-map">
+            <div><dt>Button/Primary and Button/Secondary</dt><dd><code>variant="primary"</code> or <code>"secondary"</code>: two component sets in Figma, one component in React</dd></div>
+            <div><dt>Size: SM, MD, LG</dt><dd><code>size="sm"</code>, <code>"md"</code> or <code>"lg"</code></dd></div>
+            <div><dt>Label text</dt><dd><code>label="Continue"</code></dd></div>
+            <div><dt>State: Disabled</dt><dd><code>disabled</code>: the product turns it on, for example until a form is complete</dd></div>
+            <div><dt>State: Hover, Pressed, Focused</dt><dd>No prop: CSS shows them when someone hovers over, presses or tabs to the button</dd></div>
+            <div><dt>Variable: color/interactive/brand/default</dt><dd><code>--color-interactive-brand-default</code></dd></div>
+          </dl>
+          <figure class="figure">
+            <pre class="code"><code>function Button({label, variant, size, disabled}){
+  return (
+    &lt;button className="btn" data-variant={variant} data-size={size} disabled={disabled}&gt;
+      {label}
+    &lt;/button&gt;
+  )
+}
+
+&lt;Button label="Continue" variant="primary" size="md" /&gt;</code></pre>
+            <figcaption class="note">The Button component I wrote, and one instance of it.</figcaption>
+          </figure>
+        </div>
+        <p class="react-next">Next in React: the tag, toggle switch, input and form field.</p>
       </div>
     </section>
 

@@ -1272,3 +1272,25 @@ figcaption.note {
     print-color-adjust: exact;
   }
 }
+
+/* Design system: live React demo and the Figma-to-React map */
+.react-demo iframe {
+  display: block;
+  width: 100%;
+  border: 1px solid #e4e4e4;
+  background: var(--white);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+}
+.prop-map-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; align-items: start; }
+.prop-map-grid .figure { margin: 0; }
+.prop-map { margin: 0; }
+.prop-map div { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 16px; padding: 12px 0; border-top: 1px solid #ddd8cf; }
+.prop-map div:last-child { border-bottom: 1px solid #ddd8cf; }
+.prop-map dt { font-weight: 700; }
+.prop-map dd { margin: 0; }
+.prop-map code, .code code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; }
+.code { margin: 0; padding: 20px 22px; background: #1f1d1a; color: #f3f1eb; border-radius: 6px; overflow-x: auto; font-size: 14px; line-height: 22px; }
+.react-next { margin: 32px 0 0; }
+@media (max-width: 900px) {
+  .prop-map-grid { grid-template-columns: 1fr; gap: 32px; }
+}

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Button, built in React | Sibel Yildizel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap">
+  <!-- The Button component is written in React (JSX). Its JSX has been compiled to plain
+       JavaScript ahead of time, so the page loads only React itself. -->
+  <script src="/assets/js/react-18.3.1.production.min.js"></script>
+  <script src="/assets/js/react-dom-18.3.1.production.min.js"></script>
+  <style>
+    /* ============================================================
+       1. FOUNDATIONS: the Figma variables, as CSS variables
+       Same names as in Figma: "/" becomes "-".
+       e.g. color/interactive/brand/default → --color-interactive-brand-default
+       ============================================================ */
+    :root {
+      /* Button / Primary */
+      --color-interactive-brand-default: #7d00f2;
+      --color-interactive-brand-hover: #9733f5;
+      --color-action-primary-border-pressed: #e9d5fd;
+      --color-interactive-disabled: #f3f3f3;
+      --color-action-primary-border-disabled: #dcdcdc;
+      --color-action-primary-foreground-disabled: #bcbcbc;
+      --color-foreground-on-strong: #ffffff;
+
+      /* Button / Secondary */
+      --main-buttons-secondary-background: #ffffff;
+      --main-buttons-secondary-background-hover: #262626;
+      --main-buttons-secondary-background-disabled: #f3f3f3;
+      --main-buttons-secondary-border: #262626;
+      --main-buttons-secondary-foreground: #262626;
+      --main-buttons-secondary-foreground-disabled: #bcbcbc;
+      --color-text-inverse: #ffffff;
+      --color-border-default: #dcdcdc;
+
+      /* Spacing and radius */
+      --spacing-2: 8px;
+      --spacing-4: 16px;
+      --radius-round: 100px;            /* Figma: _deprecated/radius/round */
+
+      /* Effects: Figma's 4-sided drop shadows */
+      --glow-brand: 0 3px 5px rgba(125, 0, 242, 0.15), -3px 0 5px rgba(125, 0, 242, 0.15),
+                    0 -3px 5px rgba(125, 0, 242, 0.15), 3px 0 5px rgba(125, 0, 242, 0.15);
+      --glow-black: 0 3px 5px rgba(0, 0, 0, 0.2), -3px 0 5px rgba(0, 0, 0, 0.2),
+                    0 -3px 5px rgba(0, 0, 0, 0.2), 3px 0 5px rgba(0, 0, 0, 0.2);
+
+      /* Type */
+      --font-brand: "Campton", "Poppins", system-ui, sans-serif;
+
+    }
+
+    /* ============================================================
+       2. ATOM: Button
+       Figma: Type=Primary, Size=MD, State=Default
+       Code:  <button data-variant="primary" data-size="md">
+       ============================================================ */
+    .btn {
+      /* Figma draws strokes INSIDE the shape. A CSS border sits outside and makes
+         the button bigger, so we draw the stroke as an outline pulled inwards. */
+      --btn-stroke: transparent;
+      --btn-stroke-width: 2px;
+      outline: var(--btn-stroke-width) solid var(--btn-stroke);
+      outline-offset: calc(var(--btn-stroke-width) * -1);
+      border: 0;
+
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: var(--spacing-2) var(--spacing-4);
+      border-radius: var(--radius-round);
+      font-family: var(--font-brand);
+      font-weight: 600;
+      font-size: 16px;
+      line-height: 24px;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+
+    /* Size */
+    .btn[data-size="sm"] { padding: 5px 12px; font-size: 14px; line-height: 22px; }
+    .btn[data-size="lg"] { padding: 14px 24px; font-size: 19px; line-height: 28px; letter-spacing: 0.19px; }
+
+    /* Primary: Default, Hover, Pressed, Focused, Disabled */
+    .btn[data-variant="primary"] {
+      background: var(--color-interactive-brand-default);
+      color: var(--color-foreground-on-strong);
+    }
+    .btn[data-variant="primary"]:hover:not(:disabled) {
+      background: var(--color-interactive-brand-hover);
+    }
+    .btn[data-variant="primary"]:active:not(:disabled) {
+      background: var(--color-interactive-brand-hover);
+      --btn-stroke: var(--color-action-primary-border-pressed);
+    }
+    .btn[data-variant="primary"]:focus-visible {
+      box-shadow: var(--glow-brand);
+    }
+    .btn[data-variant="primary"]:disabled {
+      background: var(--color-interactive-disabled);
+      color: var(--color-action-primary-foreground-disabled);
+      --btn-stroke: var(--color-action-primary-border-disabled);
+      --btn-stroke-width: 1px;
+      cursor: not-allowed;
+    }
+
+    /* Secondary: Default, Hover, Pressed, Focused, Disabled */
+    .btn[data-variant="secondary"] {
+      background: var(--main-buttons-secondary-background);
+      color: var(--main-buttons-secondary-foreground);
+      --btn-stroke: var(--main-buttons-secondary-border);
+    }
+    .btn[data-variant="secondary"]:hover:not(:disabled) {
+      background: var(--main-buttons-secondary-background-hover);
+      color: var(--color-text-inverse);
+    }
+    .btn[data-variant="secondary"]:active:not(:disabled) {
+      background: var(--main-buttons-secondary-background-hover);
+      color: var(--color-text-inverse);
+      --btn-stroke: var(--color-border-default);
+    }
+    .btn[data-variant="secondary"]:focus-visible {
+      --btn-stroke-width: 1.5px;
+      box-shadow: var(--glow-black);
+    }
+    .btn[data-variant="secondary"]:disabled {
+      background: var(--main-buttons-secondary-background-disabled);
+      color: var(--main-buttons-secondary-foreground-disabled);
+      --btn-stroke: var(--color-border-default);
+      --btn-stroke-width: 1px;
+      cursor: not-allowed;
+    }
+
+    /* Demo layout */
+    html, body { margin: 0; background: #ffffff; }
+    body { padding: 28px; font-family: Arial, Helvetica, sans-serif; color: #262626; }
+    main { display: flow-root; }
+    .row-label { margin: 0 0 10px; font-size: 12px; line-height: 16px; letter-spacing: 0.06em; text-transform: uppercase; color: #696868; }
+    .row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 0 0 24px; }
+    .row:last-child { margin-bottom: 0; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script>
+function Button({
+  label,
+  variant,
+  size,
+  disabled
+}) {
+  return React.createElement("button", {
+    className: "btn",
+    "data-variant": variant,
+    "data-size": size,
+    disabled: disabled
+  }, label);
+}
+function Demo() {
+  return React.createElement("main", null, React.createElement("p", {
+    className: "row-label"
+  }, "Primary"), React.createElement("section", {
+    className: "row"
+  }, React.createElement(Button, {
+    label: "Continue",
+    variant: "primary",
+    size: "lg"
+  }), React.createElement(Button, {
+    label: "Continue",
+    variant: "primary",
+    size: "md"
+  }), React.createElement(Button, {
+    label: "Continue",
+    variant: "primary",
+    size: "sm"
+  })), React.createElement("p", {
+    className: "row-label"
+  }, "Secondary"), React.createElement("section", {
+    className: "row"
+  }, React.createElement(Button, {
+    label: "Continue",
+    variant: "secondary",
+    size: "lg"
+  }), React.createElement(Button, {
+    label: "Continue",
+    variant: "secondary",
+    size: "md"
+  }), React.createElement(Button, {
+    label: "Continue",
+    variant: "secondary",
+    size: "sm"
+  })), React.createElement("p", {
+    className: "row-label"
+  }, "Disabled"), React.createElement("section", {
+    className: "row"
+  }, React.createElement(Button, {
+    label: "Continue",
+    variant: "primary",
+    size: "lg",
+    disabled: true
+  }), React.createElement(Button, {
+    label: "Continue",
+    variant: "primary",
+    size: "md",
+    disabled: true
+  }), React.createElement(Button, {
+    label: "Continue",
+    variant: "primary",
+    size: "sm",
+    disabled: true
+  })));
+}
+ReactDOM.createRoot(document.getElementById("root")).render(React.createElement(Demo, null));
+  </script>
+  <script>
+    // When shown inside the case study, make the frame as tall as the buttons need.
+    (function () {
+      var frame = window.frameElement;
+      if (!frame || !window.ResizeObserver) return;
+      new ResizeObserver(function () {
+        frame.style.height = Math.ceil(document.body.getBoundingClientRect().height) + "px";
+      }).observe(document.body);
+    })();
+  </script>
+</body>
+</html>
