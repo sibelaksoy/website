@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap">
-  <link rel="stylesheet" href="/assets/css/style.css?v=5621dfd0e2">
+  <link rel="stylesheet" href="/assets/css/style.css?v=37796adfff">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -31,14 +31,14 @@
     </nav>
   </header>
 
-  <main id="main" class="cs">
+  <main id="main" class="cs cs--ds">
 
     <!-- Hero -->
     <section class="cs-hero cs-hero--split">
       <div class="container">
         <div>
           <h1>Design system</h1>
-          <p class="subtitle">From Figma components to a working React library</p>
+          <p class="subtitle">From Figma components to a working&nbsp;React&nbsp;library</p>
           <p class="lead">I designed and built a reusable component library in Figma, covering everything from foundational design tokens and typography to buttons, form elements and complex interface patterns.</p>
           <p class="lead" style="margin-top:16px">Using atomic design principles, I structured components with consistent properties, variants and states, creating a scalable foundation for multiple digital products.</p>
           <p class="lead" style="margin-top:16px">I then brought selected components into React, translating Figma designs into functional, reusable code and exploring a closer connection between design and development.</p>
@@ -93,7 +93,7 @@
 
         <h3 class="h-mid">02 · Form item</h3>
         <figure class="figure shot">
-          <a class="zoom" href="/assets/img/ds-input-layouts.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-input-layouts.jpg" alt="The input form item with a label and info icon, laid out in one, two and four columns, in large, medium external and medium internal sizes, with and without a yellow accent bar" width="1555" height="1314" loading="lazy"></a>
+          <a class="zoom" href="/assets/img/ds-form-item-layouts.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-form-item-layouts.jpg" alt="The input form item with a label and info icon, laid out in one, two and four columns, in large, medium external and medium internal sizes, with and without a yellow accent bar" width="1555" height="1124" loading="lazy"></a>
           <figcaption class="note">The form item combines the input atom with labels and supporting information. It supports 1, 2 and 4-column layouts across three sizes, adapting to different form requirements.</figcaption>
         </figure>
       </div>
@@ -134,7 +134,7 @@
             <figcaption class="note">Colour styles and their usage.</figcaption>
           </figure>
           <figure class="figure shot">
-            <a class="zoom" href="/assets/img/ds-type-scale.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-type-scale.jpg" alt="Two tables of heading, subtitle, body, button, caption and overline sizes and line heights: mobile on the left, desktop on the right" width="1240" height="890" loading="lazy"></a>
+            <a class="zoom" href="/assets/img/ds-type-scale-tables.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-type-scale-tables.jpg" alt="Two tables of heading, subtitle, body, button, caption and overline sizes and line heights: mobile on the left, desktop on the right" width="1240" height="890" loading="lazy"></a>
             <figcaption class="note">The type scale: mobile on the left, desktop on the right.</figcaption>
           </figure>
         </div>
@@ -151,14 +151,14 @@
 
         <h3 class="h-mid">Buttons</h3>
         <figure class="figure shot">
-          <a class="zoom" href="/assets/img/ds-button-primary.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-button-primary.jpg" alt="The primary button in default, hover, focused, pressed and disabled states, in four sizes, as text only, with a plus icon and with a chevron" width="1050" height="397" loading="lazy"></a>
+          <a class="zoom" href="/assets/img/ds-buttons-primary.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-buttons-primary.jpg" alt="The primary button in default, hover, focused, pressed and disabled states, in four sizes, as text only, with a plus icon and with a chevron" width="1050" height="348" loading="lazy"></a>
           <figcaption class="note">The primary button includes 50 variants across 3 types, 4 sizes and 5 states. It forms part of a wider library of seven button sets, with 459 variants in total.</figcaption>
         </figure>
 
         <h3 class="h-mid">Forms and feedback</h3>
-        <div class="gallery">
+        <div class="trio" style="--trio-cols: minmax(0, 1.5037fr) minmax(0, 1.1111fr)">
           <figure class="figure shot">
-            <a class="zoom" href="/assets/img/ds-input-code.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-input-code.jpg" alt="A six-digit code input in default, hover, focused, filled, disabled and error states, in two sizes" width="1012" height="831" loading="lazy"></a>
+            <a class="zoom" href="/assets/img/ds-code-input.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-code-input.jpg" alt="A six-digit code input in default, hover, focused, filled, disabled and error states, in two sizes" width="1012" height="673" loading="lazy"></a>
             <figcaption class="note">One-time passcode input with individual digit fields, supporting 6 interaction states across 2 sizes, including validation and error feedback.</figcaption>
           </figure>
           <figure class="figure shot">
@@ -199,7 +199,7 @@
           <p>This is the button as a working React component. Hover over it, press it, or move to it with the Tab key to see the same states as in Figma.</p>
         </div>
 
-        <figure class="figure react-demo">
+        <figure class="figure react-demo" style="margin-top:44px">
           <iframe src="/designsystem/react/" title="The button built in React: primary, secondary and disabled, each in large, medium and small" height="300" loading="lazy"></iframe>
           <figcaption class="note">React implementation of the button component, using shared design tokens to maintain visual consistency with the Figma library. The web implementation uses Poppins as the original Campton font is commercially licensed.</figcaption>
         </figure>
@@ -212,12 +212,17 @@
             <div><dt>Label text</dt><dd><code>label="Continue"</code></dd></div>
             <div><dt>State: Disabled</dt><dd><code>disabled</code>: the product turns it on, for example until a form is complete</dd></div>
             <div><dt>State: Hover, Pressed, Focused</dt><dd>No prop: CSS shows them when someone hovers over, presses or tabs to the button</dd></div>
-            <div><dt>Variable: color/interactive/brand/default</dt><dd><code>--color-interactive-brand-default</code></dd></div>
+            <div><dt>Variable: color/<wbr>interactive/<wbr>brand/<wbr>default</dt><dd><code>--color-interactive-brand-default</code></dd></div>
           </dl>
           <figure class="figure">
-            <pre class="code"><code>function Button({label, variant, size, disabled}){
+            <pre class="code"><code>function Button({label, variant, size, disabled}) {
   return (
-    &lt;button className="btn" data-variant={variant} data-size={size} disabled={disabled}&gt;
+    &lt;button
+      className="btn"
+      data-variant={variant}
+      data-size={size}
+      disabled={disabled}
+    &gt;
       {label}
     &lt;/button&gt;
   )
@@ -227,7 +232,7 @@
             <figcaption class="note">The Button component I wrote, and one instance of it.</figcaption>
           </figure>
         </div>
-        <p class="react-next">Next in React: the tag, toggle switch, input and form field.</p>
+        <p class="react-next" style="margin-top:32px">Next in React: the tag, toggle switch, input and form field.</p>
       </div>
     </section>
 

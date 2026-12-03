@@ -939,6 +939,7 @@ figcaption.note {
 .decision__head .quote { margin-top: 20px; font-size: 17px; }
 .pair figcaption.note { font-style: normal; margin-top: 14px; padding-right: 0; }
 .cs .h-mid { margin: 64px 0 24px; font-size: 28px; }
+.cs--ds .h-mid { font-size: 24px; } /* design system page: subheadings match the 24px numbered headings on the Affordability page (her request 2026-12-03) */
 .band--sand .decision--media-side .decision__head h3 { font-size: 22px; }
 
 /* Short words instead of numbers in the impact band */
@@ -1292,5 +1293,5 @@ figcaption.note {
 .code { margin: 0; padding: 20px 22px; background: #1f1d1a; color: #f3f1eb; border-radius: 6px; overflow-x: auto; font-size: 14px; line-height: 22px; }
 .react-next { margin: 32px 0 0; }
 @media (max-width: 900px) {
-  .prop-map-grid { grid-template-columns: 1fr; gap: 32px; }
+  .prop-map-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
 }
