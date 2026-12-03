@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Design system | Sibel Yildizel</title>
+  <meta name="description" content="Case study: Landbay's atomic design system in Figma, with colours, type, components, states and specs shared across broker, borrower and internal products.">
+  <link rel="canonical" href="https://www.sibelyildizel.com/designsystem/">
+  <meta property="og:title" content="Design system | Sibel Yildizel">
+  <meta property="og:description" content="An atomic Figma component library shared across Landbay's broker, borrower and internal products.">
+  <meta property="og:site_name" content="Sibel Yildizel">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.sibelyildizel.com/designsystem/">
+  <meta property="og:image" content="https://www.sibelyildizel.com/assets/img/thumb-design-system.jpg">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap">
+  <link rel="stylesheet" href="/assets/css/style.css?v=72955ab708">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="logo" href="/" aria-label="Sibel Yildizel, home">SY</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="/">About</a></li>
+        <li><a href="/case-studies/" aria-current="page">Case studies</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="cs">
+
+    <!-- Hero -->
+    <section class="cs-hero cs-hero--split">
+      <div class="container">
+        <div>
+          <h1>Design system</h1>
+          <p class="subtitle">An atomic Figma component library shared across Landbay’s broker, borrower and internal products</p>
+          <p class="lead">I built and maintained Landbay’s design system in Figma, from colours and type to buttons, form fields and complete modal templates. It follows atomic design: small atoms combine into form items, and form items into templates. Designers reuse the same parts on every product, and each component has specs that show engineers its sizes, states and spacing.</p>
+        </div>
+        <div class="cs-hero__media">
+          <img src="/assets/img/thumb-design-system.jpg" alt="Components from the design system on a yellow background: notifications, a six-digit code input, progress steps and purple buttons in every state" width="1000" height="1000">
+        </div>
+      </div>
+    </section>
+
+    <!-- Snapshot -->
+    <section class="band band--sand band--tight" aria-label="Project snapshot">
+      <div class="container">
+        <dl class="snapshot">
+          <div><dt>What I did</dt><dd>Components, variants and properties, design tokens, documentation and specs</dd></div>
+          <div><dt>Users</dt><dd>Designers and engineers working on Landbay’s products</dd></div>
+          <div><dt>Platform</dt><dd>Figma, with a React version in progress</dd></div>
+          <div><dt>Status</dt><dd>In use</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Scale -->
+    <section class="band band--blue">
+      <div class="container">
+        <h2>At a glance</h2>
+        <ul class="impact">
+          <li><strong>260+</strong><span>component sets, in five groups: general, forms, data display, feedback and navigation</span></li>
+          <li><strong>5,000+</strong><span>variants, covering sizes, states, icons and layouts</span></li>
+          <li><strong>2</strong><span>text densities: 16px for brokers and borrowers, 14px for internal tools</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Atomic structure -->
+    <section class="band">
+      <div class="container">
+        <div class="prose">
+          <h2>Built from atoms up</h2>
+          <p>The library is organised the way it’s built. Atoms are the smallest parts, such as an input box with all its states. Form items add a label, an info icon and a layout. Templates then combine form items, buttons and alerts into complete pieces, such as a modal with a form. Because every level is made from the one below, a change to an atom reaches every form and template that uses it.</p>
+        </div>
+
+        <h3 class="h-mid">01 · Atom</h3>
+        <figure class="figure shot">
+          <a class="zoom" href="/assets/img/ds-input-states.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-input-states.jpg" alt="The input atom in five sizes, each in default, hover, focused, typing, filled, disabled and locked states, plus an error state" width="1600" height="537" loading="lazy"></a>
+          <figcaption class="note">The input atom: 36 variants, with 8 states (default, hover, focused, typing, filled, disabled, locked and error) in 5 sizes.</figcaption>
+        </figure>
+
+        <h3 class="h-mid">02 · Form item</h3>
+        <figure class="figure shot">
+          <a class="zoom" href="/assets/img/ds-input-layouts.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-input-layouts.jpg" alt="The input form item with a label and info icon, laid out in one, two and four columns, in large, medium external and medium internal sizes, with and without a yellow accent bar" width="1555" height="1314" loading="lazy"></a>
+          <figcaption class="note">The input form item adds a label and an info icon, in 1, 2 or 4 columns and 3 sizes.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Densities -->
+    <section class="band band--sand">
+      <div class="container">
+        <div class="prose">
+          <h2>One library, two densities</h2>
+          <p>Brokers and borrowers use Landbay’s external portals, while staff work in internal tools full of data. Instead of keeping two libraries, the components come in two medium sizes: MD-ext, with 16px text for the external portals, and MD-int, with denser 14px text for the internal ones. Both follow the WCAG guidance that lines of text should be no more than 80 characters wide.</p>
+        </div>
+        <figure class="figure shot">
+          <a class="zoom" href="/assets/img/ds-modal-densities.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-modal-densities.jpg" alt="Four modal templates: on the left the Broker Portal versions with 16px text, on the right the internal portal versions with 14px text, each with tabs, a list, an alert, form fields and Close and confirm buttons" width="1415" height="1600" loading="lazy"></a>
+          <figcaption class="note">The generic modal template, made entirely from smaller components: Broker Portal size on the left, internal portal size on the right.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Foundations -->
+    <section class="band">
+      <div class="container">
+        <div class="prose">
+          <h2>Foundations</h2>
+          <p>Every colour comes in a ramp of ten steps, and each step that’s in use has a documented purpose, such as an error background, a success border or a hover state. Type sizes follow two modular scales from a 16px base: a minor second for mobile and a minor third for desktop. Line heights are rounded to multiples of 4 to fit the spacing grid.</p>
+        </div>
+        <div class="trio" style="--trio-cols: minmax(0, 0.4445fr) minmax(0, 1.0141fr)">
+          <figure class="figure shot">
+            <a class="zoom" href="/assets/img/ds-colours.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-colours.jpg" alt="Colour styles page: ten-step ramps for Electric Violet, Sunglow, Jade, SkyBlue, Vivid Pink, Pumpkin and grey, each step with its usage" width="889" height="2000" loading="lazy"></a>
+            <figcaption class="note">Colour styles and their usage.</figcaption>
+          </figure>
+          <figure class="figure shot">
+            <a class="zoom" href="/assets/img/ds-type-scale.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-type-scale.jpg" alt="Font scale page: two tables of heading, subtitle, body, button, caption and overline sizes and line heights, one for mobile and one for desktop" width="1440" height="1420" loading="lazy"></a>
+            <figcaption class="note">The type scale for mobile and desktop.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Components -->
+    <section class="band band--mist">
+      <div class="container">
+        <div class="prose">
+          <h2>Components</h2>
+          <p>A selection of the components, each built with variants and properties, so designers switch size, state or icon in the properties panel instead of detaching and redrawing.</p>
+        </div>
+
+        <h3 class="h-mid">Buttons</h3>
+        <figure class="figure shot">
+          <a class="zoom" href="/assets/img/ds-button-primary.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-button-primary.jpg" alt="The primary button in default, hover, focused, pressed and disabled states, in four sizes, as text only, with a plus icon and with a chevron" width="1050" height="397" loading="lazy"></a>
+          <figcaption class="note">The primary button: 50 variants across 3 types, 4 sizes and 5 states. It’s one of seven button sets, from primary to dashed, with 459 variants between them.</figcaption>
+        </figure>
+
+        <h3 class="h-mid">Forms and feedback</h3>
+        <div class="gallery">
+          <figure class="figure shot">
+            <a class="zoom" href="/assets/img/ds-input-code.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-input-code.jpg" alt="A six-digit code input in default, hover, focused, filled, disabled and error states, in two sizes" width="1012" height="831" loading="lazy"></a>
+            <figcaption class="note">A code input for one-time passcodes, with 6 states in 2 sizes.</figcaption>
+          </figure>
+          <figure class="figure shot">
+            <a class="zoom" href="/assets/img/ds-notifications.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-notifications.jpg" alt="Basic, info, success, warning and error notifications, some closing automatically and some with a button" width="1140" height="1026" loading="lazy"></a>
+            <figcaption class="note">Notifications in 5 types, closing on their own or with a button.</figcaption>
+          </figure>
+          <figure class="figure shot">
+            <a class="zoom" href="/assets/img/ds-steps.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-steps.jpg" alt="Progress steps marked completed, current, disabled and error, in a large layout with descriptions and a compact one" width="470" height="561" loading="lazy"></a>
+            <figcaption class="note">Progress steps: completed, current, disabled and error.</figcaption>
+          </figure>
+          <figure class="figure shot">
+            <a class="zoom" href="/assets/img/ds-phone.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-phone.jpg" alt="A phone number field with a country code dropdown showing the UK flag, in three sizes" width="536" height="382" loading="lazy"></a>
+            <figcaption class="note">A phone field with a country code, with 7 states in 3 sizes.</figcaption>
+          </figure>
+        </div>
+
+        <figure class="figure shot" style="margin-top:44px">
+          <a class="zoom" href="/assets/img/ds-tags.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-tags.jpg" alt="Solid tags in green, orange, pink, blue, pumpkin, cerulean, grey and dashed grey, in four sizes" width="1310" height="310" loading="lazy"></a>
+          <figcaption class="note">Solid tags in 8 colours and 4 sizes.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Documentation -->
+    <section class="band">
+      <div class="container">
+        <div class="prose">
+          <h2>Documented for engineers</h2>
+          <p>Components have spec pages that show their anatomy, sizes, states and spacing, with the colour token and value for each state. Engineers can build a component from its spec without having to measure it in Figma.</p>
+        </div>
+        <div class="trio" style="--trio-cols: minmax(0, 0.3235fr) minmax(0, 1.0717fr)">
+          <figure class="figure shot">
+            <a class="zoom" href="/assets/img/ds-specs-states.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-specs-states.jpg" alt="Spec page for the circular toolbar button: anatomy, three sizes, and default, hover, pressed, focused, disabled and active states with their colour tokens" width="647" height="2000" loading="lazy"></a>
+            <figcaption class="note">Anatomy, sizes and states, with tokens.</figcaption>
+          </figure>
+          <figure class="figure shot">
+            <a class="zoom" href="/assets/img/ds-specs-spacing.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-specs-spacing.jpg" alt="Layout and spacing spec for the alert in large, medium and small sizes, with padding and gaps marked in pixels" width="1600" height="1493" loading="lazy"></a>
+            <figcaption class="note">Layout and spacing for the alert in three sizes.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Code -->
+    <section class="band band--sand">
+      <div class="container">
+        <div class="prose">
+          <h2>From Figma to code</h2>
+          <p>I’m now building a React component library from this design system, starting with the button. Its design tokens mirror the Figma variables, so colours, spacing and radius keep the same names in design and in code.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Project navigation -->
+    <section class="band band--tight">
+      <div class="container">
+        <nav class="project-nav" aria-label="More case studies">
+          <a href="/brokerportal/"><small>Previous case study</small>← Broker Portal</a>
+          <a class="next" href="/case-studies/"><small>Back to</small>All case studies</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="copyright">&copy; Sibel Yildizel</p>
+    <div class="footer-contact">
+      <div>
+        <h2>Let’s connect</h2>
+        <a href="mailto:sibel.yildizel@gmail.com">sibel.yildizel@gmail.com</a>
+      </div>
+      <div>
+        <h2>Find me on</h2>
+        <a class="social" href="https://www.linkedin.com/in/sibel-yildizel" aria-label="LinkedIn" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="4.6" cy="4.6" r="2.5"/><rect x="2.4" y="8.6" width="4.4" height="13"/><path d="M9.6 8.6h4.2v1.8c.6-1.1 2.1-2.2 4.3-2.2 4.4 0 5.3 2.9 5.3 6.6v6.8H19v-6c0-1.5 0-3.4-2.1-3.4s-2.4 1.6-2.4 3.3v6.1H9.6z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/snapshot.js" defer></script>
+</body>
+</html>
