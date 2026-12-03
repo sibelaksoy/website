@@ -38,9 +38,11 @@
       <div class="container">
         <div>
           <h1>Design system</h1>
-          <p class="subtitle">An atomic Figma component library shared across Landbay’s broker, borrower and internal products</p>
-          <p class="lead">I built and maintained Landbay’s design system in Figma, from colours and type to buttons, form fields and complete modal templates. It follows atomic design: small atoms combine into form items, and form items into templates. Designers reuse the same parts on every product, and each component has specs that show engineers its sizes, states and spacing.</p>
-          <p class="live-links" style="padding:4px 0 4px 16px; border-left:6px solid var(--blue)">Now in React: <a href="#react">see the components</a></p>
+          <p class="subtitle">From Figma components to a working React library</p>
+          <p class="lead">I designed and built a reusable component library in Figma, covering everything from foundational design tokens and typography to buttons, form elements and complex interface patterns.</p>
+          <p class="lead" style="margin-top:16px">Using atomic design principles, I structured components with consistent properties, variants and states, creating a scalable foundation for multiple digital products.</p>
+          <p class="lead" style="margin-top:16px">I then brought selected components into React, translating Figma designs into functional, reusable code and exploring a closer connection between design and development.</p>
+          <p class="live-links" style="padding:4px 0 4px 16px; border-left:6px solid var(--blue)"><a href="#react">Explore the React library</a></p>
         </div>
         <div class="cs-hero__media">
           <img src="/assets/img/thumb-design-system.jpg" alt="Components from the design system on a yellow background: notifications, a six-digit code input, progress steps and purple buttons in every state" width="1000" height="1000">
@@ -52,22 +54,23 @@
     <section class="band band--sand band--tight" aria-label="Project snapshot">
       <div class="container">
         <dl class="snapshot">
-          <div><dt>What I did</dt><dd>Components, variants and properties, design tokens, documentation and specs</dd></div>
-          <div><dt>Users</dt><dd>Designers and engineers working on Landbay’s products</dd></div>
-          <div><dt>Platform</dt><dd>Figma, with a React version in progress</dd></div>
-          <div><dt>Status</dt><dd>In use</dd></div>
+          <div><dt>What I built</dt><dd>Components, variants, properties, design tokens and documentation</dd></div>
+          <div><dt>Who it’s for</dt><dd>Designers and engineers</dd></div>
+          <div><dt>Tools</dt><dd>Figma and React</dd></div>
+          <div><dt>Adoption</dt><dd>Shared across multiple digital products</dd></div>
         </dl>
       </div>
     </section>
+
 
     <!-- Scale -->
     <section class="band band--blue">
       <div class="container">
         <h2>At a glance</h2>
         <ul class="impact">
-          <li><strong>260+</strong><span>component sets, in five groups: general, forms, data display, feedback and navigation</span></li>
-          <li><strong>5,000+</strong><span>variants, covering sizes, states, icons and layouts</span></li>
-          <li><strong>2</strong><span>text densities: 16px for brokers and borrowers, 14px for internal tools</span></li>
+          <li><strong>3</strong><span><b style="display:block">Product areas</b>Broker, borrower and internal platforms</span></li>
+          <li><strong>260+</strong><span><b style="display:block">Component sets</b>Across five component categories</span></li>
+          <li><strong>2</strong><span><b style="display:block">Text densities</b>Adapted for different product interfaces</span></li>
         </ul>
       </div>
     </section>
@@ -77,19 +80,21 @@
       <div class="container">
         <div class="prose">
           <h2>Built from atoms up</h2>
-          <p>The library is organised the way it’s built. Atoms are the smallest parts, such as an input box with all its states. Form items add a label, an info icon and a layout. Templates then combine form items, buttons and alerts into complete pieces, such as a modal with a form. Because every level is made from the one below, a change to an atom reaches every form and template that uses it.</p>
+          <p>I organised the library using atomic design principles, starting with the smallest elements and building up to more complex components and templates.</p>
+          <p>Atoms include individual elements such as input fields and their interaction states. These combine into form elements and larger patterns, which can then be reused across complete interface templates.</p>
+          <p>This structure makes components easier to maintain and allows changes to individual elements to carry through the wider system.</p>
         </div>
 
         <h3 class="h-mid">01 · Atom</h3>
         <figure class="figure shot">
           <a class="zoom" href="/assets/img/ds-input-states.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-input-states.jpg" alt="The input atom in five sizes, each in default, hover, focused, typing, filled, disabled and locked states, plus an error state" width="1600" height="537" loading="lazy"></a>
-          <figcaption class="note">The input atom: 36 variants, with 8 states (default, hover, focused, typing, filled, disabled, locked and error) in 5 sizes.</figcaption>
+          <figcaption class="note">Input component with 36 variants across 8 interaction states and 5 size options.</figcaption>
         </figure>
 
         <h3 class="h-mid">02 · Form item</h3>
         <figure class="figure shot">
           <a class="zoom" href="/assets/img/ds-input-layouts.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-input-layouts.jpg" alt="The input form item with a label and info icon, laid out in one, two and four columns, in large, medium external and medium internal sizes, with and without a yellow accent bar" width="1555" height="1314" loading="lazy"></a>
-          <figcaption class="note">The input form item adds a label and an info icon, in 1, 2 or 4 columns and 3 sizes.</figcaption>
+          <figcaption class="note">The form item combines the input atom with labels and supporting information. It supports 1, 2 and 4-column layouts across three sizes, adapting to different form requirements.</figcaption>
         </figure>
       </div>
     </section>
@@ -99,11 +104,16 @@
       <div class="container">
         <div class="prose">
           <h2>One library, two densities</h2>
-          <p>Brokers and borrowers use Landbay’s external portals, while staff work in internal tools full of data. Instead of keeping two libraries, the components come in two medium sizes: MD-ext, with 16px text for the external portals, and MD-int, with denser 14px text for the internal ones. Both follow the WCAG guidance that lines of text should be no more than 80 characters wide.</p>
+          <p>The library needed to support different working environments. External portals were designed for brokers and borrowers, while internal tools displayed more information and required denser layouts.</p>
+          <p>Rather than maintaining separate component libraries, I introduced two density options within the same system.</p>
+          <p><b>MD-ext (16px):</b> A more spacious layout for external-facing portals.</p>
+          <p><b>MD-int (14px):</b> A denser layout for internal tools.</p>
+          <p>Both use the same component structure, naming conventions and interaction states, with typography and spacing adapted to each environment.</p>
+          <p class="hmw" style="margin-top:32px">I chose to maintain one component library with two density options rather than separate systems for external and internal products. This kept components consistent and easier to maintain while accommodating different interface requirements.</p>
         </div>
-        <figure class="figure shot">
+        <figure class="figure shot" style="margin-top:44px">
           <a class="zoom" href="/assets/img/ds-modal-densities.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-modal-densities.jpg" alt="Four modal templates: on the left the Broker Portal versions with 16px text, on the right the internal portal versions with 14px text, each with tabs, a list, an alert, form fields and Close and confirm buttons" width="1415" height="1600" loading="lazy"></a>
-          <figcaption class="note">The generic modal template, made entirely from smaller components: Broker Portal size on the left, internal portal size on the right.</figcaption>
+          <figcaption class="note">The same modal template shown in both density options, demonstrating how shared components adapt to different interface requirements.</figcaption>
         </figure>
       </div>
     </section>
@@ -113,16 +123,19 @@
       <div class="container">
         <div class="prose">
           <h2>Foundations</h2>
-          <p>Every colour comes in a ramp of ten steps, and each step that’s in use has a documented purpose, such as an error background, a success border or a hover state. Type sizes follow two modular scales from a 16px base: a minor second for mobile and a minor third for desktop. Line heights are rounded to multiples of 4 to fit the spacing grid.</p>
+          <p>The system is built on a set of shared design foundations covering colour, typography and spacing.</p>
+          <p><b>Colour:</b> Each palette follows a 10-step scale, with individual values assigned to specific interface purposes, including backgrounds, borders and interaction states.</p>
+          <p><b>Typography:</b> Two modular type scales provide flexibility across mobile and desktop interfaces, using a 16px base size.</p>
+          <p><b>Spacing:</b> Line heights are rounded to multiples of 4px to maintain alignment with the spacing grid.</p>
         </div>
-        <div class="trio" style="--trio-cols: minmax(0, 0.4445fr) minmax(0, 1.0141fr)">
+        <div class="trio" style="--trio-cols: minmax(0, 0.4445fr) minmax(0, 1.3933fr); margin-top:44px">
           <figure class="figure shot">
             <a class="zoom" href="/assets/img/ds-colours.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-colours.jpg" alt="Colour styles page: ten-step ramps for Electric Violet, Sunglow, Jade, SkyBlue, Vivid Pink, Pumpkin and grey, each step with its usage" width="889" height="2000" loading="lazy"></a>
             <figcaption class="note">Colour styles and their usage.</figcaption>
           </figure>
           <figure class="figure shot">
-            <a class="zoom" href="/assets/img/ds-type-scale.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-type-scale.jpg" alt="Font scale page: two tables of heading, subtitle, body, button, caption and overline sizes and line heights, one for mobile and one for desktop" width="1440" height="1420" loading="lazy"></a>
-            <figcaption class="note">The type scale for mobile and desktop.</figcaption>
+            <a class="zoom" href="/assets/img/ds-type-scale.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-type-scale.jpg" alt="Two tables of heading, subtitle, body, button, caption and overline sizes and line heights: mobile on the left, desktop on the right" width="1240" height="890" loading="lazy"></a>
+            <figcaption class="note">The type scale: mobile on the left, desktop on the right.</figcaption>
           </figure>
         </div>
       </div>
@@ -133,39 +146,26 @@
       <div class="container">
         <div class="prose">
           <h2>Components</h2>
-          <p>A selection of the components, each built with variants and properties, so designers switch size, state or icon in the properties panel instead of detaching and redrawing.</p>
+          <p>A collection of reusable components, built with configurable variants and properties. Designers can switch between sizes, states, colours and icon options directly in Figma, without detaching or recreating components.</p>
         </div>
 
         <h3 class="h-mid">Buttons</h3>
         <figure class="figure shot">
           <a class="zoom" href="/assets/img/ds-button-primary.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-button-primary.jpg" alt="The primary button in default, hover, focused, pressed and disabled states, in four sizes, as text only, with a plus icon and with a chevron" width="1050" height="397" loading="lazy"></a>
-          <figcaption class="note">The primary button: 50 variants across 3 types, 4 sizes and 5 states. It’s one of seven button sets, from primary to dashed, with 459 variants between them.</figcaption>
+          <figcaption class="note">The primary button includes 50 variants across 3 types, 4 sizes and 5 states. It forms part of a wider library of seven button sets, with 459 variants in total.</figcaption>
         </figure>
 
         <h3 class="h-mid">Forms and feedback</h3>
         <div class="gallery">
           <figure class="figure shot">
             <a class="zoom" href="/assets/img/ds-input-code.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-input-code.jpg" alt="A six-digit code input in default, hover, focused, filled, disabled and error states, in two sizes" width="1012" height="831" loading="lazy"></a>
-            <figcaption class="note">A code input for one-time passcodes, with 6 states in 2 sizes.</figcaption>
+            <figcaption class="note">One-time passcode input with individual digit fields, supporting 6 interaction states across 2 sizes, including validation and error feedback.</figcaption>
           </figure>
           <figure class="figure shot">
             <a class="zoom" href="/assets/img/ds-notifications.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-notifications.jpg" alt="Basic, info, success, warning and error notifications, some closing automatically and some with a button" width="1140" height="1026" loading="lazy"></a>
-            <figcaption class="note">Notifications in 5 types, closing on their own or with a button.</figcaption>
-          </figure>
-          <figure class="figure shot">
-            <a class="zoom" href="/assets/img/ds-steps.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-steps.jpg" alt="Progress steps marked completed, current, disabled and error, in a large layout with descriptions and a compact one" width="470" height="561" loading="lazy"></a>
-            <figcaption class="note">Progress steps: completed, current, disabled and error.</figcaption>
-          </figure>
-          <figure class="figure shot">
-            <a class="zoom" href="/assets/img/ds-phone.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-phone.jpg" alt="A phone number field with a country code dropdown showing the UK flag, in three sizes" width="536" height="382" loading="lazy"></a>
-            <figcaption class="note">A phone field with a country code, with 7 states in 3 sizes.</figcaption>
+            <figcaption class="note">Notification components across 5 types: basic, info, success, warning and error. Each supports different content layouts, with optional actions and configurable dismissal behaviour.</figcaption>
           </figure>
         </div>
-
-        <figure class="figure shot" style="margin-top:44px">
-          <a class="zoom" href="/assets/img/ds-tags.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-tags.jpg" alt="Solid tags in green, orange, pink, blue, pumpkin, cerulean, grey and dashed grey, in four sizes" width="1310" height="310" loading="lazy"></a>
-          <figcaption class="note">Solid tags in 8 colours and 4 sizes.</figcaption>
-        </figure>
       </div>
     </section>
 
@@ -174,16 +174,17 @@
       <div class="container">
         <div class="prose">
           <h2>Documented for engineers</h2>
-          <p>Components have spec pages that show their anatomy, sizes, states and spacing, with the colour token and value for each state. Engineers can build a component from its spec without having to measure it in Figma.</p>
+          <p>Each component has a dedicated specification covering its anatomy, properties, sizes, interaction states, colours and spacing.</p>
+          <p>I documented these details in Figma so engineers could understand how each component should be built and behave, without having to measure or interpret designs themselves.</p>
         </div>
-        <div class="trio" style="--trio-cols: minmax(0, 0.3235fr) minmax(0, 1.0717fr)">
+        <div class="trio" style="--trio-cols: minmax(0, 0.3235fr) minmax(0, 1.0717fr); margin-top:44px">
           <figure class="figure shot">
             <a class="zoom" href="/assets/img/ds-specs-states.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-specs-states.jpg" alt="Spec page for the circular toolbar button: anatomy, three sizes, and default, hover, pressed, focused, disabled and active states with their colour tokens" width="647" height="2000" loading="lazy"></a>
-            <figcaption class="note">Anatomy, sizes and states, with tokens.</figcaption>
+            <figcaption class="note">Component anatomy, properties, sizes and interaction states, with corresponding design tokens.</figcaption>
           </figure>
           <figure class="figure shot">
             <a class="zoom" href="/assets/img/ds-specs-spacing.jpg" target="_blank" rel="noopener"><img src="/assets/img/ds-specs-spacing.jpg" alt="Layout and spacing spec for the alert in large, medium and small sizes, with padding and gaps marked in pixels" width="1600" height="1493" loading="lazy"></a>
-            <figcaption class="note">Layout and spacing for the alert in three sizes.</figcaption>
+            <figcaption class="note">Detailed spacing and layout specifications for the alert component across three sizes.</figcaption>
           </figure>
         </div>
       </div>
@@ -194,13 +195,13 @@
       <div class="container">
         <div class="prose">
           <h2 id="react">From Figma to code</h2>
-          <p>I’m now building a React component library from this design system, starting with the button. Its design tokens mirror the Figma variables, so colours, spacing and radius keep the same names in design and in code.</p>
+          <p>I started translating the Figma design system into a reusable React component library, beginning with buttons. The implementation uses the same design tokens as Figma, keeping colours, spacing, border radius and other visual properties consistent across design and code.</p>
           <p>This is the button as a working React component. Hover over it, press it, or move to it with the Tab key to see the same states as in Figma.</p>
         </div>
 
         <figure class="figure react-demo">
           <iframe src="/designsystem/react/" title="The button built in React: primary, secondary and disabled, each in large, medium and small" height="300" loading="lazy"></iframe>
-          <figcaption class="note">The button in React, styled with the same tokens as in Figma. Campton is a licensed font, so the web version uses Poppins.</figcaption>
+          <figcaption class="note">React implementation of the button component, using shared design tokens to maintain visual consistency with the Figma library. The web implementation uses Poppins as the original Campton font is commercially licensed.</figcaption>
         </figure>
 
         <h3 class="h-mid">Figma properties become React props</h3>
@@ -230,9 +231,18 @@
       </div>
     </section>
 
+    <!-- Reflection -->
+    <section class="band">
+      <div class="container">
+        <div class="prose">
+          <h2>What I learned</h2>
+          <p>Building the design system showed me how much value comes from thinking beyond individual screens and designing reusable foundations. It also strengthened my understanding of how design decisions translate into development, particularly when taking Figma components into React.</p>
+        </div>
+      </div>
+    </section>
 
     <!-- Project navigation -->
-    <section class="band band--tight">
+    <section class="band band--sand band--tight">
       <div class="container">
         <nav class="project-nav" aria-label="More case studies">
           <a href="/brokerportal/"><small>Previous case study</small>← Broker Portal</a>
