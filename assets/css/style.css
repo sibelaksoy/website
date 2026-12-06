@@ -790,6 +790,10 @@ button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 /* Design decisions */
 .decision { margin-top: 80px; }
 .decision:first-of-type { margin-top: 50px; }
+/* Open banking: tighter spacing between decisions (her request, 2026-12-06) */
+.band--decisions .decision { margin-top: 56px; }
+.band--decisions .decision:first-of-type { margin-top: 40px; }
+.band--decisions .decision__head { margin-bottom: 20px; }
 .decision__head {
   display: grid;
   grid-template-columns: 330px 1fr;
