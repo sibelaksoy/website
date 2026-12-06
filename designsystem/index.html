@@ -207,12 +207,12 @@
         <h3 class="h-mid">Figma properties become React props</h3>
         <div class="prop-map-grid">
           <dl class="prop-map">
-            <div><dt>Button/Primary and Button/Secondary</dt><dd><code>variant="primary"</code> or <code>"secondary"</code>: two component sets in Figma, one component in React</dd></div>
-            <div><dt>Size: SM, MD, LG</dt><dd><code>size="sm"</code>, <code>"md"</code> or <code>"lg"</code></dd></div>
-            <div><dt>Label text</dt><dd><code>label="Continue"</code></dd></div>
-            <div><dt>State: Disabled</dt><dd><code>disabled</code>: the product turns it on, for example until a form is complete</dd></div>
-            <div><dt>State: Hover, Pressed, Focused</dt><dd>No prop: CSS shows them when someone hovers over, presses or tabs to the button</dd></div>
-            <div><dt>Variable: color/<wbr>interactive/<wbr>brand/<wbr>default</dt><dd><code>--color-interactive-brand-default</code></dd></div>
+            <div><dt>Button / Primary and Button / Secondary</dt><dd><code>variant="primary"</code> or <code>"secondary"</code><span style="display:block; margin-top:4px">Two button variants in Figma, managed by a single React component.</span></dd></div>
+            <div><dt>Size: SM, MD, LG</dt><dd><code>size="sm"</code>, <code>"md"</code> or <code>"lg"</code><span style="display:block; margin-top:4px">Controls the button size through a single prop.</span></dd></div>
+            <div><dt>Label text</dt><dd><code>label="Continue"</code><span style="display:block; margin-top:4px">Passes the button label as a prop, allowing the text to be changed dynamically.</span></dd></div>
+            <div><dt>State: Disabled</dt><dd><code>disabled</code><span style="display:block; margin-top:4px">The product controls when the button is disabled, based on business logic and availability of the action.</span></dd></div>
+            <div><dt>State: Hover, Pressed, Focused</dt><dd>No additional props required. CSS handles these interaction states automatically based on user interaction.</dd></div>
+            <div><dt>Design token: color / interactive / brand / default</dt><dd><code>--color-interactive-brand-default</code><span style="display:block; margin-top:4px">A shared design token used to maintain consistent brand colours across Figma and the website.</span></dd></div>
           </dl>
           <figure class="figure">
             <pre class="code"><code>function Button({label, variant, size, disabled}) {
@@ -240,7 +240,11 @@
     <section class="band">
       <div class="container">
         <div class="prose">
-          <h2>What I learned</h2>
+          <h2>Designing with the library</h2>
+          <p>I built the component library to create a consistent design foundation across our portals, making it easier to maintain and scale the UI.</p>
+          <p>Working with the library changed the way I approached design. Rather than creating new components for every requirement, I started by looking at what we already had, how existing components could be adapted, and whether a new component was genuinely needed.</p>
+          <p>I also considered the technical effort behind each design decision, discussing solutions with developers to understand what could be reused, what needed adapting and when a new component was worth building.</p>
+          <h2 style="margin-top:64px">What I learned</h2>
           <p>Building the design system showed me how much value comes from thinking beyond individual screens and designing reusable foundations. It also strengthened my understanding of how design decisions translate into development, particularly when taking Figma components into React.</p>
         </div>
       </div>
