@@ -703,7 +703,7 @@ button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
   left: 0;
   top: 0;
   bottom: 0;
-  width: 10px;
+  width: 6px; /* every blue line on the site is 6px (her rule, 2026-12-06) */
   background: var(--blue);
 }
 .cs .hmw { margin: 56px 0 0; }
@@ -1305,4 +1305,14 @@ figcaption.note {
 .react-next { margin: 32px 0 0; }
 @media (max-width: 900px) {
   .prop-map-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+}
+
+/* Rows of phone screens (Open banking decisions): on phones they scroll
+   sideways at a readable size instead of shrinking to fit (2026-12-06) */
+.swipe-hint { display: none; }
+@media (max-width: 760px) {
+  .swipe { overflow-x: auto; margin: 0 calc(-1 * var(--gutter)); padding: 0 var(--gutter) 6px; }
+  .swipe img { width: 780px; max-width: none; }
+  .swipe--5 img { width: 960px; }
+  .swipe-hint { display: block; margin-top: 4px; }
 }
