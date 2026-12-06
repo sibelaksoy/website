@@ -159,7 +159,7 @@ a { color: inherit; }
   align-items: center;
   justify-content: center;
   min-width: 130px;
-  height: 35px;
+  height: 44px; /* at least 44px tall, so it is easy to tap */
   padding: 0 20px;
   border-radius: 999px;
   border: 1px solid var(--blue);
@@ -172,6 +172,12 @@ a { color: inherit; }
   transition: opacity 0.2s ease;
 }
 .btn:hover { opacity: 0.85; }
+
+/* Keyboard focus: a clear outline on links and buttons, white on blue bands */
+a:focus-visible,
+button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+.band--blue a:focus-visible,
+.band--blue button:focus-visible { outline-color: var(--white); }
 
 .btn--outline {
   background: transparent;
