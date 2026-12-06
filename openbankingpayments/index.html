@@ -37,7 +37,7 @@
     <section class="cs-hero cs-hero--split">
       <div class="container">
         <div>
-          <h1>Open Banking Payments</h1>
+          <h1>Open banking payments</h1>
           <p class="subtitle">Introducing Pay by Bank for mortgage fee&nbsp;payments</p>
           <p class="lead">As the sole designer, I redesigned the mortgage fee payment journey for brokers and borrowers, introducing Pay by Bank through NatWest alongside existing card payments. Within the first month of launch, Pay by Bank overtook card payments and has continued to account for around 60% of transactions.</p>
           <p class="lead" style="margin-top:16px">Card processing costs were expected to more than double, so we introduced Pay by Bank as a more cost-effective alternative. Working closely with the Product Owner and engineering team, I led the design process from broker research and journey mapping through to usability testing, launch support and post-launch analysis.</p>
@@ -55,7 +55,7 @@
           <div style="max-width:440px"><dt>What I did</dt><dd>End-to-end product design, broker research, payment journey design, usability testing, responsive UX/UI, launch support and <span style="white-space:nowrap">post-launch</span> performance analysis</dd></div>
           <div><dt>Users</dt><dd>Brokers and borrowers, who pay fees during a mortgage application</dd></div>
           <div><dt>Platform</dt><dd>Responsive web, designed mobile-first</dd></div>
-          <div><dt>Status</dt><dd>Live since June 2025</dd></div>
+          <div><dt>Status</dt><dd>Live as of December 2026</dd></div>
         </dl>
       </div>
     </section>
@@ -77,18 +77,18 @@
       <div class="container">
         <div class="prose">
           <h2>The problem</h2>
-          <p>Brokers and borrowers pay fees such as valuation, administration and product fees during a mortgage application. Brokers can pay these fees themselves or send a payment link to their clients.</p>
+          <p>Brokers and borrowers pay fees such as valuation, administration and product fees during a mortgage application. Brokers can pay these fees themselves or email a payment link to their clients.</p>
           <p>Landbay’s existing payment setup was becoming increasingly expensive and had limitations in both the payment journey and reconciliation process.</p>
         </div>
 
         <div class="grid-2" style="margin-top:44px">
           <div class="tile tile--sand">
             <h3>A hard deadline</h3>
-            <p>Acquired, Landbay’s card payment provider, was due to stop supporting its Hosted Payment Page after November 2025. Landbay needed to move to Acquired’s new Hosted Checkout before then to avoid disruption to fee payments.</p>
+            <p>Acquired, Landbay’s card payment provider, was due to stop supporting its Hosted Payment Page at the end of November 2025. Landbay needed to move to Acquired’s new Hosted Checkout before then to avoid disruption to fee payments.</p>
           </div>
           <div class="tile tile--sand">
             <h3>Rising card fees</h3>
-            <p>Landbay paid £55k in card processing fees in 2024. With application volumes expected to grow, costs were projected to reach £112k in 2025.</p>
+            <p>Landbay paid £55k in card processing fees in 2024, with card payments averaging 2% per transaction. With application volumes expected to grow, costs were projected to reach £112k in 2025.</p>
           </div>
           <div class="tile tile--sand">
             <h3>Manual reconciliation</h3>
@@ -96,7 +96,7 @@
           </div>
           <div class="tile tile--sand">
             <h3>A fragmented payment experience</h3>
-            <p>The existing checkout only worked on desktop and did not support an integrated Pay by Bank option. When card payments failed, users were redirected to a separate bank transfer screen, creating an inconsistent experience.</p>
+            <p>The existing checkout wasn’t designed for mobile and did not support an integrated Pay by Bank option. When card payments failed, users were redirected to a separate bank transfer screen, creating an inconsistent experience.</p>
           </div>
           <div class="tile tile--sand" style="grid-column:1/-1">
             <h3>The business case (projected savings)</h3>
@@ -118,7 +118,8 @@
             <ul class="checklist">
               <li>Introduce Pay by Bank through NatWest as a <span style="white-space:nowrap">lower-cost</span> payment option.</li>
               <li>Reduce transaction fees while maintaining automatic payment reconciliation.</li>
-              <li>Migrate to Acquired’s new Hosted Checkout before November 2025 to avoid disruption to payments.</li>
+              <li>Migrate to Acquired’s new Hosted Checkout by the end of November 2025 to avoid disruption to payments.</li>
+              <li>Simplify the payment flow and make it easier to maintain.</li>
             </ul>
           </div>
           <div class="tile">
@@ -142,7 +143,7 @@
           <li><strong>Map</strong><span>Mapped the existing payment journey and identified how Pay by Bank could fit into the new checkout experience.</span></li>
           <li><strong>Sketch</strong><span>Created low-fidelity mobile wireframes to explore the payment flow and layout, sharing early concepts with stakeholders and engineers.</span></li>
           <li><strong>Design</strong><span>Developed high-fidelity mobile designs using Landbay’s design system, refining the experience based on feedback.</span></li>
-          <li><strong>Test</strong><span>Conducted six remote usability sessions with brokers using a Figma prototype. Two key findings led to changes in the design.</span></li>
+          <li><strong>Test</strong><span>Conducted six remote usability sessions with brokers using a Figma prototype. A key finding, that the card option was hard to find, led to a change in the design.</span></li>
           <li><strong>Launch and measure</strong><span>Supported the launch through email communications and in-app guides, then tracked Pay by Bank adoption and payment trends using Looker.</span></li>
         </ol>
       </div>
@@ -172,7 +173,7 @@
           </div>
           <div class="tile insight">
             <span class="stat">0 of 8</span>
-            <p class="finding">Preferred Pay by Bank over card payments. Of those who explained their preference, two preferred card and one considered it more secure.</p>
+            <p class="finding">Preferred Pay by Bank over card payments. Of those who explained their preference, two preferred card and one considered card more secure.</p>
             <p class="so"><b>What it meant</b>Make Pay by Bank feel as quick and familiar as card, with clear guidance on how it works.</p>
           </div>
           <div class="tile insight">
@@ -195,12 +196,12 @@
         </div>
 
         <figure class="figure" style="margin-top:44px">
-          <a class="zoom" href="/assets/img/obp-flow-before.png" target="_blank" rel="noopener"><img src="/assets/img/obp-flow-before.png" alt="Flow diagram of the old payment journey, with card and bank transfer as the only options" width="2000" height="739" loading="lazy"></a>
-          <figcaption class="hmw" style="margin-top:24px"><strong>Previously:</strong> Payments could only be made by card or bank transfer. If a card payment failed, users were redirected to a bank transfer screen.</figcaption>
+          <a class="zoom" href="/assets/img/obp-flow-before.png" target="_blank" rel="noopener"><img src="/assets/img/obp-flow-before.png" alt="Flow diagram of the old payment journey: card payment, an option to pay the valuation fee later, and a bank transfer screen if a card payment fails" width="2000" height="739" loading="lazy"></a>
+          <figcaption class="hmw" style="margin-top:24px"><strong>Previously:</strong> Users could pay by card, or choose to pay the valuation fee later. If a card payment failed, they were redirected to a bank transfer screen.</figcaption>
         </figure>
         <figure class="figure">
           <a class="zoom" href="/assets/img/obp-flow-to-be.png" target="_blank" rel="noopener"><img src="/assets/img/obp-flow-to-be.png" alt="Flow diagram of the first redesigned payment journey, before usability testing, where users choose Pay by Bank or card" width="2000" height="671" loading="lazy"></a>
-          <figcaption class="hmw" style="margin-top:24px"><strong>First redesign, before usability testing:</strong> I introduced a choice of Pay by Bank or card, with a clearer recovery path that returns users to the main screen if a payment fails. Testing later led us to bring back bank transfer (see below).</figcaption>
+          <figcaption class="hmw" style="margin-top:24px"><strong>First redesign, before usability testing:</strong> I introduced a choice of Pay by Bank or card, with a clearer recovery path that returns users to the home page if a payment fails.</figcaption>
         </figure>
       </div>
     </section>
@@ -224,20 +225,17 @@
           </div>
           <figure class="figure">
             <div class="swipe"><a class="zoom" href="/assets/img/obp-card-flow-v3.png" target="_blank" rel="noopener"><img src="/assets/img/obp-card-flow-v3.png" alt="Four phone screens: the bank list with a pay-by-card link at the bottom, then billing details and card details" width="2000" height="1032" loading="lazy"></a></div>
-            <figcaption class="hmw" style="margin-top:24px">Card payments were available through a link at the bottom of the bank list.<span class="swipe-hint">Swipe sideways to see every screen.</span></figcaption>
+            <figcaption class="hmw" style="margin-top:24px">Card payments are available through a link at the bottom of the bank list.<span class="swipe-hint">Swipe sideways to see every screen.</span></figcaption>
           </figure>
         </div>
 
         <div class="decision">
           <div class="decision__head">
-            <div><span class="decision__num">02</span><h3>Simplify the options, but keep what people needed</h3></div>
+            <div><span class="decision__num">02</span><h3>Simplify the payment options</h3></div>
             <div>
-              <p>The previous checkout offered three ways to pay: card, bank transfer or paying the valuation fee later. Around 28% of valuation fee payments were made using the pay-later option over a 12-month period. Although it was used by a significant number of customers, it added complexity to the system. We decided to remove it to simplify the payment process and reduce maintenance.</p>
-              <div class="tested">
-                <span class="tested__label">Changed after usability testing</span>
-                <p>Initially, I removed bank transfer because Pay by Bank offered a simpler way to pay directly from a bank account, with automatic confirmation and reconciliation. However, testing showed that some users still needed bank transfer. I brought it back while keeping Pay by Bank as the primary option.</p>
-              </div>
-              <p><span class="tested__label">Other considerations</span>Apple Pay and Google Pay were not included because they use card networks and would still incur card processing fees.</p>
+              <p>The previous checkout offered three ways to pay: card, bank transfer or paying the valuation fee later. With pay later, users’ cards were charged automatically for the valuation fee once the valuation was booked. Only around 28% of users chose it, and fewer were using it over time. We decided to remove it to simplify the payment process and reduce maintenance.</p>
+              <p>Pay by Bank replaced bank transfer in the new checkout. Both allow brokers and borrowers to pay directly from their bank account, but Pay by Bank is automatically confirmed and matched to the case.</p>
+              <p><span class="tested__label">Other considerations</span>We considered Apple Pay and Google Pay, which came with Acquired’s new checkout, but chose not to switch them on. They are card payments, so they would have encouraged the higher-cost option we wanted to move users away from.</p>
             </div>
           </div>
         </div>
@@ -273,7 +271,7 @@
           <div class="decision__head">
             <div><span class="decision__num">05</span><h3>Clear confirmation and recovery</h3></div>
             <div>
-              <p>After a successful payment, users see what they’ve paid and what happens next on the existing confirmation screen. If a payment fails or is cancelled in their banking app, they receive clear feedback and can try again from the homepage.</p>
+              <p>After a successful payment, users see what they’ve paid and what happens next on the existing confirmation screen. If a payment fails or is cancelled in their banking app, they receive clear feedback and can try again from the home page.</p>
               <p>If a payment is still being confirmed, users are asked to wait rather than retry, preventing duplicate payments. Retry is only offered once a payment has definitively failed or been cancelled.</p>
             </div>
           </div>
@@ -304,7 +302,7 @@
         <div class="prose">
           <h2>Results</h2>
           <p>Pay by Bank launched in June 2025. By July, it had overtaken card payments to become Landbay’s most-used payment method, accounting for more than half of all transactions. It has remained the leading method every month since.</p>
-          <p>From September 2025 to November 2026 (the latest full month), Pay by Bank consistently accounted for around 60% of transactions. Meanwhile, card payments fell from almost 90% before launch to around a third. Pay by Bank also became the leading method by total transaction value, shifting payments away from the higher-cost card option.</p>
+          <p>Since September 2025, Pay by Bank has consistently accounted for around 60% of transactions. Meanwhile, card payments fell from almost 90% before launch to around a third. Pay by Bank also became the leading method by total transaction value, shifting payments away from the higher-cost card option. As around a third of payments are still made by card, the actual savings are lower than the full-adoption estimate in the business case.</p>
         </div>
 
         <figure class="figure" style="margin-top:44px">
@@ -312,7 +310,7 @@
             <a class="zoom" href="/assets/img/obp-share-count.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-share-count.jpg" alt="Area chart from the payments dashboard: each payment method’s share of the number of payments since January 2025. After Pay by Bank launches in June 2025, card falls from about 90% to about a third, while Pay by Bank rises to around 60% and stays there." width="652" height="312" loading="lazy"></a>
             <a class="zoom" href="/assets/img/obp-share-amount.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-share-amount.jpg" alt="Area chart from the payments dashboard: each payment method’s share of the amount paid since January 2025. It follows the same pattern, with Pay by Bank at around 60% and card at about a third." width="652" height="312" loading="lazy"></a>
           </div>
-          <figcaption class="note">Source: Landbay payments dashboard. Monthly share of transactions (left) and total transaction value (right), January 2025–December 2026. Pay by Bank (green) overtook card payments (pink) in July 2025. December 2026 data is partial.</figcaption>
+          <figcaption class="note">Source: Landbay payments dashboard in Looker. Monthly share of transactions (left) and total transaction value (right), January 2025–December 2026. Pay by Bank (green) overtook card payments (pink) in July 2025. Bank transfers (blue) account for the small remaining share. December 2026 data is partial.</figcaption>
         </figure>
 
         <div class="prose">
@@ -329,12 +327,11 @@
             <ul class="checklist">
               <li>Continue increasing Pay by Bank adoption.</li>
               <li>Monitor payment completion and failure rates, alongside broker feedback.</li>
-              <li>Explore Google Pay and Apple Pay, balancing transaction costs with user preferences.</li>
             </ul>
           </div>
           <div>
             <h2>What I learned</h2>
-            <p>My initial approach was to push users towards Pay by Bank by hiding card payments and removing bank transfer. Usability testing showed that this made the experience harder for some users.</p>
+            <p>My initial approach was to push users towards Pay by Bank by hiding card payments. Usability testing showed that this made the experience harder for some users.</p>
             <p>I learned that introducing a new payment method isn’t about forcing people to change their habits. It’s about making the new option appealing while keeping familiar alternatives available.</p>
             <p>Next time, I’d involve borrowers earlier in the research process, perhaps through a short survey after payment, so their experiences could shape the design alongside broker feedback.</p>
           </div>
