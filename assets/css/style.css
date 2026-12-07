@@ -837,6 +837,19 @@ button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
   align-items: start;
 }
 .decision--media-side .decision__head { grid-template-columns: 1fr; gap: 12px; margin: 0; }
+/* Side column wide enough for two phones (decision 05 results screens, requested 2026-12-07) */
+.decision--media-wide { grid-template-columns: 1fr 440px; }
+/* Before/after pairs: each "as designed" card next to its changed version, with column titles (requested 2026-12-07) */
+.a11y-compare { display: grid; grid-template-columns: repeat(2, minmax(0, 352px)); gap: 14px 28px; align-items: start; }
+.a11y-compare__title { margin: 0; }
+.a11y-compare img { display: block; width: 100%; height: auto; }
+.a11y-compare__label { display: none; }
+@media (max-width: 760px) {
+  /* Phones: one column, with a label above each card instead of the column titles */
+  .a11y-compare { grid-template-columns: minmax(0, 352px); }
+  .a11y-compare__title { display: none; }
+  .a11y-compare__label { display: block; margin: 10px 0 8px; font-size: 14px; color: #4a4a4a; }
+}
 
 figcaption.note {
   margin-top: 14px;
@@ -1222,6 +1235,7 @@ figcaption.note {
 .cs .considerations ul { margin: 0; }
 .cs .considerations strong { font-weight: 700; } /* bold labels, like the flow notes */
 .cs .hmw strong { font-weight: 700; } /* a bold label inside a blue-line callout, e.g. "After:" */
+.cs figcaption.note strong { font-weight: 700; } /* a bold label at the start of a caption, e.g. "Pay by card:" */
 /* Process steps numbered like those cards: "01" in blue Poppins 19px above the step title (Borrower portal "How I worked") */
 .process--num li::before {
   content: counter(step, decimal-leading-zero);
