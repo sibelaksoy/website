@@ -1318,5 +1318,6 @@ figcaption.note {
   .swipe { overflow-x: auto; margin: 0 calc(-1 * var(--gutter)); padding: 0 var(--gutter) 6px; }
   .swipe img { width: 780px; max-width: none; }
   .swipe--5 img { width: 960px; }
+  .swipe--flow img { width: 1200px; }
   .swipe-hint { display: block; margin-top: 4px; }
 }
