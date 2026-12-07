@@ -1235,7 +1235,10 @@ figcaption.note {
 .cs .considerations ul { margin: 0; }
 .cs .considerations strong { font-weight: 700; } /* bold labels, like the flow notes */
 .cs .hmw strong { font-weight: 700; } /* a bold label inside a blue-line callout, e.g. "After:" */
-.cs figcaption.note strong { font-weight: 700; } /* a bold label at the start of a caption, e.g. "Pay by card:" */
+.cs figcaption.note strong { font-weight: 700; }
+/* Results checked against each business goal (requested 2026-12-07) */
+.cs .goal-results li + li { margin-top: 8px; }
+.cs .goal-results strong { font-weight: 700; } /* a bold label at the start of a caption, e.g. "Pay by card:" */
 /* Process steps numbered like those cards: "01" in blue Poppins 19px above the step title (Borrower portal "How I worked") */
 .process--num li::before {
   content: counter(step, decimal-leading-zero);
@@ -1257,6 +1260,7 @@ figcaption.note {
   .impact--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; }
   .impact--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .impact--2 span { max-width: none; } /* use the full column so each line of text fits on 2 lines */
+  .impact--fill span { max-width: none; } /* use the full column (Open banking: each item on 3 lines) */
 }
 .band:not(.band--blue) .impact strong { color: var(--blue); }
 
