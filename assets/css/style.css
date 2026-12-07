@@ -786,6 +786,8 @@ button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
   font-size: 14px;
   color: var(--blue);
 }
+/* Research cards: "What it meant" lines up across the two cards in a row (requested 2026-12-07) */
+.insights .insight { display: grid; grid-template-rows: subgrid; grid-row: span 3; row-gap: 0; }
 
 /* Design decisions */
 .decision { margin-top: 80px; }
