@@ -797,6 +797,10 @@ button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 .band--decisions .decision { margin-top: 56px; }
 .band--decisions .decision:first-of-type { margin-top: 40px; }
 .band--decisions .decision__head { margin-bottom: 20px; }
+/* Decision text starts level with the decision title, not the number above it (requested 2026-12-08) */
+@media (min-width: 901px) {
+  .band--decisions .decision:not(.decision--media-side) .decision__head > div:last-child { padding-top: 34px; }
+}
 .decision__head {
   display: grid;
   grid-template-columns: 330px 1fr;
