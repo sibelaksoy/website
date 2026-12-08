@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap">
-  <link rel="stylesheet" href="/assets/css/style.css?v=6bafec2d56">
+  <link rel="stylesheet" href="/assets/css/style.css?v=23e3cc3ce6">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -43,7 +43,7 @@
           <p class="lead" style="margin-top:16px">Card processing costs were expected to more than double, so we introduced Pay by Bank as a more cost-effective alternative. Working closely with the product owner and engineers, I led the design process from user research and journey mapping through to usability testing, launch support and post-launch analysis.</p>
         </div>
         <div class="cs-hero__media">
-          <img src="/assets/img/obp-challenges-v2.jpg" alt="Two phones showing the new Landbay payment screens: a fee summary and the Pay by Bank bank list" width="1200" height="1121">
+          <img src="/assets/img/obp-hero-v3.jpg" alt="Two phones showing the new Landbay payment screens: a fee summary and the Pay by Bank bank list" width="1200" height="1121">
         </div>
       </div>
     </section>
@@ -143,7 +143,7 @@
           <li><strong>Map</strong><span>Mapped the existing payment journey and identified how Pay by Bank could fit into the new checkout experience.</span></li>
           <li><strong>Sketch</strong><span>Created low-fidelity mobile wireframes to explore the payment flow and layout, sharing early concepts with stakeholders and engineers.</span></li>
           <li><strong>Design</strong><span>Developed high-fidelity mobile designs using Landbay’s design system, refining the experience based on feedback.</span></li>
-          <li><strong>Test</strong><span>Conducted six remote usability sessions with brokers using a Figma prototype. A key finding, that the card option was hard to find, led to a change in the design.</span></li>
+          <li><strong>Test</strong><span>Conducted remote usability sessions with brokers using a Figma prototype. A key finding, that the card option was hard to find, led to a change in the design.</span></li>
           <li><strong>Launch and measure</strong><span>Supported the launch through email communications and in-app guides, then tracked Pay by Bank adoption and payment trends using Looker.</span></li>
         </ol>
       </div>
@@ -212,16 +212,69 @@
 
         <div class="decision">
           <div class="decision__head">
-            <div><span class="decision__num">01</span><h3>Lead with Pay by Bank, keep card as a fallback</h3></div>
+            <div><span class="decision__num">01</span><h3>Initial design approach</h3></div>
             <div>
-              <p>Brokers valued having a choice of payment methods, while Landbay needed to reduce its reliance on higher-cost card payments.</p>
-              <div class="tested">
-                <span class="tested__label">Changed after usability testing</span>
-                <p>In the first design, the card payment option was hidden, making it difficult for users to find. Based on testing feedback, I made it more visible while keeping Pay by Bank as the primary option.</p>
-              </div>
-              <p><span class="tested__label">Final design</span>Selecting a bank is the main payment journey, with a card payment link at the bottom of the bank list: “I cannot find my bank. Pay by card.”</p>
+              <p>The business wanted a quick win, so we needed to introduce Pay by Bank without delaying delivery or redesigning the existing payment experience.</p>
+              <p>For desktop, I built on the existing fee payment journey, integrating Pay by Bank into the established flow. For mobile, there was no existing experience to build on, so I designed the journey from scratch.</p>
+              <p>Once the first designs were ready, I ran remote usability testing with six brokers using Figma prototypes. The aim was to understand how easily they could navigate the payment journey, recognise the available payment methods and complete a payment, as well as identify any usability issues before development.</p>
             </div>
           </div>
+          <div class="ba-viewer" data-ba-viewer data-start-step="2">
+            <h4 class="ba-viewer__title">Desktop: before and after usability testing</h4>
+            <div class="ba-viewer__controls">
+              <div class="ba-viewer__group" role="group" aria-label="Design">
+                <button type="button" class="ba-viewer__btn" data-show-version="before">Before testing</button>
+                <button type="button" class="ba-viewer__btn" data-show-version="after">After testing</button>
+              </div>
+              <div class="ba-viewer__group" role="group" aria-label="Step in the journey">
+                <button type="button" class="ba-viewer__btn" data-show-step="1">1. Fees</button>
+                <button type="button" class="ba-viewer__btn" data-show-step="2">2. Bank</button>
+                <button type="button" class="ba-viewer__btn" data-show-step="3">3. QR code</button>
+              </div>
+            </div>
+            <div class="ba-viewer__step" data-step="1">
+              <figure class="ba-viewer__shot" data-version="before">
+                <span class="ba-viewer__label">Before testing</span>
+                <a class="zoom" href="/assets/img/obp-dt-old-2-v2.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-old-2-v2.jpg" alt="Earlier desktop design: fees in a table on the case page, with several fees ticked and a Continue to payment button" width="1512" height="1255" loading="lazy"></a>
+                <figcaption class="note"><strong>Fees:</strong> Fees were listed in a table on the case page. Users ticked the fees they wanted to pay, then selected Continue to payment.</figcaption>
+              </figure>
+              <figure class="ba-viewer__shot" data-version="after">
+                <span class="ba-viewer__label">After testing</span>
+                <a class="zoom" href="/assets/img/obp-dt-after-1-v5.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-after-1-v5.jpg" alt="Updated desktop design: the case page with outstanding fees as a checklist, fees already received listed below, and a payment summary with a Continue to bank selection button" width="1440" height="1156" loading="lazy"></a>
+                <figcaption class="note"><strong>Fees:</strong> Outstanding fees are a checklist, with a payment summary and the total beside them. Fees already paid are listed separately, and the button says what comes next: Continue to bank selection.</figcaption>
+              </figure>
+            </div>
+            <div class="ba-viewer__step" data-step="2">
+              <figure class="ba-viewer__shot" data-version="before">
+                <span class="ba-viewer__label">Before testing</span>
+                <a class="zoom" href="/assets/img/obp-dt-old-3.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-old-3.jpg" alt="Earlier desktop design: Pay multiple fees, with the bank list in a narrow panel next to a large 3D illustration and a small pay-by-card link under it" width="991" height="1041" loading="lazy"></a>
+                <figcaption class="note"><strong>Bank:</strong> The bank list sat in a narrow panel next to a large illustration. The card option was small text under the panel: “I cannot find my bank. Pay by card.”</figcaption>
+              </figure>
+              <figure class="ba-viewer__shot" data-version="after">
+                <span class="ba-viewer__label">After testing</span>
+                <a class="zoom" href="/assets/img/obp-dt-after-2-v4.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-after-2-v4.jpg" alt="Updated desktop design: Select your bank, with the total transaction balance, a search box and the bank list on the left, an illustration on the right, and a bar at the bottom with a pay-by-card link, a Cancel button and a Continue to payment button" width="1440" height="1268" loading="lazy"></a>
+                <figcaption class="note"><strong>Bank:</strong> The layout stays close to the earlier design, but the card link, “I cannot find my bank. Pay by card”, now sits in a bar at the bottom of the page, next to the Cancel and Continue to payment buttons, instead of in small text under the list.</figcaption>
+              </figure>
+            </div>
+            <div class="ba-viewer__step" data-step="3">
+              <figure class="ba-viewer__shot" data-version="before">
+                <span class="ba-viewer__label">Before testing</span>
+                <a class="zoom" href="/assets/img/obp-dt-old-5.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-old-5.jpg" alt="Earlier desktop design: a Please scan the QR code pop-up over the bank list" width="1562" height="1165" loading="lazy"></a>
+                <figcaption class="note"><strong>QR code:</strong> The QR code opened in a pop-up over the bank list.</figcaption>
+              </figure>
+              <figure class="ba-viewer__shot" data-version="after">
+                <span class="ba-viewer__label">After testing</span>
+                <a class="zoom" href="/assets/img/obp-dt-after-3-natwest-v2.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-after-3-natwest-v2.jpg" alt="Updated desktop design: NatWest’s Please scan the QR code pop-up, with a QR code and a Cancel button, over the dimmed Select your bank page" width="1440" height="1268" loading="lazy"></a>
+                <figcaption class="note"><strong>QR code:</strong> The QR code still opens in a pop-up over the bank list. The pop-up is NatWest’s own design, so we couldn’t change any part of it.</figcaption>
+              </figure>
+            </div>
+          </div>
+          <h4 class="decision__subhead">Mobile: final design</h4>
+          <p class="decision__subtext">Selecting a bank is the main payment journey, with a card payment link at the bottom of the bank list: “I cannot find my bank. Pay by card.”</p>
+          <figure class="figure">
+            <div class="swipe"><a class="zoom" href="/assets/img/obp-single-case-v3.png" target="_blank" rel="noopener"><img src="/assets/img/obp-single-case-v3.png" alt="Four phone screens: the case overview, selecting the valuation fee, the bottom of the bank list with the Pay by card link, and NatWest selected" width="1605" height="802" loading="lazy"></a></div>
+            <figcaption class="note"><strong>Pay by Bank:</strong> Users select the fee they want to pay, choose their bank from the list or search for it, then continue to their banking app to complete the payment.<span class="swipe-hint">Swipe sideways to see every screen.</span></figcaption>
+          </figure>
           <figure class="figure">
             <div class="swipe"><a class="zoom" href="/assets/img/obp-card-flow-v3.png" target="_blank" rel="noopener"><img src="/assets/img/obp-card-flow-v3.png" alt="Four phone screens: the bank list with a pay-by-card link at the bottom, then billing details and card details" width="2000" height="1032" loading="lazy"></a></div>
             <figcaption class="note"><strong>Pay by card:</strong> The “Card” link at the bottom of the bank list takes users to the billing details and card details screens.<span class="swipe-hint">Swipe sideways to see every screen.</span></figcaption>
@@ -247,10 +300,6 @@
               <p>For each payment, users select a fee and then their bank, with the amount always visible at the top.</p>
             </div>
           </div>
-          <figure class="figure">
-            <div class="swipe"><a class="zoom" href="/assets/img/obp-single-case-v3.png" target="_blank" rel="noopener"><img src="/assets/img/obp-single-case-v3.png" alt="Four phone screens: the case overview, selecting the valuation fee, the bottom of the bank list with the Pay by card link, and NatWest selected" width="1605" height="802" loading="lazy"></a></div>
-            <figcaption class="note"><strong>Pay by Bank:</strong> Users select the fee they want to pay, choose their bank from the list or search for it, then continue to their banking app to complete the payment.<span class="swipe-hint">Swipe sideways to see every screen.</span></figcaption>
-          </figure>
         </div>
 
         <div class="decision">
@@ -391,5 +440,6 @@
     </div>
   </footer>
   <script src="/assets/js/snapshot.js" defer></script>
+  <script src="/assets/js/before-after.js" defer></script>
 </body>
 </html>

@@ -844,6 +844,35 @@ button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 .a11y-compare__title { margin: 0; }
 .a11y-compare img { display: block; width: 100%; height: auto; }
 .a11y-compare__label { display: none; }
+
+/* Before/after viewer for the desktop screens (Open banking, decision 01;
+   requested 2026-12-07). One large screen at a time, picked with the
+   Before/After and step buttons (assets/js/before-after.js). Without
+   JavaScript every step shows both versions, one under the other. */
+.ba-viewer { margin-top: 56px; }
+.cs .ba-viewer__title { margin: 0 0 16px; font-family: var(--font-display); font-size: 21px; font-weight: 600; line-height: 1.35; }
+/* Decision 01 order (requested 2026-12-07): testing note, then the desktop viewer, then the mobile final design */
+.decision__head + .ba-viewer { margin-top: 40px; }
+.cs .decision__subhead { margin: 72px 0 8px; font-family: var(--font-display); font-size: 21px; font-weight: 600; line-height: 1.35; }
+.decision__subtext { max-width: 720px; margin: 0 0 28px; }
+.ba-viewer__controls { display: none; }
+.ba-viewer--js .ba-viewer__controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; margin-bottom: 20px; }
+.ba-viewer__group { display: flex; flex-wrap: wrap; gap: 8px; }
+.ba-viewer__btn { padding: 9px 16px; border: 2px solid var(--blue); border-radius: 999px; background: var(--white); color: var(--blue); font: 500 15px/1.2 var(--font-display); cursor: pointer; }
+.ba-viewer__btn:hover { background: #eef1fc; }
+.ba-viewer__btn[aria-pressed="true"] { background: var(--blue); color: var(--white); }
+.ba-viewer__btn:focus-visible { outline: 3px solid var(--nav-active); outline-offset: 2px; }
+.ba-viewer__step + .ba-viewer__step { margin-top: 48px; }
+.ba-viewer--js .ba-viewer__step + .ba-viewer__step { margin-top: 0; }
+.ba-viewer__step[hidden] { display: none; }
+.ba-viewer__shot { margin: 0 0 32px; }
+.ba-viewer__shot:last-child { margin-bottom: 0; }
+.ba-viewer__label { display: block; margin: 0 0 8px; font-weight: 700; }
+.ba-viewer__shot img { display: block; width: 100%; height: auto; border: 1px solid #ddd; border-radius: 8px; }
+.ba-viewer__shot figcaption { margin-top: 12px; }
+.ba-viewer__empty { margin: 0; padding: 64px 24px; border-radius: 8px; background: var(--mist); color: #4a4a4a; text-align: center; }
+.ba-viewer--js[data-version="before"] .ba-viewer__shot[data-version="after"],
+.ba-viewer--js[data-version="after"] .ba-viewer__shot[data-version="before"] { display: none; }
 @media (max-width: 760px) {
   /* Phones: one column, with a label above each card instead of the column titles */
   .a11y-compare { grid-template-columns: minmax(0, 352px); }
