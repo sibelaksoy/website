@@ -40,10 +40,10 @@
           <h1>Open banking payments</h1>
           <p class="subtitle">Introducing Pay by Bank for mortgage fee&nbsp;payments</p>
           <p class="lead">As the sole designer at Landbay, a UK buy-to-let mortgage lender, I redesigned the mortgage fee payment journey for brokers and borrowers, introducing Pay by Bank alongside existing card payments. Pay by Bank launched in June 2025, overtook card payments the following month and has continued to account for around 60% of transactions.</p>
-          <p class="lead" style="margin-top:16px">Card processing costs were expected to more than double, so we introduced Pay by Bank as a more cost-effective alternative. Working closely with the product owner and engineers, I led the design process from user research and journey mapping through to usability testing, launch support and post-launch analysis.</p>
+          <p class="lead" style="margin-top:16px">Card processing costs were expected to more than double, so we introduced Pay by Bank as a more cost-effective alternative. The challenge was that none of the brokers I surveyed preferred it to card payments. Working closely with the product owner and engineers, I led the design process from user research and journey mapping through to usability testing, launch support and post-launch analysis.</p>
         </div>
         <div class="cs-hero__media">
-          <img src="/assets/img/obp-challenges-v2.jpg" alt="Two phones showing the new Landbay payment screens: a fee summary and the Pay by Bank bank list" width="1200" height="1121">
+          <img src="/assets/img/obp-challenges-v3.jpg" alt="Two phones showing the new Landbay payment screens: a fee summary and the Pay by Bank bank list" width="1200" height="1121">
         </div>
       </div>
     </section>
@@ -67,7 +67,7 @@
         <ul class="impact impact--fill">
           <li><strong>~60%</strong><span>of monthly fee payments are now made through Pay by Bank, which overtook card payments one month after launch.</span></li>
           <li><strong>£55–70k</strong><span>estimated yearly saving in card processing fees, based on payment shares from the dashboard and projected volumes.</span></li>
-          <li><strong>Less admin</strong><span>for the Finance team, as Pay by Bank payments are matched to the right case automatically.</span></li>
+          <li><strong>On time</strong><span>The new checkout went live before Acquired’s November 2025 deadline.</span></li>
         </ul>
       </div>
     </section>
@@ -177,12 +177,11 @@
           <h2>From flow to interface</h2>
           <p>Before designing the screens, I worked with developers to understand the technical constraints of Acquired’s new checkout, then mapped the payment journey.</p>
           <p>Pay by Bank takes users outside Landbay to complete payments through their own bank. On desktop, they log in to online banking or scan a QR code; on mobile, they go directly to their banking app. Clear guidance was needed to help users leave Landbay and return afterwards.</p>
-          <p>Once back, users see a payment status page that updates automatically when the payment is confirmed. As confirmation can take up to two hours, the page reassures users and asks them to wait rather than retry, preventing duplicate payments.</p>
         </div>
 
         <figure class="figure" style="margin-top:44px">
           <div class="swipe swipe--flow"><a class="zoom" href="/assets/img/obp-flow-to-be.png" target="_blank" rel="noopener"><img src="/assets/img/obp-flow-to-be.png" alt="Flow diagram of the first redesigned payment journey, before usability testing, where users choose Pay by Bank or card" width="2000" height="671" loading="lazy"></a></div>
-          <figcaption class="hmw" style="margin-top:24px"><strong>First redesign, before usability testing:</strong> I introduced a choice of Pay by Bank or card, with a clearer recovery path that returns users to the home page if a payment fails.<span class="swipe-hint">Swipe sideways to see the whole flow.</span></figcaption>
+          <figcaption class="hmw" style="margin-top:24px"><strong>First redesign, before usability testing:</strong> I introduced a choice of Pay by Bank or card, with a clearer recovery path that returns users to the home page if a payment fails. Card was less visible in this version, which changed after usability testing (see below).<span class="swipe-hint">Swipe sideways to see the whole flow.</span></figcaption>
         </figure>
         <details class="more">
           <summary>See the previous flow</summary>
@@ -191,6 +190,13 @@
           <figcaption class="hmw" style="margin-top:24px"><strong>Previously:</strong> Users could pay by card, or choose to pay the valuation fee later. If a card payment failed, they were redirected to a bank transfer screen.<span class="swipe-hint">Swipe sideways to see the whole flow.</span></figcaption>
         </figure>
         </details>
+
+        <div class="prose" style="margin-top:44px">
+          <h3 style="margin:0 0 8px">Build on desktop, start fresh on mobile</h3>
+          <p>The business wanted a quick win, so the priority was to introduce Pay by Bank without delaying delivery or completely redesigning the existing payment experience.</p>
+          <p>For desktop, I initially built on the existing fee payment journey, integrating Pay by Bank into the established flow to speed up delivery.</p>
+          <p>For mobile, there was no existing experience to build on, so I designed the payment journey from scratch.</p>
+        </div>
       </div>
     </section>
 
@@ -201,18 +207,7 @@
 
         <div class="decision">
           <div class="decision__head">
-            <div><span class="decision__num">01</span><h3>Initial design approach</h3></div>
-            <div>
-              <p>The business wanted a quick win, so the priority was to introduce Pay by Bank without delaying delivery or completely redesigning the existing payment experience.</p>
-              <p>For desktop, I initially built on the existing fee payment journey, integrating Pay by Bank into the established flow to speed up delivery. However, usability testing highlighted areas that needed improvement, so I revisited and refined the desktop experience based on user feedback.</p>
-              <p>For mobile, there was no existing experience to build on, so I designed the payment journey from scratch.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="decision">
-          <div class="decision__head">
-            <div><span class="decision__num">02</span><h3>Simplify the payment options</h3></div>
+            <div><span class="decision__num">01</span><h3>Make Pay by Bank the main way to pay</h3></div>
             <div>
               <p>In the new checkout, Pay by Bank became the main way to pay, with card as the alternative. As before, bank transfer only appears if a card payment fails. Like a bank transfer, Pay by Bank lets brokers and borrowers pay straight from their bank account, but the payment is confirmed and matched to the right case automatically, so the Finance team doesn’t have to match it by hand.</p>
               <p><span class="tested__label">Other considerations</span>We considered enabling Apple Pay and Google Pay through Acquired’s new checkout but decided against it. As both rely on card payments, they wouldn’t have helped reduce the higher processing costs we were trying to address.</p>
@@ -222,20 +217,33 @@
 
         <div class="decision">
           <div class="decision__head">
-            <div><span class="decision__num">03</span><h3>Prioritise frequently used banks</h3></div>
+            <div><span class="decision__num">02</span><h3>Prioritise frequently used banks</h3></div>
             <div>
               <p>I prioritised the 12 banks Landbay received the most payments from, using transaction data. A search option gave users access to all other banks without scrolling through a long list.</p>
               <p>The payment amount also remained visible throughout the journey.</p>
             </div>
           </div>
+          <h4 class="decision__subhead">Mobile: final design</h4>
+          <p class="decision__subtext">Selecting a bank is the main payment journey, with a card payment link at the bottom of the bank list: “I cannot find my bank. Pay by card.”</p>
+          <figure class="figure">
+            <div class="swipe"><a class="zoom" href="/assets/img/obp-single-case-v5.png" target="_blank" rel="noopener"><img src="/assets/img/obp-single-case-v5.png" alt="Four phone screens: the case overview, selecting the valuation fee, the top of the bank list with NatWest selected, and the bottom of the bank list with the Pay by card link" width="1605" height="802" loading="lazy"></a></div>
+            <figcaption class="note"><strong>Pay by Bank:</strong> Users select the fee they want to pay, choose their bank from the list or search for it, then continue to their banking app to complete the payment.<span class="swipe-hint">Swipe sideways to see every screen.</span></figcaption>
+          </figure>
+          <details class="more">
+            <summary>See the card payment screens</summary>
+          <figure class="figure">
+            <div class="swipe"><a class="zoom" href="/assets/img/obp-card-flow-v3.png" target="_blank" rel="noopener"><img src="/assets/img/obp-card-flow-v3.png" alt="Four phone screens: the bank list with a pay-by-card link at the bottom, then billing details and card details" width="2000" height="1032" loading="lazy"></a></div>
+            <figcaption class="note"><strong>Pay by card:</strong> The “Card” link at the bottom of the bank list takes users to the billing details and card details screens.<span class="swipe-hint">Swipe sideways to see every screen.</span></figcaption>
+          </figure>
+          </details>
         </div>
 
         <div class="decision">
           <div class="decision__head">
-            <div><span class="decision__num">04</span><h3>Usability testing</h3></div>
+            <div><span class="decision__num">03</span><h3>Usability testing</h3></div>
             <div>
-              <p>Once the initial designs were ready, I conducted remote usability testing with six brokers using Figma prototypes. The aim was to understand how easily they could navigate the payment journey, recognise the available payment methods and complete a payment, while identifying usability issues before development.</p>
-              <p>In the first design, brokers couldn’t find the card payment option, so I brought it back into view. The updated desktop design below is the one that went live.</p>
+              <p>Once the initial designs were ready, I conducted remote usability testing with six brokers using Figma prototypes. The aim was to understand how easily they could navigate the payment journey, recognise the available payment methods and complete a payment, while identifying usability issues before launch.</p>
+              <p>At first I made card a small link to nudge people towards Pay by Bank. Brokers couldn’t find it, so I brought it back into view on both desktop and mobile. The changes to the fees screen also came from testing. The updated desktop design below is the one that went live.</p>
             </div>
           </div>
           <div class="ba-viewer" data-ba-viewer data-start-step="2" data-start-version="after">
@@ -266,13 +274,13 @@
             <div class="ba-viewer__step" data-step="2">
               <figure class="ba-viewer__shot" data-version="before">
                 <span class="ba-viewer__label">Before testing</span>
-                <a class="zoom" href="/assets/img/obp-dt-old-3.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-old-3.jpg" alt="Earlier desktop design: Pay multiple fees, with the bank list in a narrow panel next to a large 3D illustration and a small pay-by-card link under it" width="991" height="1041" loading="lazy"></a>
-                <figcaption class="note"><strong>Bank:</strong> The bank list sat in a narrow panel next to a large illustration. The card option was small text under the panel: “I cannot find my bank. Pay by card.”</figcaption>
+                <a class="zoom" href="/assets/img/obp-dt-old-3-v2.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-old-3-v2.jpg" alt="Earlier desktop design: Pay multiple fees, with the bank list in a narrow panel next to a large 3D illustration and a small pay-by-card link under it, circled" width="991" height="1041" loading="lazy"></a>
+                <figcaption class="note"><strong>Bank:</strong> The bank list sat in a narrow panel next to a large illustration. The card option was small text under the panel (circled): “I cannot find my bank. Pay by card.”</figcaption>
               </figure>
               <figure class="ba-viewer__shot" data-version="after">
                 <span class="ba-viewer__label">After testing</span>
-                <a class="zoom" href="/assets/img/obp-dt-after-2-v6.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-after-2-v6.jpg" alt="Updated desktop design: Select your bank, with the total transaction balance, a search box and a bank list with logos on the left, NatWest selected, an illustration on the right, and a bar at the bottom with a pay-by-card link, a Cancel button and a Continue to payment button" width="1440" height="1268" loading="lazy"></a>
-                <figcaption class="note"><strong>Bank:</strong> The layout stays close to the earlier design, but the card link, “I cannot find my bank. Pay by card”, now sits in a bar at the bottom of the page, next to the Cancel and Continue to payment buttons, instead of in small text under the list. As on mobile, the list shows bank logos and puts the most-used banks first.</figcaption>
+                <a class="zoom" href="/assets/img/obp-dt-after-2-v7.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-after-2-v7.jpg" alt="Updated desktop design: Select your bank, with the total transaction balance, a search box and a bank list with logos on the left, NatWest selected and Clydesdale Bank marked unavailable, an illustration on the right, and a bar at the bottom with a circled pay-by-card link, a Cancel button and a Continue to payment button" width="1440" height="1228" loading="lazy"></a>
+                <figcaption class="note"><strong>Bank:</strong> The card link now sits in a bar at the bottom of the page, next to the main buttons (circled). As on mobile, the list shows bank logos, with the most-used banks first.</figcaption>
               </figure>
             </div>
             <div class="ba-viewer__step" data-step="3">
@@ -283,29 +291,16 @@
               </figure>
               <figure class="ba-viewer__shot" data-version="after">
                 <span class="ba-viewer__label">After testing</span>
-                <a class="zoom" href="/assets/img/obp-dt-after-3-natwest-v4.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-after-3-natwest-v4.jpg" alt="Updated desktop design: NatWest’s Please scan the QR code pop-up, with a QR code and a Cancel button, over the dimmed Select your bank page" width="1440" height="1268" loading="lazy"></a>
-                <figcaption class="note"><strong>QR code:</strong> The QR code still opens in a pop-up over the bank list. The pop-up is NatWest’s own design, so we couldn’t change any part of it.</figcaption>
+                <a class="zoom" href="/assets/img/obp-dt-after-3-natwest-v5.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-after-3-natwest-v5.jpg" alt="Updated desktop design: NatWest’s Please scan the QR code pop-up, with a QR code and a Cancel button, over the dimmed Select your bank page" width="1440" height="1228" loading="lazy"></a>
+                <figcaption class="note"><strong>QR code:</strong> The QR code still opens in a pop-up over the bank list, whichever bank users choose. The pop-up is NatWest’s own design, so we couldn’t change any part of it.</figcaption>
               </figure>
             </div>
           </div>
-          <h4 class="decision__subhead">Mobile: final design</h4>
-          <p class="decision__subtext">Selecting a bank is the main payment journey, with a card payment link at the bottom of the bank list: “I cannot find my bank. Pay by card.”</p>
-          <figure class="figure">
-            <div class="swipe"><a class="zoom" href="/assets/img/obp-single-case-v4.png" target="_blank" rel="noopener"><img src="/assets/img/obp-single-case-v4.png" alt="Four phone screens: the case overview, selecting the valuation fee, the bottom of the bank list with the Pay by card link, and NatWest selected" width="1605" height="802" loading="lazy"></a></div>
-            <figcaption class="note"><strong>Pay by Bank:</strong> Users select the fee they want to pay, choose their bank from the list or search for it, then continue to their banking app to complete the payment.<span class="swipe-hint">Swipe sideways to see every screen.</span></figcaption>
-          </figure>
-          <details class="more">
-            <summary>See the card payment screens</summary>
-          <figure class="figure">
-            <div class="swipe"><a class="zoom" href="/assets/img/obp-card-flow-v3.png" target="_blank" rel="noopener"><img src="/assets/img/obp-card-flow-v3.png" alt="Four phone screens: the bank list with a pay-by-card link at the bottom, then billing details and card details" width="2000" height="1032" loading="lazy"></a></div>
-            <figcaption class="note"><strong>Pay by card:</strong> The “Card” link at the bottom of the bank list takes users to the billing details and card details screens.<span class="swipe-hint">Swipe sideways to see every screen.</span></figcaption>
-          </figure>
-          </details>
         </div>
 
         <div class="decision">
           <div class="decision__head">
-            <div><span class="decision__num">05</span><h3>Pay for several cases at once</h3></div>
+            <div><span class="decision__num">04</span><h3>Pay for several cases at once</h3></div>
             <div>
               <p>Brokers and borrowers can have several applications with Landbay, each with its own fees. I brought the existing multi-case payment functionality into the new checkout, allowing users to view their cases, select all or some, and complete the payment journey together.</p>
             </div>
@@ -318,8 +313,9 @@
 
         <div class="decision decision--media-side decision--media-wide">
           <div class="decision__head">
-            <div><span class="decision__num">06</span><h3>Clear confirmation and recovery</h3></div>
+            <div><span class="decision__num">05</span><h3>Clear confirmation and recovery</h3></div>
             <div>
+              <p>When users return from their bank, they see a payment status page that updates automatically when the payment is confirmed. As confirmation can take up to two hours, the page reassures users and asks them to wait rather than retry, preventing duplicate payments.</p>
               <p>After a successful payment, users see what they’ve paid and what happens next on the existing confirmation screen. If a payment fails or is cancelled in their banking app, they receive clear feedback and can try again from the home page.</p>
             </div>
           </div>
@@ -331,7 +327,7 @@
 
         <div class="decision decision--media-side">
           <div class="decision__head">
-            <div><span class="decision__num">07</span><h3>Build familiarity and confidence in a new way to pay</h3></div>
+            <div><span class="decision__num">06</span><h3>Build familiarity and confidence in a new way to pay</h3></div>
             <div>
               <p>Only 2 of the 8 brokers surveyed had used Pay by Bank before, and none had used it to pay a lender. Brokers needed to understand how it worked, feel confident in its security and recognise its benefits. To support adoption, I introduced pre-launch emails and in-app guidance. I created Pendo guides in the Broker Portal to explain the process, highlight the benefits and help brokers feel familiar with the new payment journey.</p>
             </div>
@@ -351,12 +347,10 @@
       <div class="container">
         <div class="prose">
           <h2>Results</h2>
-          <p>Pay by Bank launched in June 2025. By July, it had overtaken card payments to become Landbay’s most-used payment method, accounting for more than half of all transactions. It has remained the leading method every month&nbsp;since.</p>
           <p>Since September 2025, Pay by Bank has consistently accounted for around 60% of transactions. Meanwhile, card payments fell from almost 90% before launch to around a third. Pay by Bank also became the leading method by total transaction value, shifting payments away from the higher-cost card option.</p>
           <p>Progress against business goals:</p>
           <ul class="goal-results">
             <li><strong>Successful move to Hosted Checkout:</strong> Delivered and launched the new checkout before Acquired’s November 2025 deadline.</li>
-            <li><strong>Simplified payment flow:</strong> Removed the automatic pay-later charge, reducing the number of payment routes to maintain and simplifying the overall payment process.</li>
           </ul>
         </div>
 
@@ -406,7 +400,6 @@
               <li>Continue increasing Pay by Bank adoption through clear communication and in-app guidance.</li>
               <li>Monitor payment completion and failure rates to identify friction&nbsp;in the journey.</li>
               <li>Gather feedback from brokers and borrowers to understand their experience with the new payment method.</li>
-              <li>Use payment data and user feedback to identify opportunities to&nbsp;improve the payment journey.</li>
             </ul>
           </div>
           <div>
