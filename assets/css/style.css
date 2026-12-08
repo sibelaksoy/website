@@ -870,7 +870,12 @@ button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 .insights + .todo--block { margin-top: 24px; }
 .insight .finding:empty { display: none; }
 .ba-viewer__pair { display: grid; gap: 28px; }
-@media (min-width: 761px) { .ba-viewer__pair { grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; } }
+/* Side by side, each column as wide as its screen's shape (--ar = width / height),
+   so the two screens come out the same height without cropping. */
+@media (min-width: 761px) {
+  .ba-viewer__pair { display: flex; gap: 24px; align-items: flex-start; }
+  .ba-viewer__pair .ba-viewer__shot { flex: var(--ar, 1) 1 0; min-width: 0; }
+}
 .ba-viewer__shot { margin: 0; }
 .ba-viewer__label { display: block; margin: 0 0 10px; font: 600 15px/1.3 var(--font-display); color: #555; }
 .ba-viewer__shot--after .ba-viewer__label { color: var(--blue); }
