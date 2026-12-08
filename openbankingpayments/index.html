@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap">
-  <link rel="stylesheet" href="/assets/css/style.css?v=3b636cef09">
+  <link rel="stylesheet" href="/assets/css/style.css?v=3817a6817e">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -224,7 +224,7 @@
             </div>
           </div>
           <h4 class="decision__subhead">Mobile: final design</h4>
-          <p class="decision__subtext">Selecting a bank is the main payment journey, with a card payment link at the bottom of the bank list: “I cannot find my bank. Pay by card.”</p>
+          <p class="decision__subtext">Selecting a bank is the main payment journey. Users can scroll the list or search for their bank, and a card payment link sits at the bottom of the list: “I cannot find my bank. Pay by card.”</p>
           <figure class="figure">
             <div class="swipe"><a class="zoom" href="/assets/img/obp-single-case-v5.png" target="_blank" rel="noopener"><img src="/assets/img/obp-single-case-v5.png" alt="Four phone screens: the case overview, selecting the valuation fee, the top of the bank list with NatWest selected, and the bottom of the bank list with the Pay by card link" width="1605" height="802" loading="lazy"></a></div>
             <figcaption class="note"><strong>Pay by Bank:</strong> Users select the fee they want to pay, choose their bank from the list or search for it, then continue to their banking app to complete the payment.<span class="swipe-hint">Swipe sideways to see every screen.</span></figcaption>
@@ -246,54 +246,64 @@
               <p>At first I made card a small link to nudge people towards Pay by Bank. Brokers couldn’t find it, so I brought it back into view on both desktop and mobile. The changes to the fees screen also came from testing. The updated desktop design below is the one that went live.</p>
             </div>
           </div>
-          <div class="ba-viewer" data-ba-viewer data-start-step="2" data-start-version="after">
+          <div class="ba-viewer" data-ba-viewer data-start-step="2">
             <h4 class="ba-viewer__title">Desktop: before and after usability testing</h4>
-            <div class="ba-viewer__controls">
-              <div class="ba-viewer__group" role="group" aria-label="Design">
-                <button type="button" class="ba-viewer__btn" data-show-version="before">Before testing</button>
-                <button type="button" class="ba-viewer__btn" data-show-version="after">After testing</button>
-              </div>
-              <div class="ba-viewer__group" role="group" aria-label="Step in the journey">
-                <button type="button" class="ba-viewer__btn" data-show-step="1">1. Fees</button>
-                <button type="button" class="ba-viewer__btn" data-show-step="2">2. Bank</button>
-                <button type="button" class="ba-viewer__btn" data-show-step="3">3. QR code</button>
-              </div>
+            <div class="ba-viewer__controls" role="group" aria-label="Step in the journey">
+              <button type="button" class="ba-viewer__btn" data-show-step="1">1. Fees</button>
+              <button type="button" class="ba-viewer__btn" data-show-step="2">2. Bank</button>
+              <button type="button" class="ba-viewer__btn" data-show-step="3">3. QR code</button>
             </div>
             <div class="ba-viewer__step" data-step="1">
-              <figure class="ba-viewer__shot" data-version="before">
-                <span class="ba-viewer__label">Before testing</span>
-                <a class="zoom" href="/assets/img/obp-dt-old-2-v2.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-old-2-v2.jpg" alt="Earlier desktop design: fees in a table on the case page, with several fees ticked and a Continue to payment button" width="1512" height="1255" loading="lazy"></a>
-                <figcaption class="note"><strong>Fees:</strong> Fees were listed in a table on the case page. Users ticked the fees they wanted to pay, then selected Continue to payment.</figcaption>
-              </figure>
-              <figure class="ba-viewer__shot" data-version="after">
-                <span class="ba-viewer__label">After testing</span>
-                <a class="zoom" href="/assets/img/obp-dt-after-1-v6.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-after-1-v6.jpg" alt="Updated desktop design: the case page with outstanding fees as a checklist, fees already received listed below, and a payment summary with a Continue to bank selection button" width="1440" height="1156" loading="lazy"></a>
-                <figcaption class="note"><strong>Fees:</strong> Outstanding fees are a checklist, with a payment summary and the total beside them. Fees already paid are listed separately, and the button says what comes next: Continue to bank selection.</figcaption>
-              </figure>
+              <p class="ba-viewer__change"><strong>Fees:</strong> the table became a checklist, with a payment summary beside it.</p>
+              <div class="ba-viewer__pair">
+                <figure class="ba-viewer__shot">
+                  <figcaption class="ba-viewer__label">Before testing</figcaption>
+                  <a class="zoom" href="/assets/img/obp-dt-old-2-v2.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-old-2-v2.jpg" alt="Earlier desktop design: fees in a table on the case page, with several fees ticked and a Continue to payment button" width="1512" height="1255" loading="lazy"></a>
+                </figure>
+                <figure class="ba-viewer__shot ba-viewer__shot--after">
+                  <figcaption class="ba-viewer__label">After testing</figcaption>
+                  <a class="zoom" href="/assets/img/obp-dt-after-1-v6.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-after-1-v6.jpg" alt="Updated desktop design: the case page with outstanding fees as a checklist, fees already received listed below, and a payment summary with a Continue to bank selection button" width="1440" height="1156" loading="lazy"></a>
+                </figure>
+              </div>
             </div>
             <div class="ba-viewer__step" data-step="2">
-              <figure class="ba-viewer__shot" data-version="before">
-                <span class="ba-viewer__label">Before testing</span>
-                <a class="zoom" href="/assets/img/obp-dt-old-3.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-old-3.jpg" alt="Earlier desktop design: Pay multiple fees, with the bank list in a narrow panel next to a large 3D illustration and a small pay-by-card link under it" width="991" height="1041" loading="lazy"></a>
-                <figcaption class="note"><strong>Bank:</strong> The bank list sat in a narrow panel next to a large illustration. The card option was small text under the panel: “I cannot find my bank. Pay by card.”</figcaption>
-              </figure>
-              <figure class="ba-viewer__shot" data-version="after">
-                <span class="ba-viewer__label">After testing</span>
-                <a class="zoom" href="/assets/img/obp-dt-after-2-v8.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-after-2-v8.jpg" alt="Updated desktop design: Select your bank, with the total transaction balance, a search box and a bank list with logos on the left, NatWest selected and Clydesdale Bank marked unavailable, an illustration on the right, and a bar at the bottom with a pay-by-card link, a Cancel button and a Continue to payment button" width="1440" height="1228" loading="lazy"></a>
-                <figcaption class="note"><strong>Bank:</strong> The card link now sits in a bar at the bottom of the page, next to the main buttons. As on mobile, the list shows bank logos, with the most-used banks first.</figcaption>
-              </figure>
+              <p class="ba-viewer__change"><strong>Bank:</strong> the card option moved from under the bank list into the bar at the bottom of the page.</p>
+              <div class="ba-viewer__pair">
+                <figure class="ba-viewer__shot">
+                  <figcaption class="ba-viewer__label">Before testing</figcaption>
+                  <a class="zoom" href="/assets/img/obp-dt-old-3.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-old-3.jpg" alt="Earlier desktop design: Pay multiple fees, with the bank list in a narrow panel next to a large 3D illustration and a small pay-by-card link under it" width="991" height="1041" loading="lazy"></a>
+                </figure>
+                <figure class="ba-viewer__shot ba-viewer__shot--after">
+                  <figcaption class="ba-viewer__label">After testing</figcaption>
+                  <a class="zoom" href="/assets/img/obp-dt-after-2-v8.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-after-2-v8.jpg" alt="Updated desktop design: Select your bank, with the total transaction balance, a search box and a bank list with logos on the left, NatWest selected and Clydesdale Bank marked unavailable, an illustration on the right, and a bar at the bottom with a pay-by-card link, a Cancel button and a Continue to payment button" width="1440" height="1228" loading="lazy"></a>
+                </figure>
+              </div>
             </div>
             <div class="ba-viewer__step" data-step="3">
-              <figure class="ba-viewer__shot" data-version="before">
-                <span class="ba-viewer__label">Before testing</span>
-                <a class="zoom" href="/assets/img/obp-dt-old-5.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-old-5.jpg" alt="Earlier desktop design: a Please scan the QR code pop-up over the bank list" width="1562" height="1165" loading="lazy"></a>
-                <figcaption class="note"><strong>QR code:</strong> The QR code opened in a pop-up over the bank list.</figcaption>
-              </figure>
-              <figure class="ba-viewer__shot" data-version="after">
-                <span class="ba-viewer__label">After testing</span>
-                <a class="zoom" href="/assets/img/obp-dt-after-3-natwest-v5.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-after-3-natwest-v5.jpg" alt="Updated desktop design: NatWest’s Please scan the QR code pop-up, with a QR code and a Cancel button, over the dimmed Select your bank page" width="1440" height="1228" loading="lazy"></a>
-                <figcaption class="note"><strong>QR code:</strong> The QR code still opens in a pop-up over the bank list, whichever bank users choose. The pop-up is NatWest’s own design, so we couldn’t change any part of it.</figcaption>
-              </figure>
+              <p class="ba-viewer__change"><strong>QR code:</strong> no change. The pop-up is NatWest’s own design, so we couldn’t change it. It appears whichever bank users choose.</p>
+              <div class="ba-viewer__pair">
+                <figure class="ba-viewer__shot">
+                  <figcaption class="ba-viewer__label">Before testing</figcaption>
+                  <a class="zoom" href="/assets/img/obp-dt-old-5.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-old-5.jpg" alt="Earlier desktop design: a Please scan the QR code pop-up over the bank list" width="1562" height="1165" loading="lazy"></a>
+                </figure>
+                <figure class="ba-viewer__shot ba-viewer__shot--after">
+                  <figcaption class="ba-viewer__label">After testing</figcaption>
+                  <a class="zoom" href="/assets/img/obp-dt-after-3-natwest-v5.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-after-3-natwest-v5.jpg" alt="Updated desktop design: NatWest’s Please scan the QR code pop-up, with a QR code and a Cancel button, over the dimmed Select your bank page" width="1440" height="1228" loading="lazy"></a>
+                </figure>
+              </div>
+            </div>
+          </div>
+          <h4 class="decision__subhead">What testing showed, and what I changed</h4>
+          <div class="grid-2 insights">
+            <div class="tile insight">
+              <span class="stat">Bank screen</span>
+              <p class="finding">Brokers couldn’t find how to pay by card. It was only a small link under the bank list, which I had done on purpose to nudge people towards Pay by Bank.</p>
+              <p class="so"><b>What I changed</b>I moved the card link into the bar at the bottom of the page, next to the Cancel and Continue to payment buttons, and brought it back into view on mobile too. Pay by Bank stayed the main way to pay, and the list now shows bank logos, with the most-used banks first.</p>
+            </div>
+            <div class="tile insight">
+              <span class="stat">Fees screen</span>
+              <p class="finding"></p>
+              <p class="so"><b>What I changed</b>The fees became a checklist, with a payment summary and the total beside it. Fees already paid are listed separately, and the button says what comes next: Continue to bank selection.</p>
             </div>
           </div>
         </div>
@@ -400,7 +410,6 @@
           </div>
           <div>
             <h2>What I learned</h2>
-            <p>My initial approach was to encourage users to choose Pay by Bank by hiding card payments. Usability testing showed that this made the experience harder for some users.</p>
             <p>I learned that introducing a new payment method isn’t about forcing people to change their habits. It’s about making the new option appealing, building trust and keeping familiar alternatives available.</p>
             <p>I would also build accessibility checks into the design process from the start rather than leaving them until the end.</p>
           </div>
@@ -435,6 +444,6 @@
     </div>
   </footer>
   <script src="/assets/js/snapshot.js" defer></script>
-  <script src="/assets/js/before-after.js?v=2" defer></script>
+  <script src="/assets/js/before-after.js?v=3" defer></script>
 </body>
 </html>
