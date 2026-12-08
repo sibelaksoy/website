@@ -707,6 +707,7 @@ button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
   background: var(--blue);
 }
 .cs .hmw { margin: 56px 0 0; }
+.hmw a { color: var(--blue); text-decoration: underline; text-underline-offset: 2px; }
 .hmw small {
   display: block;
   margin-bottom: 10px;
