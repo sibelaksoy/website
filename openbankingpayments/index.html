@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap">
-  <link rel="stylesheet" href="/assets/css/style.css?v=23e3cc3ce6">
+  <link rel="stylesheet" href="/assets/css/style.css?v=3b636cef09">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -66,7 +66,7 @@
         <h2>Impact</h2>
         <ul class="impact impact--fill">
           <li><strong>~60%</strong><span>of monthly fee payments are now made through Pay by Bank, which overtook card payments one month after launch.</span></li>
-          <li><strong>£55–70k</strong><span>estimated yearly saving in card processing fees, based on the payments dashboard.</span></li>
+          <li><strong>£55–70k</strong><span>estimated yearly saving in card processing fees, based on payment shares from the dashboard and projected volumes.</span></li>
           <li><strong>Less admin</strong><span>for the Finance team, as Pay by Bank payments are matched to the right case automatically.</span></li>
         </ul>
       </div>
@@ -109,7 +109,7 @@
     </section>
 
     <!-- Goals -->
-    <section class="band band--sand">
+    <section class="band band--mist">
       <div class="container">
         <h2>Goals</h2>
         <div class="grid-2">
@@ -134,20 +134,6 @@
       </div>
     </section>
 
-    <!-- Approach -->
-    <section class="band">
-      <div class="container">
-        <h2>My approach</h2>
-        <ol class="process process--num">
-          <li><strong>Research</strong><span>Surveyed brokers to understand how they and their clients preferred to pay, and their views on Pay by Bank.</span></li>
-          <li><strong>Map</strong><span>Mapped the existing payment journey and identified how Pay by Bank could fit into the new checkout experience.</span></li>
-          <li><strong>Sketch</strong><span>Created low-fidelity mobile wireframes to explore the payment flow and layout, sharing early concepts with stakeholders and engineers.</span></li>
-          <li><strong>Design</strong><span>Developed high-fidelity mobile designs using Landbay’s design system, refining the experience based on feedback.</span></li>
-          <li><strong>Test</strong><span>Conducted remote usability sessions with six brokers using a Figma prototype. A key finding, that the card option was hard to find, led to a change in the design.</span></li>
-          <li><strong>Launch and measure</strong><span>Supported the launch through email communications and in-app guides, then tracked Pay by Bank adoption and payment trends using Looker.</span></li>
-        </ol>
-      </div>
-    </section>
 
     <!-- Research -->
     <section class="band band--sand">
@@ -194,7 +180,9 @@
           <p>Once back, users see a payment status page that updates automatically when the payment is confirmed. As confirmation can take up to two hours, the page reassures users and asks them to wait rather than retry, preventing duplicate payments.</p>
         </div>
 
-        <figure class="figure" style="margin-top:44px">
+        <details class="more">
+          <summary>See the payment flows</summary>
+        <figure class="figure">
           <div class="swipe swipe--flow"><a class="zoom" href="/assets/img/obp-flow-before.png" target="_blank" rel="noopener"><img src="/assets/img/obp-flow-before.png" alt="Flow diagram of the old payment journey: card payment, an option to pay the valuation fee later, and a bank transfer screen if a card payment fails" width="2000" height="739" loading="lazy"></a></div>
           <figcaption class="hmw" style="margin-top:24px"><strong>Previously:</strong> Users could pay by card, or choose to pay the valuation fee later. If a card payment failed, they were redirected to a bank transfer screen.<span class="swipe-hint">Swipe sideways to see the whole flow.</span></figcaption>
         </figure>
@@ -202,6 +190,7 @@
           <div class="swipe swipe--flow"><a class="zoom" href="/assets/img/obp-flow-to-be.png" target="_blank" rel="noopener"><img src="/assets/img/obp-flow-to-be.png" alt="Flow diagram of the first redesigned payment journey, before usability testing, where users choose Pay by Bank or card" width="2000" height="671" loading="lazy"></a></div>
           <figcaption class="hmw" style="margin-top:24px"><strong>First redesign, before usability testing:</strong> I introduced a choice of Pay by Bank or card, with a clearer recovery path that returns users to the home page if a payment fails.<span class="swipe-hint">Swipe sideways to see the whole flow.</span></figcaption>
         </figure>
+        </details>
       </div>
     </section>
 
@@ -225,8 +214,8 @@
           <div class="decision__head">
             <div><span class="decision__num">02</span><h3>Simplify the payment options</h3></div>
             <div>
-              <p>The previous checkout offered three ways to pay: card, bank transfer, or pay later, where users’ cards were charged automatically for the valuation fee once the valuation was booked. Around 28% of users chose pay later. The product owners decided to remove the automatic charge to simplify the payment process and reduce maintenance. Users can still pay the admin fee first and come back to pay the valuation fee when they’re ready.</p>
-              <p>In the new checkout, Pay by Bank took the place of bank transfer. Bank transfer is now hidden and only appears if a card payment fails. Both let brokers and borrowers pay directly from their bank account, but Pay by Bank payments are confirmed and matched to the right case automatically. This leaves the Finance team far fewer payments to match by hand, saving time and reducing the risk of errors.</p>
+              <p>The previous checkout let users pay by card straight away, or choose pay later, where their card was charged automatically for the valuation fee once the valuation was booked. Bank transfer only appeared if a card payment failed. Around 28% of users chose pay later. The product owner decided to remove the automatic charge to simplify the payment process and reduce maintenance. Users can still pay the admin fee first and come back to pay the valuation fee when they’re ready.</p>
+              <p>In the new checkout, Pay by Bank became the main way to pay, with card as the alternative. As before, bank transfer only appears if a card payment fails. Like a bank transfer, Pay by Bank lets brokers and borrowers pay straight from their bank account, but the payment is confirmed and matched to the right case automatically, so the Finance team doesn’t have to match it by hand.</p>
               <p><span class="tested__label">Other considerations</span>We considered enabling Apple Pay and Google Pay through Acquired’s new checkout but decided against it. As both rely on card payments, they wouldn’t have helped reduce the higher processing costs we were trying to address.</p>
             </div>
           </div>
@@ -246,11 +235,11 @@
           <div class="decision__head">
             <div><span class="decision__num">04</span><h3>Usability testing</h3></div>
             <div>
-              <p>Once the initial designs were ready, I conducted remote usability testing with six brokers using Figma prototypes. The aim was to understand how easily they could navigate the payment journey, recognise the available payment methods and complete a payment, while identifying usability issues before development.</p>
-              <p>A key finding was that the card option was hard to find, which led to a change in the design.</p>
+              <p>Once the initial designs were ready, I conducted remote usability testing with six brokers using Figma prototypes, as Pay by Bank wasn’t live yet. The aim was to understand how easily they could navigate the payment journey, recognise the available payment methods and complete a payment, while identifying usability issues before development.</p>
+              <p>In the first design, brokers couldn’t find the card payment option, so I brought it back into view. The updated desktop design below is the one that went live.</p>
             </div>
           </div>
-          <div class="ba-viewer" data-ba-viewer data-start-step="2">
+          <div class="ba-viewer" data-ba-viewer data-start-step="2" data-start-version="after">
             <h4 class="ba-viewer__title">Desktop: before and after usability testing</h4>
             <div class="ba-viewer__controls">
               <div class="ba-viewer__group" role="group" aria-label="Design">
@@ -303,13 +292,16 @@
           <h4 class="decision__subhead">Mobile: final design</h4>
           <p class="decision__subtext">Selecting a bank is the main payment journey, with a card payment link at the bottom of the bank list: “I cannot find my bank. Pay by card.”</p>
           <figure class="figure">
-            <div class="swipe"><a class="zoom" href="/assets/img/obp-single-case-v3.png" target="_blank" rel="noopener"><img src="/assets/img/obp-single-case-v3.png" alt="Four phone screens: the case overview, selecting the valuation fee, the bottom of the bank list with the Pay by card link, and NatWest selected" width="1605" height="802" loading="lazy"></a></div>
+            <div class="swipe"><a class="zoom" href="/assets/img/obp-single-case-v4.png" target="_blank" rel="noopener"><img src="/assets/img/obp-single-case-v4.png" alt="Four phone screens: the case overview, selecting the valuation fee, the bottom of the bank list with the Pay by card link, and NatWest selected" width="1605" height="802" loading="lazy"></a></div>
             <figcaption class="note"><strong>Pay by Bank:</strong> Users select the fee they want to pay, choose their bank from the list or search for it, then continue to their banking app to complete the payment.<span class="swipe-hint">Swipe sideways to see every screen.</span></figcaption>
           </figure>
+          <details class="more">
+            <summary>See the card payment screens</summary>
           <figure class="figure">
             <div class="swipe"><a class="zoom" href="/assets/img/obp-card-flow-v3.png" target="_blank" rel="noopener"><img src="/assets/img/obp-card-flow-v3.png" alt="Four phone screens: the bank list with a pay-by-card link at the bottom, then billing details and card details" width="2000" height="1032" loading="lazy"></a></div>
             <figcaption class="note"><strong>Pay by card:</strong> The “Card” link at the bottom of the bank list takes users to the billing details and card details screens.<span class="swipe-hint">Swipe sideways to see every screen.</span></figcaption>
           </figure>
+          </details>
         </div>
 
         <div class="decision">
@@ -319,10 +311,13 @@
               <p>Brokers and borrowers can have several applications with Landbay, each with its own fees. I brought the existing multi-case payment functionality into the new checkout, allowing users to view their cases, select all or some, and complete the payment journey together.</p>
             </div>
           </div>
+          <details class="more">
+            <summary>See the screens</summary>
           <figure class="figure">
-            <div class="swipe swipe--5"><a class="zoom" href="/assets/img/obp-multiple-cases-v3.png" target="_blank" rel="noopener"><img src="/assets/img/obp-multiple-cases-v3.png" alt="Five phone screens showing how to add cases, select them, choose fees and continue to one checkout" width="2000" height="869" loading="lazy"></a></div>
+            <div class="swipe swipe--5"><a class="zoom" href="/assets/img/obp-multiple-cases-v5.png" target="_blank" rel="noopener"><img src="/assets/img/obp-multiple-cases-v5.png" alt="Five phone screens showing how to add cases, select them, choose fees and continue to one checkout" width="2000" height="869" loading="lazy"></a></div>
             <figcaption class="note"><strong>Pay for multiple cases:</strong> From the case page, users add cases, select which fees to pay for each one and continue to a single payment.<span class="swipe-hint">Swipe sideways to see every screen.</span></figcaption>
           </figure>
+          </details>
         </div>
 
         <div class="decision decision--media-side decision--media-wide">
@@ -354,28 +349,6 @@
       </div>
     </section>
 
-    <!-- Looking back: accessibility -->
-    <section class="band band--sand">
-      <div class="container">
-        <div class="prose">
-          <h2>Looking back: accessibility</h2>
-          <p>As part of this case study, I reviewed the original payment screens against WCAG accessibility guidelines and identified two areas I would improve.</p>
-          <h3 style="margin:32px 0 8px">1. Colour contrast</h3>
-          <p>The green “Paid” badge has a contrast ratio of 2.14:1, which falls below the WCAG AA requirement of 4.5:1 for normal-sized text. I’d use a darker green to make the status easier to read.</p>
-          <h3 style="margin:32px 0 8px">2. Descriptive links</h3>
-          <p>The original copy uses “here” as the link text. This doesn’t explain where the link leads, making it less meaningful for screen reader users who navigate between links. I’d replace it with descriptive text that communicates the link’s destination.</p>
-        </div>
-
-        <figure class="figure a11y-compare" style="margin-top:44px">
-          <span class="tested__label a11y-compare__title">The design as it is</span>
-          <span class="tested__label a11y-compare__title">How I would change it</span>
-          <div><span class="a11y-compare__label">The design as it is</span><img src="/assets/img/obp-a11y-admin-before.png" alt="Admin fee card as designed, with the pale green Paid badge and the here link circled" width="704" height="406" loading="lazy"></div>
-          <div><span class="a11y-compare__label">How I would change it</span><img src="/assets/img/obp-a11y-admin-after.png" alt="Admin fee card with darker green text on the Paid badge and a link reading View our fee scale" width="704" height="336" loading="lazy"></div>
-          <div><span class="a11y-compare__label">The design as it is</span><img src="/assets/img/obp-a11y-valuation-before.png" alt="Valuation fee card as designed, with the here link circled" width="704" height="402" loading="lazy"></div>
-          <div><span class="a11y-compare__label">How I would change it</span><img src="/assets/img/obp-a11y-valuation-after.png" alt="Valuation fee card with a link reading View our fee scale" width="704" height="336" loading="lazy"></div>
-        </figure>
-      </div>
-    </section>
 
     <!-- Results -->
     <section class="band band--blue">
@@ -386,21 +359,48 @@
           <p>Since September 2025, Pay by Bank has consistently accounted for around 60% of transactions. Meanwhile, card payments fell from almost 90% before launch to around a third. Pay by Bank also became the leading method by total transaction value, shifting payments away from the higher-cost card option.</p>
           <p>Progress against business goals:</p>
           <ul class="goal-results">
-            <li><strong>Lower-cost payment option:</strong> Pay by Bank now accounts for around 60% of fee payments, reducing reliance on more expensive card payments.</li>
-            <li><strong>Reduced transaction fees:</strong> Estimated annual savings of £55–70k in card processing fees, based on observed payment shares and projected transaction volumes. There is further potential to increase savings, with around a third of payments still made by card.</li>
-            <li><strong>Automatic reconciliation:</strong> Pay by Bank payments are automatically matched to the correct case, reducing manual work and the risk of errors for the Finance team.</li>
             <li><strong>Successful move to Hosted Checkout:</strong> Delivered and launched the new checkout before Acquired’s November 2025 deadline.</li>
             <li><strong>Simplified payment flow:</strong> Removed the automatic pay-later charge, reducing the number of payment routes to maintain and simplifying the overall payment process.</li>
           </ul>
         </div>
 
-        <figure class="figure" style="margin-top:44px">
-          <div class="grid-2">
-            <a class="zoom" href="/assets/img/obp-share-count.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-share-count.jpg" alt="Area chart from the payments dashboard: each payment method’s share of the number of payments since January 2025. After Pay by Bank launches in June 2025, card falls from about 90% to about a third, while Pay by Bank rises to around 60% and stays there." width="652" height="312" loading="lazy"></a>
-            <a class="zoom" href="/assets/img/obp-share-amount.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-share-amount.jpg" alt="Area chart from the payments dashboard: each payment method’s share of the amount paid since January 2025. It follows the same pattern, with Pay by Bank at around 60% and card at about a third." width="652" height="312" loading="lazy"></a>
-          </div>
-          <figcaption class="note">Source: Landbay payments dashboard in Looker. Monthly share of the number of transactions and of total transaction value, January 2025–December 2026. Pay by Bank (green) overtook card payments (pink) in July 2025. Bank transfers (blue) make up the small remaining share, as bank transfer now only appears when a card payment fails. December 2026 data is partial.</figcaption>
+        <figure class="figure" style="margin-top:44px;max-width:652px">
+          <a class="zoom" href="/assets/img/obp-share-count.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-share-count.jpg" alt="Area chart from the payments dashboard: each payment method’s share of the number of payments since January 2025. After Pay by Bank launches in June 2025, card falls from about 90% to about a third, while Pay by Bank rises to around 60% and stays there." width="652" height="312" loading="lazy"></a>
+          <figcaption class="note">Source: Landbay payments dashboard in Looker. Monthly share of the number of transactions, January 2025–December 2026. Pay by Bank (green) overtook card payments (pink) in July 2025. Bank transfers (blue) make up the small remaining share, as bank transfer only appears when a card payment fails. December 2026 data is partial.</figcaption>
         </figure>
+        <details class="more">
+          <summary>See the chart by transaction value</summary>
+        <figure class="figure" style="max-width:652px">
+          <a class="zoom" href="/assets/img/obp-share-amount.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-share-amount.jpg" alt="Area chart from the payments dashboard: each payment method’s share of the amount paid since January 2025. It follows the same pattern, with Pay by Bank at around 60% and card at about a third." width="652" height="312" loading="lazy"></a>
+          <figcaption class="note">Monthly share of total transaction value, January 2025–December 2026, from the same dashboard.</figcaption>
+        </figure>
+        </details>
+      </div>
+    </section>
+
+    <!-- Looking back: accessibility -->
+    <section class="band">
+      <div class="container">
+        <div class="prose">
+          <h2>Looking back: accessibility</h2>
+          <p>As part of this case study, I reviewed the original payment screens against WCAG accessibility guidelines and identified two areas I would improve.</p>
+          <h3 style="margin:32px 0 8px">1. Colour contrast</h3>
+          <p>The green “Paid” badge has a contrast ratio of 2.14:1, which falls below the WCAG AA requirement of 4.5:1 for normal-sized text. I’d use a darker green to make the status easier to read.</p>
+          <h3 style="margin:32px 0 8px">2. Descriptive links</h3>
+          <p>The original copy uses “here” as the link text. This doesn’t explain where the link leads, making it less meaningful for screen reader users who navigate between links. I’d replace it with descriptive text that communicates the link’s destination.</p>
+        </div>
+
+        <details class="more">
+          <summary>See the before and after</summary>
+        <figure class="figure a11y-compare">
+          <span class="tested__label a11y-compare__title">The design as it is</span>
+          <span class="tested__label a11y-compare__title">How I would change it</span>
+          <div><span class="a11y-compare__label">The design as it is</span><img src="/assets/img/obp-a11y-admin-before.png" alt="Admin fee card as designed, with the pale green Paid badge and the here link circled" width="704" height="406" loading="lazy"></div>
+          <div><span class="a11y-compare__label">How I would change it</span><img src="/assets/img/obp-a11y-admin-after.png" alt="Admin fee card with darker green text on the Paid badge and a link reading View our fee scale" width="704" height="336" loading="lazy"></div>
+          <div><span class="a11y-compare__label">The design as it is</span><img src="/assets/img/obp-a11y-valuation-before.png" alt="Valuation fee card as designed, with the here link circled" width="704" height="402" loading="lazy"></div>
+          <div><span class="a11y-compare__label">How I would change it</span><img src="/assets/img/obp-a11y-valuation-after.png" alt="Valuation fee card with a link reading View our fee scale" width="704" height="336" loading="lazy"></div>
+        </figure>
+        </details>
       </div>
     </section>
 
@@ -421,7 +421,7 @@
             <h2>What I learned</h2>
             <p>My initial approach was to encourage users to choose Pay by Bank by hiding card payments. Usability testing showed that this made the experience harder for some users.</p>
             <p>I learned that introducing a new payment method isn’t about forcing people to change their habits. It’s about making the new option appealing, building trust and keeping familiar alternatives available.</p>
-            <p>I would also build accessibility checks into the design process from the start rather than leaving them until the end. Reviewing the screens against WCAG for this case study highlighted two small issues: the contrast of the “Paid” badge and the “here” links. Both could have been fixed quickly in Figma before handoff.</p>
+            <p>I would also build accessibility checks into the design process from the start rather than leaving them until the end.</p>
           </div>
         </div>
       </div>
@@ -454,6 +454,6 @@
     </div>
   </footer>
   <script src="/assets/js/snapshot.js" defer></script>
-  <script src="/assets/js/before-after.js" defer></script>
+  <script src="/assets/js/before-after.js?v=2" defer></script>
 </body>
 </html>

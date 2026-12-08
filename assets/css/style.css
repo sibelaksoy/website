@@ -1327,6 +1327,8 @@ figcaption.note {
 .cs details.more[open] > summary::before { content: "\2212"; }
 .cs details.more > summary:hover { text-decoration: underline; }
 .cs details.more > .figure { margin-top: 24px; }
+.band--blue details.more > summary { color: var(--white); }
+.band--blue details.more > summary::before { border-color: var(--white); }
 
 /* Printing: keep the coloured sections (blue Impact and Results bands, sand
    and mist bands, tiles) even when "Background graphics" is off, so white text

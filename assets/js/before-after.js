@@ -1,15 +1,15 @@
 /* Before/after viewer (Open banking case study, decision 01).
    Without JavaScript every step shows both versions, one under the other.
    With it, one large screen at a time: the Before/After buttons pick the
-   version and the step buttons pick the step. data-start-step on the box
-   sets the step it opens on. */
+   version and the step buttons pick the step. data-start-step and
+   data-start-version on the box set the step and version it opens on. */
 (function () {
   var boxes = document.querySelectorAll('[data-ba-viewer]');
   Array.prototype.forEach.call(boxes, function (box) {
     var steps = box.querySelectorAll('.ba-viewer__step');
     var stepBtns = box.querySelectorAll('[data-show-step]');
     var verBtns = box.querySelectorAll('[data-show-version]');
-    var state = { step: box.getAttribute('data-start-step') || '1', version: 'before' };
+    var state = { step: box.getAttribute('data-start-step') || '1', version: box.getAttribute('data-start-version') || 'before' };
 
     function render() {
       box.setAttribute('data-version', state.version);
