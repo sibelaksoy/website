@@ -359,8 +359,9 @@
     <section class="band band--blue">
       <div class="container">
         <div class="prose">
-          <h2>Post-launch performance</h2>
-          <p>Since September 2025, Pay by Bank has consistently accounted for around 60% of transactions. Meanwhile, card payments fell from almost 90% before launch to around a third. Pay by Bank also became the leading method by total transaction value, shifting payments away from the higher-cost card option.</p>
+          <h2>Post-launch results</h2>
+          <p>Pay by Bank overtook card payments just one month after launch and has maintained its lead ever since. Since September 2025, it has consistently accounted for around 60% of transactions, while card payments have fallen from almost 90% before launch to around a third.</p>
+          <p>It also leads in total transaction value, shifting more payments towards the lower-cost option and helping reduce Landbay’s processing costs.</p>
         </div>
 
         <figure class="figure" style="margin-top:44px">
@@ -368,7 +369,7 @@
             <a class="zoom" href="/assets/img/obp-share-count.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-share-count.jpg" alt="Area chart from the payments dashboard: each payment method’s share of the number of payments since January 2025. After Pay by Bank launches in June 2025, card falls from about 90% to about a third, while Pay by Bank rises to around 60% and stays there." width="652" height="312" loading="lazy"></a>
             <a class="zoom" href="/assets/img/obp-share-amount.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-share-amount.jpg" alt="Area chart from the payments dashboard: each payment method’s share of the amount paid since January 2025. It follows the same pattern, with Pay by Bank at around 60% and card at about a third." width="652" height="312" loading="lazy"></a>
           </div>
-          <figcaption class="note">Source: Landbay payments dashboard in Looker. Monthly share of the number of transactions and of total transaction value, January 2025–December 2026. Pay by Bank (green) overtook card payments (pink) in July 2025. Bank transfers (blue) make up the small remaining share, as bank transfer only appears when a card payment fails. December 2026 data is partial.</figcaption>
+          <figcaption class="note"><strong>Source: Landbay payments dashboard (Looker).</strong> Monthly share of transactions and total payment value, January 2025–December 2026.<br>Pay by Bank (green) overtook card payments (pink) in July 2025. Bank transfers (blue) account for the small remaining share, as they are only offered when card payments fail. December 2026 data is partial.</figcaption>
         </figure>
       </div>
     </section>
@@ -377,25 +378,32 @@
     <section class="band">
       <div class="container">
         <div class="prose">
-          <h2>Looking back: accessibility</h2>
+          <h2>Accessibility review</h2>
           <p>As part of this case study, I reviewed the original payment screens against WCAG accessibility guidelines and identified two areas I would improve.</p>
-          <h3 style="margin:32px 0 8px">1. Colour contrast</h3>
-          <p>The green “Paid” badge has a contrast ratio of 2.14:1, which falls below the WCAG AA requirement of 4.5:1 for normal-sized text. I’d use a darker green to make the status easier to read.</p>
-          <h3 style="margin:32px 0 8px">2. Descriptive links</h3>
-          <p>The original copy uses “here” as the link text. This doesn’t explain where the link leads, making it less meaningful for screen reader users who navigate between links. I’d replace it with descriptive text that communicates the link’s destination.</p>
+          <h3 style="margin:32px 0 8px">01. Colour contrast</h3>
+          <p>The green “Paid” badge has a contrast ratio of 2.14:1, below the WCAG AA requirement of 4.5:1 for normal-sized text.</p>
+          <p><b>My recommendation:</b> Use a darker green to improve readability and meet contrast requirements.</p>
         </div>
 
-        <details class="more">
-          <summary>See the before and after</summary>
-        <figure class="figure a11y-compare">
+        <figure class="figure a11y-compare" style="margin-top:28px">
           <span class="tested__label a11y-compare__title">The design as it is</span>
           <span class="tested__label a11y-compare__title">How I would change it</span>
           <div><span class="a11y-compare__label">The design as it is</span><img src="/assets/img/obp-a11y-admin-before.png" alt="Admin fee card as designed, with the pale green Paid badge and the here link circled" width="704" height="406" loading="lazy"></div>
           <div><span class="a11y-compare__label">How I would change it</span><img src="/assets/img/obp-a11y-admin-after-v2.png" alt="Admin fee card with darker green text on the Paid badge and a link reading View our fee scale" width="704" height="336" loading="lazy"></div>
+        </figure>
+
+        <div class="prose" style="margin-top:48px">
+          <h3 style="margin:0 0 8px">02. Descriptive links</h3>
+          <p>The original design uses “here” as link text, which doesn’t communicate where the link leads. This can make navigation harder for screen reader users.</p>
+          <p><b>My recommendation:</b> Replace generic link text with descriptive labels, such as “View our fee scale”, so users understand the link’s destination.</p>
+        </div>
+
+        <figure class="figure a11y-compare" style="margin-top:28px">
+          <span class="tested__label a11y-compare__title">The design as it is</span>
+          <span class="tested__label a11y-compare__title">How I would change it</span>
           <div><span class="a11y-compare__label">The design as it is</span><img src="/assets/img/obp-a11y-valuation-before.png" alt="Valuation fee card as designed, with the here link circled" width="704" height="402" loading="lazy"></div>
           <div><span class="a11y-compare__label">How I would change it</span><img src="/assets/img/obp-a11y-valuation-after-v2.png" alt="Valuation fee card with a link reading View our fee scale" width="704" height="336" loading="lazy"></div>
         </figure>
-        </details>
       </div>
     </section>
 
