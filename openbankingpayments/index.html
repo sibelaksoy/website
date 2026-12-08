@@ -180,15 +180,15 @@
           <p>Once back, users see a payment status page that updates automatically when the payment is confirmed. As confirmation can take up to two hours, the page reassures users and asks them to wait rather than retry, preventing duplicate payments.</p>
         </div>
 
+        <figure class="figure" style="margin-top:44px">
+          <div class="swipe swipe--flow"><a class="zoom" href="/assets/img/obp-flow-to-be.png" target="_blank" rel="noopener"><img src="/assets/img/obp-flow-to-be.png" alt="Flow diagram of the first redesigned payment journey, before usability testing, where users choose Pay by Bank or card" width="2000" height="671" loading="lazy"></a></div>
+          <figcaption class="hmw" style="margin-top:24px"><strong>First redesign, before usability testing:</strong> I introduced a choice of Pay by Bank or card, with a clearer recovery path that returns users to the home page if a payment fails.<span class="swipe-hint">Swipe sideways to see the whole flow.</span></figcaption>
+        </figure>
         <details class="more">
-          <summary>See the payment flows</summary>
+          <summary>See the previous flow</summary>
         <figure class="figure">
           <div class="swipe swipe--flow"><a class="zoom" href="/assets/img/obp-flow-before.png" target="_blank" rel="noopener"><img src="/assets/img/obp-flow-before.png" alt="Flow diagram of the old payment journey: card payment, an option to pay the valuation fee later, and a bank transfer screen if a card payment fails" width="2000" height="739" loading="lazy"></a></div>
           <figcaption class="hmw" style="margin-top:24px"><strong>Previously:</strong> Users could pay by card, or choose to pay the valuation fee later. If a card payment failed, they were redirected to a bank transfer screen.<span class="swipe-hint">Swipe sideways to see the whole flow.</span></figcaption>
-        </figure>
-        <figure class="figure">
-          <div class="swipe swipe--flow"><a class="zoom" href="/assets/img/obp-flow-to-be.png" target="_blank" rel="noopener"><img src="/assets/img/obp-flow-to-be.png" alt="Flow diagram of the first redesigned payment journey, before usability testing, where users choose Pay by Bank or card" width="2000" height="671" loading="lazy"></a></div>
-          <figcaption class="hmw" style="margin-top:24px"><strong>First redesign, before usability testing:</strong> I introduced a choice of Pay by Bank or card, with a clearer recovery path that returns users to the home page if a payment fails.<span class="swipe-hint">Swipe sideways to see the whole flow.</span></figcaption>
         </figure>
         </details>
       </div>
@@ -214,7 +214,6 @@
           <div class="decision__head">
             <div><span class="decision__num">02</span><h3>Simplify the payment options</h3></div>
             <div>
-              <p>The previous checkout let users pay by card straight away, or choose pay later, where their card was charged automatically for the valuation fee once the valuation was booked. Bank transfer only appeared if a card payment failed. Around 28% of users chose pay later. The product owner decided to remove the automatic charge to simplify the payment process and reduce maintenance. Users can still pay the admin fee first and come back to pay the valuation fee when they’re ready.</p>
               <p>In the new checkout, Pay by Bank became the main way to pay, with card as the alternative. As before, bank transfer only appears if a card payment fails. Like a bank transfer, Pay by Bank lets brokers and borrowers pay straight from their bank account, but the payment is confirmed and matched to the right case automatically, so the Finance team doesn’t have to match it by hand.</p>
               <p><span class="tested__label">Other considerations</span>We considered enabling Apple Pay and Google Pay through Acquired’s new checkout but decided against it. As both rely on card payments, they wouldn’t have helped reduce the higher processing costs we were trying to address.</p>
             </div>
@@ -311,13 +310,10 @@
               <p>Brokers and borrowers can have several applications with Landbay, each with its own fees. I brought the existing multi-case payment functionality into the new checkout, allowing users to view their cases, select all or some, and complete the payment journey together.</p>
             </div>
           </div>
-          <details class="more">
-            <summary>See the screens</summary>
           <figure class="figure">
             <div class="swipe swipe--5"><a class="zoom" href="/assets/img/obp-multiple-cases-v5.png" target="_blank" rel="noopener"><img src="/assets/img/obp-multiple-cases-v5.png" alt="Five phone screens showing how to add cases, select them, choose fees and continue to one checkout" width="2000" height="869" loading="lazy"></a></div>
             <figcaption class="note"><strong>Pay for multiple cases:</strong> From the case page, users add cases, select which fees to pay for each one and continue to a single payment.<span class="swipe-hint">Swipe sideways to see every screen.</span></figcaption>
           </figure>
-          </details>
         </div>
 
         <div class="decision decision--media-side decision--media-wide">
@@ -364,17 +360,13 @@
           </ul>
         </div>
 
-        <figure class="figure" style="margin-top:44px;max-width:652px">
-          <a class="zoom" href="/assets/img/obp-share-count.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-share-count.jpg" alt="Area chart from the payments dashboard: each payment method’s share of the number of payments since January 2025. After Pay by Bank launches in June 2025, card falls from about 90% to about a third, while Pay by Bank rises to around 60% and stays there." width="652" height="312" loading="lazy"></a>
-          <figcaption class="note">Source: Landbay payments dashboard in Looker. Monthly share of the number of transactions, January 2025–December 2026. Pay by Bank (green) overtook card payments (pink) in July 2025. Bank transfers (blue) make up the small remaining share, as bank transfer only appears when a card payment fails. December 2026 data is partial.</figcaption>
+        <figure class="figure" style="margin-top:44px">
+          <div class="grid-2">
+            <a class="zoom" href="/assets/img/obp-share-count.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-share-count.jpg" alt="Area chart from the payments dashboard: each payment method’s share of the number of payments since January 2025. After Pay by Bank launches in June 2025, card falls from about 90% to about a third, while Pay by Bank rises to around 60% and stays there." width="652" height="312" loading="lazy"></a>
+            <a class="zoom" href="/assets/img/obp-share-amount.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-share-amount.jpg" alt="Area chart from the payments dashboard: each payment method’s share of the amount paid since January 2025. It follows the same pattern, with Pay by Bank at around 60% and card at about a third." width="652" height="312" loading="lazy"></a>
+          </div>
+          <figcaption class="note">Source: Landbay payments dashboard in Looker. Monthly share of the number of transactions and of total transaction value, January 2025–December 2026. Pay by Bank (green) overtook card payments (pink) in July 2025. Bank transfers (blue) make up the small remaining share, as bank transfer only appears when a card payment fails. December 2026 data is partial.</figcaption>
         </figure>
-        <details class="more">
-          <summary>See the chart by transaction value</summary>
-        <figure class="figure" style="max-width:652px">
-          <a class="zoom" href="/assets/img/obp-share-amount.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-share-amount.jpg" alt="Area chart from the payments dashboard: each payment method’s share of the amount paid since January 2025. It follows the same pattern, with Pay by Bank at around 60% and card at about a third." width="652" height="312" loading="lazy"></a>
-          <figcaption class="note">Monthly share of total transaction value, January 2025–December 2026, from the same dashboard.</figcaption>
-        </figure>
-        </details>
       </div>
     </section>
 
