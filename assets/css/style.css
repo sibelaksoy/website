@@ -1437,6 +1437,8 @@ figcaption.note {
 /* Rows of phone screens (Open banking decisions): on phones they scroll
    sideways at a readable size instead of shrinking to fit (2026-12-06) */
 .swipe-hint { display: none; }
+/* (2026-12-09) the swipe hint under the initial mobile screens sits outside a figcaption, so give it the caption look */
+p.note.swipe-hint { font-size: 15px; color: #4a4a4a; margin: 14px 0 0; }
 @media (max-width: 760px) {
   .swipe { overflow-x: auto; margin: 0 calc(-1 * var(--gutter)); padding: 0 var(--gutter) 6px; }
   .swipe img { width: 780px; max-width: none; }
