@@ -301,8 +301,8 @@
           <div class="ba-viewer" data-ba-viewer data-start-step="1">
             <div class="ba-viewer__controls" role="group" aria-label="Step in the journey">
               <button type="button" class="ba-viewer__btn" data-show-step="1">Simplifying fee selection</button>
-              <button type="button" class="ba-viewer__btn" data-show-step="2">2. Bank</button>
-              <button type="button" class="ba-viewer__btn" data-show-step="3">3. QR code</button>
+              <button type="button" class="ba-viewer__btn" data-show-step="2">Bank selection</button>
+              <button type="button" class="ba-viewer__btn" data-show-step="3">QR code</button>
             </div>
             <div class="ba-viewer__step" data-step="1">
               <p class="ba-viewer__change">Although our initial approach was to retain the existing desktop design to save development time and deliver a quick win, usability testing showed that this wasn’t the best experience for users. We realised that updating the desktop journey was just as important as redesigning mobile. The layout needed to be clearer and less cluttered, making it easy for users to see which fees they were paying for and the total amount due before continuing to payment.</p>
@@ -318,7 +318,7 @@
               </div>
             </div>
             <div class="ba-viewer__step" data-step="2">
-              <p class="ba-viewer__change"><strong>Bank:</strong> the card option moved from under the bank list into the bar at the bottom of the page.</p>
+              <p class="ba-viewer__change">Usability testing showed that users struggled to find the card payment option because it was placed below the bank list and easy to overlook. I moved it into a fixed bar at the bottom of the page, making it easier to access without taking priority away from Pay by Bank. I also improved the bank list with clearer logos and added <strong>“Unavailable”</strong> labels to banks that couldn’t be used, helping users identify their options more easily.</p>
               <div class="ba-viewer__pair">
                 <figure style="--ar:0.952" class="ba-viewer__shot">
                   <figcaption class="ba-viewer__label">Before testing</figcaption>
@@ -331,7 +331,7 @@
               </div>
             </div>
             <div class="ba-viewer__step" data-step="3">
-              <p class="ba-viewer__change"><strong>QR code:</strong> no change. The pop-up is NatWest’s own design, so we couldn’t change it. It appears whichever bank users choose.</p>
+              <p class="ba-viewer__change">The QR code pop-up was controlled by NatWest as part of its bank authentication process, so we couldn’t customise its design or behaviour. It appeared when users selected a bank that required QR code authentication, meaning this part of the journey remained unchanged.</p>
               <div class="ba-viewer__pair">
                 <figure style="--ar:1.341" class="ba-viewer__shot">
                   <figcaption class="ba-viewer__label">Before testing</figcaption>
