@@ -1487,3 +1487,22 @@ html.lightbox-open { overflow: hidden; }
 
 /* Tiles with more than one paragraph (Open banking: the business case, 2026-12-09) */
 .tile.tile--paras p + p { margin-top: 12px; }
+
+/* Initial designs (2026-12-09 r8): the first desktop fee design is back next to the existing design (Sibel asked).
+   Columns follow each screen's width/height ratio, so the two come out the same height. */
+.initial-designs__row--desktop.initial-designs__row--three { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1.267fr) minmax(0, 1.054fr); } /* (2026-12-09) existing design + first fee and bank designs, same height; bank ratio 991/940 */
+@media (max-width: 760px) {
+  .initial-designs__row--desktop.initial-designs__row--three { grid-template-columns: minmax(0, 1fr); }
+}
+/* Initial designs (2026-12-09 r8): a paragraph under the Desktop label, above the two screens */
+.cs .initial-designs__intro { grid-column: 1 / -1; max-width: 840px; margin: 8px 0 24px; line-height: 26px; }
+@media (min-width: 761px) {
+  .cs .initial-designs__intro { grid-row: 2; }
+  .initial-designs__row--three .ba-viewer__shot,
+  .initial-designs__row--mobile .ba-viewer__shot { grid-row: 3 / span 2; }
+}
+@media (max-width: 760px) {
+  .cs .initial-designs__intro { margin: 0; }
+  /* the mobile row scrolls sideways on phones: keep its paragraph screen-wide, like its label */
+  .cs .initial-designs__row--mobile .initial-designs__intro { justify-self: start; width: calc(100vw - 2 * var(--gutter)); }
+}

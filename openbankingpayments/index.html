@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap">
-  <link rel="stylesheet" href="/assets/css/style.css?v=e7e085a102">
+  <link rel="stylesheet" href="/assets/css/style.css?v=853feb2706">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -218,7 +218,7 @@
             <div>
               <p>Pay by Bank was the primary payment option for every fee type. Card payment was available as a secondary option, while bank transfer remained a backup if a card payment failed.</p>
               <p>Pay by Bank allows brokers and borrowers to pay directly from their bank accounts, with payments automatically confirmed and matched to the relevant mortgage case. This reduces manual reconciliation for the Finance team.</p>
-              <p><span class="tested__label">Other options considered</span>We also explored Apple Pay and Google Pay through Acquired’s new checkout. However, both rely on card payments, so they wouldn’t address the main business objective: reducing processing costs.</p>
+              <p class="hmw" style="margin-top:32px"><small>Other options considered</small>We also explored Apple Pay and Google Pay through Acquired’s new checkout. However, both rely on card payments, so they wouldn’t address the main business objective: reducing processing costs.</p>
             </div>
           </div>
         </div>
@@ -237,7 +237,7 @@
             <div><span class="decision__num">04</span><h3>Remove the option to pay later</h3></div>
             <div>
               <p>Previously, users could choose to pay the valuation fee later. Their card was then charged automatically when the underwriter triggered the payment, using a continuous payment authority (CPA). To keep the new payment flow simple, we removed this option.</p>
-              <p><span class="tested__label">Trade-off</span>The valuation fee is no longer charged automatically. Users now choose when to pay it on the fees page, and the valuation is instructed once the fee is received.</p>
+              <p class="hmw" style="margin-top:32px"><small>Trade-off</small>The valuation fee is no longer charged automatically. Users now choose when to pay it on the fees page, and the valuation is instructed once the fee is received.</p>
             </div>
           </div>
         </div>
@@ -251,19 +251,28 @@
       <div class="container">
         <div class="prose">
           <h2 class="h2--sm">Initial designs</h2>
-          <p>With the initial direction agreed, I designed the first version of the payment journey. On desktop, I kept the existing fees page but changed its “Continue to card payment” button to “Continue to payment” and removed the “pay by bank transfer” link, so bank transfer was only used as a backup. The first design also dropped the option to pay the valuation fee later (decision 04).</p>
+          <p>With the initial direction agreed, I designed the first version of the payment journey, introducing Pay by Bank while keeping changes to the existing experience focused.</p>
         </div>
         <div class="initial-designs">
-          <div class="initial-designs__row initial-designs__row--desktop initial-designs__row--single">
+          <div class="initial-designs__row initial-designs__row--desktop initial-designs__row--three">
           <p class="initial-designs__group initial-designs__group--desktop">Desktop</p>
+          <p class="initial-designs__intro">I retained the existing fee payment page layout to keep the scope manageable within the project timeline. The main change was to make Pay by Bank the primary payment route, changing the CTA from “Continue to card payment” to “Continue&nbsp;to&nbsp;payment”. I removed the direct bank transfer link, keeping bank transfer as a fallback if a card payment failed. I also removed the option to pay the valuation fee later (see decision&nbsp;04).</p>
           <figure class="ba-viewer__shot" style="--ar:1.6">
-            <figcaption class="ba-viewer__label">Fee payment (existing design)</figcaption>
+            <figcaption class="ba-viewer__label">Existing: fee selection page</figcaption>
             <a class="zoom" href="/assets/img/obp-dt-existing-fees-v2.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-existing-fees-v2.jpg"alt="Existing desktop design before Pay by Bank: the fees page with the outstanding balance and amount received, the admin fee marked paid, the valuation fee payable later, a Continue to card payment button and a link to pay by bank transfer" width="1440" height="900" loading="lazy"></a>
           </figure>
-          <p class="note initial-designs__pointer">The first desktop design for fee selection and bank selection is shown below, in “From feedback to improvements”, next to the version that launched.</p>
+          <figure class="ba-viewer__shot" style="--ar:1.267">
+            <figcaption class="ba-viewer__label">Updated: fee selection page</figcaption>
+            <a class="zoom" href="/assets/img/obp-dt-old-2-v9.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-old-2-v9.jpg" alt="First desktop design, built on the existing fees page: the admin fee paid and outlined in purple, then the valuation fee and other outstanding fees in a table, each with a checkbox, none ticked yet, and a Continue to payment button" width="1512" height="1193" loading="lazy"></a>
+          </figure>
+          <figure class="ba-viewer__shot" style="--ar:1.054">
+            <figcaption class="ba-viewer__label">First design: bank selection</figcaption>
+            <a class="zoom" href="/assets/img/obp-dt-old-3-v9.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-old-3-v9.jpg" alt="First desktop design: Select your bank, with the bank list in a narrow panel next to a large 3D illustration, and a pay-by-card row with a card icon at the end of the list" width="991" height="940" loading="lazy"></a>
+          </figure>
           </div>
           <div class="initial-designs__row initial-designs__row--mobile">
           <p class="initial-designs__group initial-designs__group--mobile">Mobile</p>
+          <p class="initial-designs__intro">I designed the fee selection and bank selection steps to support the new payment journey, carrying the same payment approach across to&nbsp;mobile.</p>
           <figure class="ba-viewer__shot" style="--ar:0.504">
             <figcaption class="ba-viewer__label">Fee selection</figcaption>
             <a class="zoom" href="/assets/img/obp-initial-mobile-fees-empty.png" target="_blank" rel="noopener"><img src="/assets/img/obp-initial-mobile-fees-empty.png" alt="Initial mobile design: the case page with the admin fee paid and the valuation fee not selected yet" width="404" height="802" loading="lazy"></a>
@@ -297,15 +306,27 @@
           <h3 class="decision__subhead">What we learned from testing</h3>
           <div class="learned">
             <div class="decision__head">
-              <div><h4 class="learned__title">Users couldn’t see what they were paying</h4></div>
+              <div><h4 class="learned__title">Users couldn’t see their updated payment total</h4></div>
               <div>
-                <p>The first desktop fee screen, built on the existing page, was cluttered, making it difficult for users to understand which fees they needed to pay and how much they owed in total.</p>
+                <p>When users selected fees, the page didn’t show an updated total at the bottom. They had to work out the amount themselves, making it difficult to understand how much they needed to pay before continuing.</p>
               </div>
             </div>
             <div class="decision__head">
-              <div><h4 class="learned__title">Users couldn’t find the card option</h4></div>
+              <div><h4 class="learned__title">Users thought Pay by Bank was the only payment option</h4></div>
               <div>
-                <p>Brokers were used to card being the main button on the old fees page. In the first design, they found the small card link hard to find and thought Pay by Bank was the only payment option, which frustrated them.</p>
+                <p>Previously, users could see both card payment and bank transfer on the initial fees page. In the new journey, they selected their fees, clicked Continue to payment and were taken to bank selection. They didn’t realise card payment was still available as an alternative, as it was somewhat hidden within the bank&nbsp;list.</p>
+              </div>
+            </div>
+            <div class="decision__head">
+              <div><h4 class="learned__title">Users couldn’t tell which banks were available</h4></div>
+              <div>
+                <p>During testing, some brokers tried to select a bank that wasn’t supported by Pay by Bank. The visual treatment didn’t clearly distinguish unavailable banks from selectable options, leading users to click on banks they couldn’t&nbsp;use.</p>
+              </div>
+            </div>
+            <div class="decision__head">
+              <div><h4 class="learned__title">Users mistook the highlighted admin fee for a payment</h4></div>
+              <div>
+                <p>The admin fee was visually highlighted, which led some users to think they needed to pay it, even though it already had a “Paid” tag next to it. The emphasis on the fee made its payment status less&nbsp;clear.</p>
               </div>
             </div>
           </div>
@@ -319,11 +340,13 @@
           <div class="ba-viewer ba-viewer--stacked">
             <div class="ba-viewer__step">
             <h3 class="ba-viewer__title">Fee selection</h3>
-              <p class="ba-viewer__change">Although our initial approach was to retain the existing desktop design to save development time and deliver a quick win, usability testing showed that this wasn’t the best experience for users. We realised that updating the desktop journey was just as important as redesigning mobile. The layout needed to be clearer and less cluttered, making it easy for users to see which fees they were paying for and the total amount due before continuing to payment.</p>
+              <p class="ba-viewer__change">Our initial approach was to retain the existing desktop layout to save development time and deliver the new payment journey quickly. However, usability testing revealed that the existing layout created confusion around which fees needed to be paid, how much users owed and which payment options were available.</p>
+              <p class="ba-viewer__change">The highlighted admin fee was mistaken for an outstanding payment despite its “Paid” label, while users struggled to identify the fees they had selected and understand the total amount&nbsp;due.</p>
+              <p class="ba-viewer__change">These findings showed that simply introducing a new payment method wasn’t enough. We needed to improve the desktop experience too, making fee statuses, payment selections and available payment options clearer, while helping users understand the amount they were about to&nbsp;pay.</p>
               <div class="ba-viewer__pair">
                 <figure style="--ar:1.267" class="ba-viewer__shot">
                   <figcaption class="ba-viewer__label">First design</figcaption>
-                  <a class="zoom" href="/assets/img/obp-dt-old-2-v5.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-old-2-v5.jpg" alt="First desktop design, built on the existing fees page: fees in a table, with several fees ticked and a Continue to payment button" width="1512" height="1193" loading="lazy"></a>
+                  <a class="zoom" href="/assets/img/obp-dt-old-2-v9.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-old-2-v9.jpg" alt="First desktop design, built on the existing fees page: the admin fee paid and outlined in purple, then the valuation fee and other outstanding fees in a table, each with a checkbox, none ticked yet, and a Continue to payment button" width="1512" height="1193" loading="lazy"></a>
                 </figure>
                 <figure style="--ar:1.246" class="ba-viewer__shot ba-viewer__shot--after">
                   <figcaption class="ba-viewer__label">At launch</figcaption>
@@ -333,15 +356,17 @@
             </div>
             <div class="ba-viewer__step">
             <h3 class="ba-viewer__title">Bank selection</h3>
-              <p class="ba-viewer__change">Because users thought Pay by Bank was the only option, I moved the card link up to directly below the bank list and added a card icon. I also listed the 12 most-used banks first instead of A to Z, as on mobile, added clearer logos and replaced the long “(Account linking only) is currently unavailable” text with a short <strong>“Unavailable”</strong> label.</p>
+              <p class="ba-viewer__change">Usability testing showed that users thought Pay by Bank was the only payment option available. The card payment link was placed at the bottom of the bank list, making it easy to overlook. This caused frustration, as users couldn’t easily see how to pay by card if they didn’t want to use Pay by&nbsp;Bank.</p>
+              <p class="ba-viewer__change">We also found that users didn’t recognise when a bank was unavailable. The only indication was that the bank appeared greyed out, which wasn’t clear enough. In one task, a participant didn’t realise the bank couldn’t be&nbsp;selected.</p>
+              <p class="ba-viewer__change">To address this, I moved the card payment option directly below the bank list, and made unavailable banks more explicit with a clear <strong>“Unavailable”</strong> tag. I also prioritised the 12 most used banks rather than listing them alphabetically, and improved the bank logos to make them easier to&nbsp;recognise.</p>
               <div class="ba-viewer__pair">
-                <figure style="--ar:0.952" class="ba-viewer__shot">
+                <figure style="--ar:1.054" class="ba-viewer__shot">
                   <figcaption class="ba-viewer__label">First design</figcaption>
-                  <a class="zoom" href="/assets/img/obp-dt-old-3-v4.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-old-3-v4.jpg"alt="First desktop design: Pay multiple fees, with the bank list in a narrow panel next to a large 3D illustration, and a small pay-by-card link below the panel" width="991" height="1041" loading="lazy"></a>
+                  <a class="zoom" href="/assets/img/obp-dt-old-3-v9.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-old-3-v9.jpg" alt="First desktop design: Select your bank, with the bank list in a narrow panel next to a large 3D illustration, and a pay-by-card row with a card icon at the end of the list" width="991" height="940" loading="lazy"></a>
                 </figure>
                 <figure style="--ar:1.059" class="ba-viewer__shot ba-viewer__shot--after">
                   <figcaption class="ba-viewer__label">At launch</figcaption>
-                  <a class="zoom" href="/assets/img/obp-dt-after-2-v12.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-after-2-v12.jpg" alt="Updated desktop design: Select your bank on a light grey page, with the total transaction balance, a search box and a bank list with logos on the left, NatWest selected and Clydesdale Bank marked unavailable, a pay-by-card link below the bank list, NatWest’s Payit consent message below that, an illustration on the right, and a bar at the bottom with a Cancel button and a Continue to payment button" width="1440" height="1360" loading="lazy"></a>
+                  <a class="zoom" href="/assets/img/obp-dt-after-2-v19.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-after-2-v19.jpg" alt="Updated desktop design: Select your bank on a light grey page, with the total transaction balance in a white box with a purple bar, a search box and a bank list with logos on the left, NatWest selected and Clydesdale Bank marked unavailable, NatWest’s Payit consent message below the bank card, an illustration on the right, and a bar at the bottom with a pay-by-card link on the left and Cancel and Continue to payment buttons on the right" width="1440" height="1360" loading="lazy"></a>
                 </figure>
               </div>
             </div>
@@ -441,7 +466,7 @@
       <div class="container">
         <div class="prose">
           <h2 class="h2--sm">Accessibility review</h2>
-          <p>Looking back for this case study, I checked the payment screens I designed against WCAG accessibility guidelines and found 5 things I would improve. These fixes weren’t part of the launch.</p>
+          <p>Looking back for this case study, I checked the payment screens I designed against WCAG accessibility guidelines and found 4 things I would improve. These fixes weren’t part of the launch.</p>
           <h3 style="margin:32px 0 8px">Colour contrast</h3>
           <p>The green “Paid” badge has a contrast ratio of 2.14:1, below the WCAG AA requirement of 4.5:1 for normal-sized text.</p>
           <p><b>My recommendation:</b> Use a darker green (#00754D), which raises the contrast to 5.08:1 and meets WCAG AA.</p>
@@ -465,19 +490,6 @@
           <span class="tested__label a11y-compare__title">How I would change it</span>
           <div><span class="a11y-compare__label">The design as it is</span><img src="/assets/img/obp-a11y-valuation-before-v4.png" alt="Valuation fee card as designed, with the here link highlighted" width="704" height="406" loading="lazy"></div>
           <div><span class="a11y-compare__label">How I would change it</span><img src="/assets/img/obp-a11y-valuation-after-v5.png" alt="Valuation fee card with a link reading View our fee scale" width="704" height="358" loading="lazy"></div>
-        </figure>
-
-        <div class="prose" style="margin-top:48px">
-          <h3 style="margin:0 0 8px">Checkbox borders</h3>
-          <p>The empty checkboxes have a light grey border, with a contrast ratio of about 1.6:1 on mobile and 1.5:1 on desktop. WCAG AA asks for at least 3:1 for the parts of a control that people need to see to find it.</p>
-          <p><b>My recommendation:</b> Use a darker grey border, such as #8A8A8A, which raises the contrast to 3.45:1.</p>
-        </div>
-
-        <figure class="figure a11y-compare" style="margin-top:28px">
-          <span class="tested__label a11y-compare__title">The design as it is</span>
-          <span class="tested__label a11y-compare__title">How I would change it</span>
-          <div><span class="a11y-compare__label">The design as it is</span><img src="/assets/img/obp-a11y-checkbox-before.png" alt="Valuation fee card as designed, with the pale grey checkbox border highlighted" width="704" height="406" loading="lazy"></div>
-          <div><span class="a11y-compare__label">How I would change it</span><img src="/assets/img/obp-a11y-checkbox-after.png" alt="Valuation fee card with a darker grey checkbox border" width="704" height="406" loading="lazy"></div>
         </figure>
 
         <div class="prose" style="margin-top:48px">
