@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap">
-  <link rel="stylesheet" href="/assets/css/style.css?v=8fe481e872">
+  <link rel="stylesheet" href="/assets/css/style.css?v=38be7944eb">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -187,8 +187,8 @@
         <details class="more">
           <summary>See the previous flow</summary>
         <figure class="figure">
-          <div class="swipe swipe--flow"><a class="zoom" href="/assets/img/obp-flow-before-v4.png" target="_blank" rel="noopener"><img src="/assets/img/obp-flow-before-v4.png" alt="Flow diagram of the previous payment flow: from the payment landing page, users could follow a bank transfer link to the bank transfer screen, or pay by card. They paid the admin fee, the valuation fee or both by card. With both fees, they paid the admin fee first and then chose to pay the valuation fee now or later, when the underwriter triggered the payment. If a card payment failed, they were shown the bank transfer screen" width="3160" height="1480" loading="lazy"></a></div>
-          <figcaption class="hmw" style="margin-top:24px"><strong>Previously:</strong> Users could pay by card, or by bank transfer through a link on the fees page or after a failed card payment. They could also choose to pay the valuation fee later. Their card was then charged when the underwriter triggered the payment, using a continuous payment authority (CPA).<span class="swipe-hint">Swipe sideways to see the whole flow.</span></figcaption>
+          <div class="swipe swipe--flow"><a class="zoom" href="/assets/img/obp-flow-before-v5.png" target="_blank" rel="noopener"><img src="/assets/img/obp-flow-before-v5.png" alt="Flow diagram of the previous payment flow: from the payment landing page, users could follow a bank transfer link to the bank transfer screen, or pay by card. They paid the admin fee, the valuation fee or both by card. With both fees, they paid the admin fee first and then chose to pay the valuation fee now or later, when the underwriter triggered the payment. Either way, the valuation fee was charged to their card using a continuous payment authority (CPA). Users who left at this point started again later. If a card payment failed, they were shown the bank transfer screen" width="3160" height="1480" loading="lazy"></a></div>
+          <figcaption class="hmw" style="margin-top:24px"><strong>Previously:</strong> Users could pay by card, or by bank transfer through a link on the fees page or after a failed card payment. With both fees due, they paid the admin fee first. The valuation fee was then charged to their card using a continuous payment authority (CPA), either straight away or later, when the underwriter triggered the payment.<span class="swipe-hint">Swipe sideways to see the whole flow.</span></figcaption>
         </figure>
         </details>
       </div>
@@ -225,7 +225,17 @@
           <div class="decision__head">
             <div><span class="decision__num">03</span><h3>Prioritise frequently used banks</h3></div>
             <div>
-              <p>Using Landbay’s transaction data, I put the 12 banks our customers paid from most often at the top of the list, with search for all other supported banks. I did this on mobile first, and on desktop after testing.</p>
+              <p>Using Landbay’s transaction data, I put the 12 banks our customers paid from most often at the top of the mobile bank list, with search for all other supported banks.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="decision">
+          <div class="decision__head">
+            <div><span class="decision__num">04</span><h3>Remove the option to pay later</h3></div>
+            <div>
+              <p>Previously, users could choose to pay the valuation fee later. Their card was then charged automatically when the underwriter triggered the payment, using a continuous payment authority (CPA). To keep the new payment flow simple, we removed this option.</p>
+              <p><span class="tested__label">Trade-off</span>The valuation fee is no longer charged automatically. Users now choose when to pay it on the fees page, and the valuation is instructed once the fee is received.</p>
             </div>
           </div>
         </div>
@@ -239,14 +249,14 @@
       <div class="container">
         <div class="prose">
           <h2 class="h2--sm">Initial designs</h2>
-          <p>With the initial direction agreed, I designed the first version of the payment journey. On desktop, I kept the existing fees page but changed its “Continue to card payment” button to “Continue to payment” and removed the “pay by bank transfer” link, so bank transfer was only used as a backup. To keep the payment flow simple, we also removed the option to pay the valuation fee later.</p>
+          <p>With the initial direction agreed, I designed the first version of the payment journey. On desktop, I kept the existing fees page but changed its “Continue to card payment” button to “Continue to payment” and removed the “pay by bank transfer” link, so bank transfer was only used as a backup. The first design also dropped the option to pay the valuation fee later (decision 04).</p>
         </div>
         <div class="initial-designs">
           <div class="initial-designs__row initial-designs__row--desktop initial-designs__row--single">
           <p class="initial-designs__group initial-designs__group--desktop">Desktop</p>
           <figure class="ba-viewer__shot" style="--ar:1.6">
             <figcaption class="ba-viewer__label">Fee payment (existing design)</figcaption>
-            <a class="zoom" href="/assets/img/obp-dt-existing-fees.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-existing-fees.jpg" alt="Existing desktop design before Pay by Bank: the fees page with the outstanding balance and amount received, the admin fee marked paid, the valuation fee payable later, a Continue to card payment button and a link to pay by bank transfer" width="1440" height="900" loading="lazy"></a>
+            <a class="zoom" href="/assets/img/obp-dt-existing-fees-v2.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-existing-fees-v2.jpg"alt="Existing desktop design before Pay by Bank: the fees page with the outstanding balance and amount received, the admin fee marked paid, the valuation fee payable later, a Continue to card payment button and a link to pay by bank transfer" width="1440" height="900" loading="lazy"></a>
           </figure>
           <p class="note initial-designs__pointer">The first desktop design for fee selection and bank selection is shown below, in “From feedback to improvements”, next to the version that launched.</p>
           </div>
@@ -325,7 +335,7 @@
               <div class="ba-viewer__pair">
                 <figure style="--ar:0.952" class="ba-viewer__shot">
                   <figcaption class="ba-viewer__label">First design</figcaption>
-                  <a class="zoom" href="/assets/img/obp-dt-old-3.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-old-3.jpg" alt="First desktop design: Pay multiple fees, with the bank list in a narrow panel next to a large 3D illustration, and a small pay-by-card link below the panel" width="991" height="1041" loading="lazy"></a>
+                  <a class="zoom" href="/assets/img/obp-dt-old-3-v4.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-old-3-v4.jpg"alt="First desktop design: Pay multiple fees, with the bank list in a narrow panel next to a large 3D illustration, and a small pay-by-card link below the panel" width="991" height="1041" loading="lazy"></a>
                 </figure>
                 <figure style="--ar:1.059" class="ba-viewer__shot ba-viewer__shot--after">
                   <figcaption class="ba-viewer__label">At launch</figcaption>
@@ -352,7 +362,7 @@
 
         <div class="decision">
           <div class="decision__head">
-            <div><span class="decision__num">04</span><h3>Pay for several cases at once</h3></div>
+            <div><span class="decision__num">05</span><h3>Pay for several cases at once</h3></div>
             <div>
               <p>Brokers and borrowers can have multiple mortgage applications with Landbay, each with its own fees. Rather than making separate payments for each application, I carried the existing multi-case functionality into the new checkout experience.</p>
               <p>Users can add multiple cases, select which fees to pay for each one, and pay for them all in one payment journey. This makes it easier to manage payments across several applications in one go.</p>
@@ -373,10 +383,14 @@
 
         <div class="decision decision--media-side decision--media-wide">
           <div class="decision__head">
-            <div><span class="decision__num">05</span><h3>Payment status and confirmation</h3></div>
+            <div><span class="decision__num">06</span><h3>Payment status and confirmation</h3></div>
             <div>
-              <p>When users return from their bank, they see a payment status page that updates automatically when the payment is confirmed. As confirmation can take up to 2 hours, the page reassures users and asks them to wait rather than retry, preventing duplicate payments.</p>
-              <p>After a successful payment, users see what they’ve paid and what happens next on the existing confirmation screen. If a payment fails or is cancelled in their banking app, they see a short message and can try again from the home page. This is the weakest part of the journey, and the first thing I’d improve.</p>
+              <p>When users return from their bank, what they see depends on the payment:</p>
+              <ul class="states">
+                <li><strong>Being confirmed:</strong> a payment status page. As confirmation can take up to 2 hours, it reassures users and asks them to wait rather than retry, preventing duplicate payments. It updates automatically when the payment is confirmed.</li>
+                <li><strong>Confirmed:</strong> the existing confirmation screen, showing what they’ve paid and what happens next.</li>
+                <li><strong>Failed or cancelled in their banking app:</strong> a short message, and they can try again from the home page. This is the weakest part of the journey, and the first thing I’d improve.</li>
+              </ul>
             </div>
           </div>
           <figure class="figure">
@@ -387,7 +401,7 @@
 
         <div class="decision decision--media-side">
           <div class="decision__head">
-            <div><span class="decision__num">06</span><h3>Build familiarity and confidence in Pay by Bank</h3></div>
+            <div><span class="decision__num">07</span><h3>Build familiarity and confidence in Pay by Bank</h3></div>
             <div>
               <p>Most brokers in the survey had never used Pay by Bank, so they needed to understand how it worked and feel confident using it. I introduced pre-launch emails and in-app Pendo guides in the Broker Portal to explain the process and the benefits of paying directly from a bank account.</p>
             </div>
@@ -412,8 +426,8 @@
 
         <figure class="figure" style="margin-top:44px">
           <div class="grid-2">
-            <a class="zoom" href="/assets/img/obp-share-count-v4.png" target="_blank" rel="noopener"><img src="/assets/img/obp-share-count-v4.png" alt="Line chart from the payments dashboard data: each payment method’s share of the number of payments since January 2025, with a marker at the Pay by Bank launch in June 2025. After the launch, card falls from about 90% to about a third, while Pay by Bank rises to around 60% and stays there." width="1200" height="660" loading="lazy"></a>
-            <a class="zoom" href="/assets/img/obp-share-amount-v5.png" target="_blank" rel="noopener"><img src="/assets/img/obp-share-amount-v5.png" alt="Line chart from the payments dashboard data: each payment method’s share of the amount paid since January 2025, with a marker at the Pay by Bank launch in June 2025. It follows the same pattern, with Pay by Bank at around 60% and card at about a third." width="1200" height="660" loading="lazy"></a>
+            <a class="zoom" href="/assets/img/obp-share-count-v6.png" target="_blank" rel="noopener"><img src="/assets/img/obp-share-count-v6.png" alt="Line chart from the payments dashboard data: each payment method’s share of the number of payments since January 2025, with a marker at the Pay by Bank launch in June 2025. After the launch, card falls from about 90% to about a third, while Pay by Bank rises to around 60% and stays there." width="1200" height="660" loading="lazy"></a>
+            <a class="zoom" href="/assets/img/obp-share-amount-v6.png" target="_blank" rel="noopener"><img src="/assets/img/obp-share-amount-v6.png" alt="Line chart from the payments dashboard data: each payment method’s share of the amount paid since January 2025, with a marker at the Pay by Bank launch in June 2025. It follows the same pattern, with Pay by Bank at around 60% and card at about a third." width="1200" height="660" loading="lazy"></a>
           </div>
           <figcaption class="note"><strong>Source: Landbay payments dashboard (Looker), redrawn as line charts.</strong> Monthly share of transactions and total payment value, January 2025–December 2026.<br>Pay by Bank (green) overtook card payments (pink) in July 2025. Bank transfers (blue) make up the small remaining share: about 12% of payments before launch and about 6% on average since, with a rise to about 10% from July to September 2026. December 2026 is a partial month (dashed line).</figcaption>
         </figure>

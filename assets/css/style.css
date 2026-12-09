@@ -1479,3 +1479,8 @@ p.note.swipe-hint { font-size: 15px; color: #4a4a4a; margin: 14px 0 0; }
 .lightbox__close:hover, .lightbox__close:focus-visible { background: rgba(255, 255, 255, .3); }
 html.lightbox-open { overflow: hidden; }
 @media print { .lightbox { display: none !important; } }
+
+/* Decision 06: payment states listed in words (round 6) */
+.cs .decision__head ul.states { padding-left: 20px; }
+.cs .decision__head ul.states li + li { margin-top: 10px; }
+.cs .decision__head ul.states strong { font-weight: 700; }
