@@ -674,8 +674,8 @@ button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
   line-height: 1;
 }
 .impact span { display: block; max-width: 270px; font-size: 17px; line-height: 1.5; }
-/* Open Banking: smaller section headings, 21px on desktop and phone (requested 2026-12-09 for Impact and The problem) */
-.cs h2.h2--sm { font-size: 21px; line-height: 1.35; }
+/* Open Banking: section headings 24px on desktop and phone (2026-12-09: first 21px, then "slightly bigger, 24px") */
+.cs h2.h2--sm { font-size: 24px; line-height: 1.3; }
 /* Open Banking: slightly smaller Impact figures, 42px on desktop and 36px on phone (requested 2026-12-09) */
 .impact.impact--sm strong { font-size: 42px; }
 @media (max-width: 900px) {
@@ -880,11 +880,14 @@ button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
    backgrounds, so each one sits on a white panel like the Research and Goals cards */
 #further-decisions .figure > .swipe,
 #further-decisions .figure > img,
-#further-decisions .figure > a > img { background: var(--white); box-shadow: var(--shadow); }
+#further-decisions .figure > a > img { background: var(--white); box-shadow: var(--shadow); border-radius: 12px; }
 #further-decisions .figure > img,
 #further-decisions .figure > a > img { box-sizing: border-box; padding: 20px; }
 @media (min-width: 901px) {
   #further-decisions .figure > .swipe { padding: 20px 24px; }
+}
+@media (max-width: 900px) {
+  #further-decisions .figure > .swipe { border-radius: 0; } /* runs edge to edge on phones */
 }
 @media (min-width: 901px) {
   .learned .decision__head > div:last-child { padding-top: 34px; }
