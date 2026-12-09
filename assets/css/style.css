@@ -929,14 +929,16 @@ button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 .initial-designs__row { display: grid; column-gap: 20px; row-gap: 0; align-items: start; }
 .initial-designs__row + .initial-designs__row { margin-top: 40px; }
 .initial-designs__row--desktop { grid-template-columns: 1.6fr 1.205fr 0.576fr; }
-.initial-designs__row--mobile { grid-template-columns: repeat(3, minmax(0, 180px)); }
+.initial-designs__row--mobile { grid-template-columns: repeat(4, minmax(0, 180px)); } /* (2026-12-09) four mobile screens */
 .cs .initial-designs__group { grid-column: 1 / -1; grid-row: 1; margin: 0 0 12px; padding-bottom: 8px; border-bottom: 1px solid #ddd; font: 600 16px/1.3 var(--font-display); color: var(--ink, #111); }
 .initial-designs .ba-viewer__shot { grid-row: 2 / span 2; display: grid; grid-template-rows: subgrid; }
 @media (max-width: 760px) {
   .initial-designs__row { row-gap: 20px; }
   .initial-designs__row + .initial-designs__row { margin-top: 32px; }
   .initial-designs__row--desktop { grid-template-columns: minmax(0, 1fr); }
-  .initial-designs__row--mobile { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 12px; }
+  /* (2026-12-09) on phones the three mobile screens scroll sideways at a readable size, like the other screen strips */
+  .initial-designs__row--mobile { grid-template-columns: repeat(4, 62%); column-gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 calc(-1 * var(--gutter)); padding: 0 var(--gutter) 6px; scroll-padding: 0 var(--gutter); }
+  .initial-designs__row--mobile .ba-viewer__shot { scroll-snap-align: start; }
   .cs .initial-designs__group { grid-row: auto; margin: 0 0 -8px; }
   .initial-designs .ba-viewer__shot { grid-row: auto; display: block; }
   .initial-designs__narrow { max-width: 240px; }
