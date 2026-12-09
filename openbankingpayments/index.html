@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap">
-  <link rel="stylesheet" href="/assets/css/style.css?v=667dc06ec0">
+  <link rel="stylesheet" href="/assets/css/style.css?v=ec70c73b11">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -31,7 +31,7 @@
     </nav>
   </header>
 
-  <main id="main" class="cs">
+  <main id="main" class="cs cs--lightbox">
 
     <!-- Hero -->
     <section class="cs-hero cs-hero--split">
@@ -232,23 +232,67 @@
     </section>
 
 
-    <!-- Initial designs and usability testing -->
-    <section class="band band--mist" id="usability-testing">
+    <!-- Initial designs -->
+    <section class="band band--mist" id="initial-designs">
       <div class="container">
         <div class="prose">
-          <h2>Initial designs and usability testing</h2>
-          <p>Once the initial designs were ready, I conducted remote usability testing with six brokers using Figma prototypes. The aim was to understand how easily they could navigate the payment journey, recognise the available payment methods and complete a payment, while identifying usability issues before launch.</p>
-          <p>At first I made card a small link to nudge people towards Pay by Bank. Brokers couldn’t find it, so I brought it back into view on both desktop and mobile. The changes to the fees screen also came from testing. The updated desktop design below is the one that went live.</p>
+          <h2>Initial designs</h2>
+          <p>With the initial direction agreed, I designed the first version of the payment journey.</p>
+          <p>For desktop, I built on the existing fee payment experience to deliver a quick win. For mobile, I designed the journey from scratch, as there was no existing mobile experience to build on.</p>
+          <p>The first designs introduced Pay by Bank as the primary payment option while keeping card payments available as an alternative.</p>
         </div>
-          <div class="ba-viewer" data-ba-viewer data-start-step="2">
-            <h4 class="ba-viewer__title">Desktop: before and after usability testing</h4>
+        <div class="initial-designs">
+          <p class="initial-designs__group initial-designs__group--desktop">Desktop</p>
+          <figure class="ba-viewer__shot" style="--ar:1.205">
+            <figcaption class="ba-viewer__label">Fee selection (existing design)</figcaption>
+            <a class="zoom" href="/assets/img/obp-dt-old-2-v2.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-old-2-v2.jpg" alt="Initial desktop design: fees in a table on the case page, with several fees ticked and a Continue to payment button" width="1512" height="1255" loading="lazy"></a>
+          </figure>
+          <figure class="ba-viewer__shot" style="--ar:0.676">
+            <figcaption class="ba-viewer__label">Payment</figcaption>
+            <a class="zoom" href="/assets/img/obp-dt-old-4.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-old-4.jpg" alt="Initial desktop design: Pay multiple fees, with the total transaction balance, a bank search, a list of banks with one selected, Cancel and Continue buttons, and a small pay-by-card link under the list" width="737" height="1090" loading="lazy"></a>
+          </figure>
+          <p class="initial-designs__group initial-designs__group--mobile">Mobile</p>
+          <figure class="ba-viewer__shot" style="--ar:0.504">
+            <figcaption class="ba-viewer__label">Fee selection</figcaption>
+            <a class="zoom" href="/assets/img/obp-initial-mobile-fees.png" target="_blank" rel="noopener"><img src="/assets/img/obp-initial-mobile-fees.png" alt="Initial mobile design: the case page with the valuation fee selected and a Continue to payment button" width="404" height="802" loading="lazy"></a>
+          </figure>
+          <figure class="ba-viewer__shot" style="--ar:0.504">
+            <figcaption class="ba-viewer__label">Bank selection</figcaption>
+            <a class="zoom" href="/assets/img/obp-initial-mobile-bank.png" target="_blank" rel="noopener"><img src="/assets/img/obp-initial-mobile-bank.png" alt="Initial mobile design: Pay the valuation fee, with the total transaction balance of £450, a bank search box and a list of banks" width="404" height="802" loading="lazy"></a>
+          </figure>
+          <figure class="ba-viewer__shot" style="--ar:0.504">
+            <figcaption class="ba-viewer__label">Bank selected</figcaption>
+            <a class="zoom" href="/assets/img/obp-initial-mobile-bank-v2.png" target="_blank" rel="noopener"><img src="/assets/img/obp-initial-mobile-bank-v2.png" alt="Initial mobile design: Pay the valuation fee, with the total transaction balance of £450, a bank search box, a list of banks with NatWest selected and a Continue to payment button" width="404" height="802" loading="lazy"></a>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Putting the designs to the test -->
+    <section class="band band--sand" id="usability-testing">
+      <div class="container">
+        <div class="prose">
+          <h2>Putting the designs to the test</h2>
+          <p>Once the initial designs were ready, I conducted remote usability testing with six brokers, using interactive Figma prototypes shared over screen share.</p>
+          <p>I asked participants to work through the fee payment journey, from selecting fees and choosing a payment method to continuing to their bank. I observed how they navigated each step, whether they understood the difference between Pay by Bank and card payments, and where they hesitated, encountered difficulties or struggled to find the next step.</p>
+        </div>
+          <h4 class="decision__subhead">What we learned from testing</h4>
+          <div class="prose learned">
+            <h5 class="learned__title">01. Fee selection (existing design)</h5>
+            <p>The original fee selection screen was cluttered, making it difficult for users to understand which fees they needed to pay and how much they owed in total.</p>
+            <h5 class="learned__title">02. Finding the card payment option</h5>
+            <p>We had also deliberately de-emphasised the card payment option to encourage Pay by Bank adoption. Users could only access card payment if they cancelled or couldn’t complete the bank payment journey. This meant they had to proceed to the bank selection screen before discovering whether they could pay by card, which users weren’t happy with.</p>
+            <p>The feedback highlighted the need for a clearer fee selection experience, with a visible payment total and a more accessible alternative payment option.</p>
+          </div>
+          <h4 class="decision__subhead">From feedback to improvements</h4>
+          <div class="ba-viewer" data-ba-viewer data-start-step="1">
             <div class="ba-viewer__controls" role="group" aria-label="Step in the journey">
-              <button type="button" class="ba-viewer__btn" data-show-step="1">1. Fees</button>
+              <button type="button" class="ba-viewer__btn" data-show-step="1">Simplifying fee selection</button>
               <button type="button" class="ba-viewer__btn" data-show-step="2">2. Bank</button>
               <button type="button" class="ba-viewer__btn" data-show-step="3">3. QR code</button>
             </div>
             <div class="ba-viewer__step" data-step="1">
-              <p class="ba-viewer__change"><strong>Fees:</strong> the table became a checklist, with a payment summary beside it.</p>
+              <p class="ba-viewer__change">Although our initial approach was to retain the existing desktop design to save development time and deliver a quick win, usability testing showed that this wasn’t the best experience for users. We realised that updating the desktop journey was just as important as redesigning mobile. The layout needed to be clearer and less cluttered, making it easy for users to see which fees they were paying for and the total amount due before continuing to payment.</p>
               <div class="ba-viewer__pair">
                 <figure style="--ar:1.205" class="ba-viewer__shot">
                   <figcaption class="ba-viewer__label">Before testing</figcaption>
@@ -287,20 +331,7 @@
               </div>
             </div>
           </div>
-          <h4 class="decision__subhead">What testing showed, and what I changed</h4>
-          <div class="grid-2 insights">
-            <div class="tile insight">
-              <span class="stat">Bank screen</span>
-              <p class="finding">Brokers couldn’t find how to pay by card. It was only a small link under the bank list, which I had done on purpose to nudge people towards Pay by Bank.</p>
-              <p class="so"><b>What I changed</b>I moved the card link into the bar at the bottom of the page, next to the Cancel and Continue to payment buttons, and brought it back into view on mobile too. Pay by Bank stayed the main way to pay, and the list now shows bank logos, with the most-used banks first.</p>
-            </div>
-            <div class="tile insight">
-              <span class="stat">Fees screen</span>
-              <p class="finding"></p>
-              <p class="so"><b>What I changed</b>The fees became a checklist, with a payment summary and the total beside it. Fees already paid are listed separately, and the button says what comes next: Continue to bank selection.</p>
-            </div>
-          </div>
-          <h4 class="decision__subhead">Mobile: final design</h4>
+          <h5 class="decision__subhead decision__subhead--sub">Mobile: final design</h5>
           <p class="decision__subtext">Selecting a bank is the main payment journey. Users can scroll the list or search for their bank, and a card payment link sits at the bottom of the list: “I cannot find my bank. Pay by card.”</p>
           <figure class="figure">
             <div class="swipe"><a class="zoom" href="/assets/img/obp-single-case-v5.png" target="_blank" rel="noopener"><img src="/assets/img/obp-single-case-v5.png" alt="Four phone screens: the case overview, selecting the valuation fee, the top of the bank list with NatWest selected, and the bottom of the bank list with the Pay by card link" width="1605" height="802" loading="lazy"></a></div>
@@ -324,12 +355,13 @@
           <div class="decision__head">
             <div><span class="decision__num">04</span><h3>Pay for several cases at once</h3></div>
             <div>
-              <p>Brokers and borrowers can have several applications with Landbay, each with its own fees. I brought the existing multi-case payment functionality into the new checkout, allowing users to view their cases, select all or some, and complete the payment journey together.</p>
+              <p>Brokers and borrowers can have multiple mortgage applications with Landbay, each with its own fees. Rather than making separate payments for each application, I carried the existing multi-case functionality into the new checkout experience.</p>
+              <p>Users can add multiple cases, select which fees they want to pay for each one, and review their selections before continuing to a single payment journey. This makes it easier to manage payments across several applications in one go.</p>
             </div>
           </div>
           <figure class="figure">
-            <div class="swipe swipe--5"><a class="zoom" href="/assets/img/obp-multiple-cases-v6.png" target="_blank" rel="noopener"><img src="/assets/img/obp-multiple-cases-v6.png" alt="Five phone screens showing how to add cases, select them, choose fees and continue to one checkout" width="2000" height="869" loading="lazy"></a></div>
-            <figcaption class="note"><strong>Pay for multiple cases:</strong> From the case page, users add cases, select which fees to pay for each one and continue to a single payment.<span class="swipe-hint">Swipe sideways to see every screen.</span></figcaption>
+            <div class="swipe swipe--5"><a class="zoom" href="/assets/img/obp-multiple-cases-v7.png" target="_blank" rel="noopener"><img src="/assets/img/obp-multiple-cases-v7.png" alt="Five phone screens showing how to add cases, select them, choose fees and continue to one checkout" width="2000" height="756" loading="lazy"></a></div>
+            <figcaption class="note"><strong>Paying for multiple cases:</strong> Users can add cases, select the fees they want to pay for each application, and combine them into one payment.<span class="swipe-hint">Swipe sideways to see every screen.</span></figcaption>
           </figure>
         </div>
 
@@ -342,16 +374,16 @@
             </div>
           </div>
           <figure class="figure">
-            <img src="/assets/img/obp-outcome-v5.png" alt="Two phone screens: a failed payment message and a payment confirmation with a summary" width="805" height="802" loading="lazy">
+            <img src="/assets/img/obp-outcome-v9.png" alt="Two phone screens: a failed payment message saying the payment wasn’t completed and users can return to the home page and try again, with a Back to home button; and a payment confirmation with a summary" width="805" height="773" loading="lazy">
             <div class="captioned note"><span>Failed payment</span><span>Successful payment</span></div>
           </figure>
         </div>
 
         <div class="decision decision--media-side">
           <div class="decision__head">
-            <div><span class="decision__num">06</span><h3>Build familiarity and confidence in a new way to pay</h3></div>
+            <div><span class="decision__num">06</span><h3>Build familiarity and confidence in Pay by Bank</h3></div>
             <div>
-              <p>Only 2 of the 8 brokers surveyed had used Pay by Bank before, and none had used it to pay a lender. Brokers needed to understand how it worked, feel confident in its security and recognise its benefits. To support adoption, I introduced pre-launch emails and in-app guidance. I created Pendo guides in the Broker Portal to explain the process, highlight the benefits and help brokers feel familiar with the new payment journey.</p>
+              <p>Survey findings and usability testing showed that Pay by Bank was still unfamiliar to many brokers. They needed to understand how it worked, recognise its benefits and feel confident using it. To support this, I introduced pre-launch emails and in-app Pendo guides in the Broker Portal to explain the process and highlight the benefits of paying directly from a bank account.</p>
             </div>
           </div>
           <figure class="figure">
@@ -464,5 +496,6 @@
   </footer>
   <script src="/assets/js/snapshot.js" defer></script>
   <script src="/assets/js/before-after.js?v=3" defer></script>
+  <script src="/assets/js/lightbox.js?v=1" defer></script>
 </body>
 </html>

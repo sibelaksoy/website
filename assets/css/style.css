@@ -580,7 +580,7 @@ button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 .figure:last-child { margin-bottom: 0; }
 .figure img { width: 100%; }
 
-.captioned { display: grid; grid-template-columns: 1fr 1fr; text-align: center; margin-top: 10px; }
+.captioned { display: grid; grid-template-columns: 1fr 1fr; text-align: center; margin-top: 4px; }
 
 .pair {
   display: grid;
@@ -860,6 +860,14 @@ button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 /* Decision 01 order (requested 2026-12-07): testing note, then the desktop viewer, then the mobile final design */
 .decision__head + .ba-viewer { margin-top: 40px; }
 .cs .decision__subhead { margin: 72px 0 8px; font-family: var(--font-display); font-size: 21px; font-weight: 600; line-height: 1.35; }
+.cs .prose + .decision__subhead { margin-top: 56px; }
+.cs .learned { margin-top: 20px; }
+.cs .learned__title { margin: 28px 0 8px; font-family: var(--font-display); font-size: 18px; font-weight: 600; line-height: 1.35; }
+.cs .learned__title:first-child { margin-top: 0; }
+.cs .decision__subhead + .ba-viewer { margin-top: 24px; }
+.cs .ba-viewer__title--sub,
+.cs .decision__subhead--sub { font-size: 18px; }
+.cs .decision__subhead--sub { margin-top: 56px; }
 .decision__subtext { max-width: 720px; margin: 0 0 28px; }
 .ba-viewer__controls { display: none; }
 .ba-viewer--js .ba-viewer__controls { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
@@ -884,6 +892,22 @@ button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 .ba-viewer__shot { margin: 0; }
 .ba-viewer__label { display: block; margin: 0 0 10px; font: 600 15px/1.3 var(--font-display); color: #555; }
 .ba-viewer__shot--after .ba-viewer__label { color: var(--blue); }
+/* Initial designs: five screens in one row, every screen the same height
+   (column widths follow each screen's width/height ratio), grouped under Desktop and Mobile */
+.initial-designs { display: grid; grid-template-columns: 1.205fr 0.676fr 0.504fr 0.504fr 0.504fr; column-gap: 20px; row-gap: 0; align-items: start; margin-top: 32px; }
+.cs .initial-designs__group { margin: 0 0 12px; padding-bottom: 8px; border-bottom: 1px solid #ddd; font: 600 16px/1.3 var(--font-display); color: var(--ink, #111); }
+.initial-designs__group--desktop { grid-column: 1 / 3; grid-row: 1; }
+.initial-designs__group--mobile { grid-column: 3 / 6; grid-row: 1; }
+.initial-designs .ba-viewer__shot { grid-row: 2 / span 2; display: grid; grid-template-rows: subgrid; }
+@media (max-width: 760px) {
+  .initial-designs { grid-template-columns: repeat(3, 1fr); column-gap: 12px; row-gap: 20px; }
+  .initial-designs__group { grid-column: 1 / -1; grid-row: auto; }
+  .cs .initial-designs__group { margin: 12px 0 -8px; }
+  .cs .initial-designs__group--desktop { margin-top: 0; }
+  .initial-designs .ba-viewer__shot { grid-row: auto; display: block; }
+  .initial-designs figure:nth-of-type(-n+2) { grid-column: 1 / -1; }
+  .initial-designs figure:nth-of-type(n+3) .ba-viewer__label { font-size: 13px; min-height: 2.6em; }
+}
 .ba-viewer__shot img { display: block; width: 100%; height: auto; border: 1px solid #ddd; border-radius: 8px; }
 @media (max-width: 760px) {
   /* Phones: one column, with a label above each card instead of the column titles */
@@ -1384,3 +1408,16 @@ figcaption.note {
   .swipe--flow img { width: 1200px; }
   .swipe-hint { display: block; margin-top: 4px; }
 }
+
+/* Lightbox: click a screen to see it larger (pages with .cs--lightbox load lightbox.js) */
+.cs--lightbox img[data-full] { cursor: zoom-in; }
+.lightbox { width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 64px 24px 24px; border: 0; background: transparent; overflow: auto; }
+.lightbox[open] { display: flex; }
+.lightbox::backdrop { background: rgba(17, 17, 17, .94); }
+.lightbox__figure { margin: auto; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.lightbox__img { display: block; width: auto; height: auto; max-width: calc(100vw - 48px); max-height: calc(100vh - 128px); max-height: calc(100dvh - 128px); background: #fff; border-radius: 8px; cursor: zoom-out; }
+.lightbox__caption { color: #fff; font: 600 15px/1.3 var(--font-display); text-align: center; }
+.lightbox__close { position: fixed; top: 12px; right: 12px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(255, 255, 255, .16); color: #fff; font-size: 28px; line-height: 44px; text-align: center; cursor: pointer; }
+.lightbox__close:hover, .lightbox__close:focus-visible { background: rgba(255, 255, 255, .3); }
+html.lightbox-open { overflow: hidden; }
+@media print { .lightbox { display: none !important; } }
