@@ -908,6 +908,9 @@ button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 .ba-viewer__step + .ba-viewer__step { margin-top: 48px; }
 .ba-viewer--js .ba-viewer__step + .ba-viewer__step { margin-top: 0; }
 .ba-viewer__step[hidden] { display: none; }
+/* (2026-12-09) improvements shown one after another instead of in tabs */
+.ba-viewer--stacked .ba-viewer__step + .ba-viewer__step { margin-top: 64px; }
+.ba-viewer__shot--single { max-width: 470px; }
 .ba-viewer__change { max-width: 760px; margin: 0 0 24px; }
 .cs .ba-viewer__change strong { font-weight: 700; }
 .insights + .todo--block { margin-top: 24px; }
