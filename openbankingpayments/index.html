@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap">
-  <link rel="stylesheet" href="/assets/css/style.css?v=59bec40c9f">
+  <link rel="stylesheet" href="/assets/css/style.css?v=4572a66cde">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -153,7 +153,7 @@
           <div class="tile insight">
             <span class="stat">All 8</span>
             <p class="finding">Said having a choice of payment methods was important. They didn’t want Pay by Bank to be the only option.</p>
-            <p class="so"><b>What it meant</b>Keep alternative payment methods available, while positioning Pay by Bank as the primary option.</p>
+            <p class="so"><b>What it meant</b>Keep other payment options available, with Pay by Bank as the main option.</p>
           </div>
           <div class="tile insight">
             <span class="stat">0 of 8</span>
@@ -179,14 +179,13 @@
         </div>
 
         <figure class="figure" style="margin-top:44px">
-          <div class="swipe swipe--flow"><a class="zoom" href="/assets/img/obp-flow-to-be-v6.png" target="_blank" rel="noopener"><img src="/assets/img/obp-flow-to-be-v6.png" alt="Flow diagram of the first redesigned payment journey, before usability testing, where users choose Pay by Bank or card, a failed card payment leads to the bank transfer screen, which leads to the payment successful screen if the transfer succeeds, or to the payment failed pop-up and back to the main screen if it doesn’t" width="2420" height="1280" loading="lazy"></a></div>
-          <figcaption class="hmw" style="margin-top:24px">I introduced a choice between Pay by Bank and card, with a clearer recovery path that takes users back to the home page if a payment fails. However, if a card payment failed, users were still shown the bank transfer screen first, as in the original flow. Card payments were also less prominent in this version, which was changed following <a href="#usability-testing">usability testing</a>.<span class="swipe-hint">Swipe sideways to see the whole flow.</span></figcaption>
+          <div class="flow-fig"><a class="zoom" href="/assets/img/obp-flow-to-be-v10.png" target="_blank" rel="noopener"><img class="flow-fig__wide" src="/assets/img/obp-flow-to-be-v10.png" alt="Flow diagram of the new payment journey: users choose between the two main options, Pay by Bank and card payment. A failed Pay by Bank payment shows a payment failed pop-up and takes users back to the home page. A failed card payment leads to the bank transfer screen as a backup, which leads to the payment successful screen if the transfer succeeds, or to the payment failed pop-up if it doesn’t" width="2420" height="1280" loading="lazy"></a><a class="zoom" href="/assets/img/obp-flow-to-be-phone.png" target="_blank" rel="noopener"><img class="flow-fig__tall" src="/assets/img/obp-flow-to-be-phone.png" alt="Flow diagram of the new payment journey: users choose between the two main options, Pay by Bank and card payment. A failed Pay by Bank payment shows a payment failed pop-up and takes users back to the home page. A failed card payment leads to the bank transfer screen as a backup, which leads to the payment successful screen if the transfer succeeds, or to the payment failed pop-up if it doesn’t" width="720" height="1890" loading="lazy"></a></div>
         </figure>
         <details class="more">
           <summary>See the previous flow</summary>
         <figure class="figure">
           <div class="swipe swipe--flow"><a class="zoom" href="/assets/img/obp-flow-before-v2.png" target="_blank" rel="noopener"><img src="/assets/img/obp-flow-before-v2.png" alt="Flow diagram of the old payment journey: card payment, an option to pay the valuation fee later, and a bank transfer screen if a card payment fails" width="2950" height="1090" loading="lazy"></a></div>
-          <figcaption class="hmw" style="margin-top:24px"><strong>Previously:</strong> Users could pay by card, or choose to pay the valuation fee later. If a card payment failed, they were redirected to a bank transfer screen.<span class="swipe-hint">Swipe sideways to see the whole flow.</span></figcaption>
+          <figcaption class="hmw" style="margin-top:24px"><strong>Previously:</strong> Users could pay by card or by bank transfer. Bank transfer was offered if a card payment failed, and users could also choose to pay the valuation fee later.<span class="swipe-hint">Swipe sideways to see the whole flow.</span></figcaption>
         </figure>
         </details>
       </div>
@@ -210,9 +209,9 @@
 
         <div class="decision">
           <div class="decision__head">
-            <div><span class="decision__num">02</span><h3>Make Pay by Bank the primary payment option</h3></div>
+            <div><span class="decision__num">02</span><h3>Offer Pay by Bank alongside card payments</h3></div>
             <div>
-              <p>In the new checkout, Pay by Bank became the primary payment option, with card payments remaining available as an alternative. Bank transfer remained a fallback if a card payment failed.</p>
+              <p>In the new checkout, Pay by Bank and card payment were the main payment options, and we made bank transfer the backup option if a card payment failed.</p>
               <p>Pay by Bank allows brokers and borrowers to pay directly from their bank accounts, with payments automatically confirmed and matched to the relevant case. This removes the need for the Finance team to manually reconcile bank transfers.</p>
               <p><span class="tested__label">Other considerations</span>We also considered enabling Apple Pay and Google Pay through Acquired’s new checkout. However, both rely on card payments and would not have addressed the high processing costs we were trying to reduce.</p>
             </div>
@@ -238,22 +237,29 @@
         <div class="prose">
           <h2 class="h2--sm">Initial designs</h2>
           <p>With the initial direction agreed, I designed the first version of the payment journey. For desktop, I built on the existing fee payment experience to deliver a quick win. For mobile, I designed the journey from scratch, as there was no existing mobile experience to build on.</p>
-          <p>The first designs introduced Pay by Bank as the primary payment option while keeping card payments available as an alternative.</p>
+          <p>The first designs introduced Pay by Bank as the primary payment option, with card payment as the secondary option and bank transfer as the backup option.</p>
         </div>
         <div class="initial-designs">
+          <div class="initial-designs__row initial-designs__row--desktop">
           <p class="initial-designs__group initial-designs__group--desktop">Desktop</p>
+          <figure class="ba-viewer__shot" style="--ar:1.6">
+            <figcaption class="ba-viewer__label">Fee payment (existing design)</figcaption>
+            <a class="zoom" href="/assets/img/obp-dt-existing-fees.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-existing-fees.jpg" alt="Existing desktop design before Pay by Bank: the fees page with the outstanding balance and amount received, the admin fee marked paid, the valuation fee payable later, a Continue to card payment button and a link to pay by bank transfer" width="1440" height="900" loading="lazy"></a>
+          </figure>
           <figure class="ba-viewer__shot" style="--ar:1.205">
             <figcaption class="ba-viewer__label">Fee selection (existing design)</figcaption>
             <a class="zoom" href="/assets/img/obp-dt-old-2-v2.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-old-2-v2.jpg" alt="Initial desktop design: fees in a table on the case page, with several fees ticked and a Continue to payment button" width="1512" height="1255" loading="lazy"></a>
           </figure>
-          <figure class="ba-viewer__shot" style="--ar:0.676">
-            <figcaption class="ba-viewer__label">Payment</figcaption>
-            <a class="zoom" href="/assets/img/obp-dt-old-4-v2.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-old-4-v2.jpg" alt="Initial desktop design: Pay multiple fees, with the total transaction balance, a bank search, a list of banks with one selected, and Cancel and Continue buttons, with no card payment option" width="737" height="1090" loading="lazy"></a>
+          <figure class="ba-viewer__shot initial-designs__narrow" style="--ar:0.576">
+            <figcaption class="ba-viewer__label">Bank selection</figcaption>
+            <a class="zoom" href="/assets/img/obp-dt-old-3-v3-list.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-old-3-v3-list.jpg" alt="Initial desktop design: Pay multiple fees, with the total transaction balance, a bank search and a list of banks, and no card payment option" width="599" height="1040" loading="lazy"></a>
           </figure>
+          </div>
+          <div class="initial-designs__row initial-designs__row--mobile">
           <p class="initial-designs__group initial-designs__group--mobile">Mobile</p>
           <figure class="ba-viewer__shot" style="--ar:0.504">
             <figcaption class="ba-viewer__label">Fee selection</figcaption>
-            <a class="zoom" href="/assets/img/obp-initial-mobile-fees.png" target="_blank" rel="noopener"><img src="/assets/img/obp-initial-mobile-fees.png" alt="Initial mobile design: the case page with the valuation fee selected and a Continue to payment button" width="404" height="802" loading="lazy"></a>
+            <a class="zoom" href="/assets/img/obp-initial-mobile-fees-v2.png" target="_blank" rel="noopener"><img src="/assets/img/obp-initial-mobile-fees-v2.png" alt="Initial mobile design: the case page with the valuation fee selected and a Continue to payment button" width="404" height="802" loading="lazy"></a>
           </figure>
           <figure class="ba-viewer__shot" style="--ar:0.504">
             <figcaption class="ba-viewer__label">Bank selection</figcaption>
@@ -263,6 +269,7 @@
             <figcaption class="ba-viewer__label">Bank selected</figcaption>
             <a class="zoom" href="/assets/img/obp-initial-mobile-bank-v2.png" target="_blank" rel="noopener"><img src="/assets/img/obp-initial-mobile-bank-v2.png" alt="Initial mobile design: Pay the valuation fee, with the total transaction balance of £450, a bank search box, a list of banks with NatWest selected and a Continue to payment button" width="404" height="802" loading="lazy"></a>
           </figure>
+          </div>
         </div>
       </div>
     </section>
@@ -286,7 +293,7 @@
             <div class="decision__head">
               <div><span class="decision__num">02</span><h5 class="learned__title">Finding the card payment option</h5></div>
               <div>
-                <p>We had also deliberately de-emphasised the card payment option to encourage Pay by Bank adoption. At first, card payment was only available when Pay by Bank couldn’t be used. This caused complications, as users thought Pay by Bank was the only payment option, which made them frustrated. We therefore moved the card option to a link below the bank list, while keeping Pay by Bank as the main option.</p>
+                <p>We had deliberately de-emphasised the card payment option to encourage Pay by Bank adoption, so card payment was only offered when a Pay by Bank payment didn’t go through. Users thought Pay by Bank was the only payment option, which made them frustrated.</p>
               </div>
             </div>
           </div>
@@ -312,20 +319,20 @@
                 </figure>
                 <figure style="--ar:1.246" class="ba-viewer__shot ba-viewer__shot--after">
                   <figcaption class="ba-viewer__label">After testing</figcaption>
-                  <a class="zoom" href="/assets/img/obp-dt-after-1-v13.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-after-1-v13.jpg" alt="Updated desktop design: the case page with the outstanding balance in its own box with a purple bar, above the outstanding fees as a checklist, fees already received listed below, and a payment summary with a Continue to payment button" width="1440" height="1156" loading="lazy"></a>
+                  <a class="zoom" href="/assets/img/obp-dt-after-1-v14.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-after-1-v14.jpg" alt="Updated desktop design: the case page with the outstanding balance in its own box with a purple bar, above the outstanding fees as a checklist, fees already received listed below, and a payment summary with a Continue to payment button" width="1440" height="1156" loading="lazy"></a>
                 </figure>
               </div>
             </div>
             <div class="ba-viewer__step" data-step="2">
-              <p class="ba-viewer__change">At first, we only showed the card payment option if the Pay by Bank payment didn’t go through. This caused some frustration, so we added it below the bank list. Usability testing then showed that users struggled to find it there, as it was easy to overlook. I moved it into a fixed bar at the bottom of the page, making it easier to access without taking priority away from Pay by Bank. I also improved the bank list with clearer logos and added <strong>“Unavailable”</strong> labels to banks that couldn’t be used, helping users identify their options more easily.</p>
+              <p class="ba-viewer__change">Because users thought Pay by Bank was the only option, I added a card link directly below the bank list, so it’s easy to find. I also improved the bank list with clearer logos and added <strong>“Unavailable”</strong> labels to banks that couldn’t be used, helping users identify their options more easily.</p>
               <div class="ba-viewer__pair">
                 <figure style="--ar:0.952" class="ba-viewer__shot">
                   <figcaption class="ba-viewer__label">Before testing</figcaption>
                   <a class="zoom" href="/assets/img/obp-dt-old-3-v3.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-old-3-v3.jpg" alt="Earlier desktop design: Pay multiple fees, with the bank list in a narrow panel next to a large 3D illustration, and no card payment option" width="991" height="1041" loading="lazy"></a>
                 </figure>
-                <figure style="--ar:1.173" class="ba-viewer__shot ba-viewer__shot--after">
+                <figure style="--ar:1.143" class="ba-viewer__shot ba-viewer__shot--after">
                   <figcaption class="ba-viewer__label">After testing</figcaption>
-                  <a class="zoom" href="/assets/img/obp-dt-after-2-v8.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-after-2-v8.jpg" alt="Updated desktop design: Select your bank, with the total transaction balance, a search box and a bank list with logos on the left, NatWest selected and Clydesdale Bank marked unavailable, an illustration on the right, and a bar at the bottom with a pay-by-card link, a Cancel button and a Continue to payment button" width="1440" height="1228" loading="lazy"></a>
+                  <a class="zoom" href="/assets/img/obp-dt-after-2-v10.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-after-2-v10.jpg" alt="Updated desktop design: Select your bank on a light grey page, with the total transaction balance, a search box and a bank list with logos on the left, NatWest selected and Clydesdale Bank marked unavailable, a pay-by-card link below the bank list, an illustration on the right, and a bar at the bottom with a Cancel button and a Continue to payment button" width="1440" height="1260" loading="lazy"></a>
                 </figure>
               </div>
             </div>
@@ -336,9 +343,9 @@
                   <figcaption class="ba-viewer__label">Before testing</figcaption>
                   <a class="zoom" href="/assets/img/obp-dt-old-5.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-old-5.jpg" alt="Earlier desktop design: a Please scan the QR code pop-up over the bank list" width="1562" height="1165" loading="lazy"></a>
                 </figure>
-                <figure style="--ar:1.173" class="ba-viewer__shot ba-viewer__shot--after">
+                <figure style="--ar:1.143" class="ba-viewer__shot ba-viewer__shot--after">
                   <figcaption class="ba-viewer__label">After testing</figcaption>
-                  <a class="zoom" href="/assets/img/obp-dt-after-3-natwest-v5.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-after-3-natwest-v5.jpg" alt="Updated desktop design: NatWest’s Please scan the QR code pop-up, with a QR code and a Cancel button, over the dimmed Select your bank page" width="1440" height="1228" loading="lazy"></a>
+                  <a class="zoom" href="/assets/img/obp-dt-after-3-natwest-v7.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-after-3-natwest-v7.jpg" alt="Updated desktop design: NatWest’s Please scan the QR code pop-up, with a QR code and a Cancel button, over the dimmed Select your bank page" width="1440" height="1260" loading="lazy"></a>
                 </figure>
               </div>
             </div>
@@ -413,7 +420,7 @@
         <figure class="figure" style="margin-top:44px">
           <div class="grid-2">
             <a class="zoom" href="/assets/img/obp-share-count.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-share-count.jpg" alt="Area chart from the payments dashboard: each payment method’s share of the number of payments since January 2025. After Pay by Bank launches in June 2025, card falls from about 90% to about a third, while Pay by Bank rises to around 60% and stays there." width="652" height="312" loading="lazy"></a>
-            <a class="zoom" href="/assets/img/obp-share-amount.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-share-amount.jpg" alt="Area chart from the payments dashboard: each payment method’s share of the amount paid since January 2025. It follows the same pattern, with Pay by Bank at around 60% and card at about a third." width="652" height="312" loading="lazy"></a>
+            <a class="zoom" href="/assets/img/obp-share-amount-v2.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-share-amount-v2.jpg" alt="Area chart from the payments dashboard: each payment method’s share of the amount paid since January 2025. It follows the same pattern, with Pay by Bank at around 60% and card at about a third." width="652" height="312" loading="lazy"></a>
           </div>
           <figcaption class="note"><strong>Source: Landbay payments dashboard (Looker).</strong> Monthly share of transactions and total payment value, January 2025–December 2026.<br>Pay by Bank (green) overtook card payments (pink) in July 2025. Bank transfers (blue) account for the small remaining share, as they are only offered when card payments fail. December 2026 data is partial.</figcaption>
         </figure>
@@ -434,7 +441,7 @@
         <figure class="figure a11y-compare" style="margin-top:28px">
           <span class="tested__label a11y-compare__title">The design as it is</span>
           <span class="tested__label a11y-compare__title">How I would change it</span>
-          <div><span class="a11y-compare__label">The design as it is</span><img src="/assets/img/obp-a11y-admin-before.png" alt="Admin fee card as designed, with the pale green Paid badge and the here link circled" width="704" height="406" loading="lazy"></div>
+          <div><span class="a11y-compare__label">The design as it is</span><img src="/assets/img/obp-a11y-admin-before.png" alt="Admin fee card as designed, with the pale green Paid badge and the here link highlighted" width="704" height="406" loading="lazy"></div>
           <div><span class="a11y-compare__label">How I would change it</span><img src="/assets/img/obp-a11y-admin-after-v2.png" alt="Admin fee card with darker green text on the Paid badge and a link reading View our fee scale" width="704" height="336" loading="lazy"></div>
         </figure>
 
@@ -447,7 +454,7 @@
         <figure class="figure a11y-compare" style="margin-top:28px">
           <span class="tested__label a11y-compare__title">The design as it is</span>
           <span class="tested__label a11y-compare__title">How I would change it</span>
-          <div><span class="a11y-compare__label">The design as it is</span><img src="/assets/img/obp-a11y-valuation-before.png" alt="Valuation fee card as designed, with the here link circled" width="704" height="402" loading="lazy"></div>
+          <div><span class="a11y-compare__label">The design as it is</span><img src="/assets/img/obp-a11y-valuation-before.png" alt="Valuation fee card as designed, with the here link highlighted" width="704" height="402" loading="lazy"></div>
           <div><span class="a11y-compare__label">How I would change it</span><img src="/assets/img/obp-a11y-valuation-after-v2.png" alt="Valuation fee card with a link reading View our fee scale" width="704" height="336" loading="lazy"></div>
         </figure>
       </div>
