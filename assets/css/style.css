@@ -1484,3 +1484,6 @@ html.lightbox-open { overflow: hidden; }
 .cs .decision__head ul.states { padding-left: 20px; }
 .cs .decision__head ul.states li + li { margin-top: 10px; }
 .cs .decision__head ul.states strong { font-weight: 700; }
+
+/* Tiles with more than one paragraph (Open banking: the business case, 2026-12-09) */
+.tile.tile--paras p + p { margin-top: 12px; }
