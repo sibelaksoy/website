@@ -580,7 +580,7 @@ button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 .figure:last-child { margin-bottom: 0; }
 .figure img { width: 100%; }
 
-.captioned { display: grid; grid-template-columns: 1fr 1fr; text-align: center; margin-top: 4px; }
+.captioned { display: grid; grid-template-columns: 1fr 1fr; text-align: center; margin-top: 14px; font-size: 15px; color: #4a4a4a; } /* (2026-12-09) same colour, size and gap as the figure captions, e.g. decision 07 */
 
 .pair {
   display: grid;
@@ -912,6 +912,17 @@ button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 /* (2026-12-09) improvements shown one after another instead of in tabs */
 .ba-viewer--stacked .ba-viewer__step + .ba-viewer__step { margin-top: 64px; }
 .ba-viewer__shot--single { max-width: 470px; }
+/* QR code pop-up note: copy on the left, screen on the right (requested 2026-12-09). Same flex columns, gap and breakpoint
+   as the Bank selection pair above, so this screen lines up with the At launch screen there. The copy column takes the
+   First design screen's --ar (set inline); update it if that screen's shape changes. */
+.ba-viewer__side-copy { margin-bottom: 24px; } /* its last paragraph loses its margin (.cs p:last-child), so this keeps the gap above the screen on mobile */
+.ba-viewer__step--side .ba-viewer__shot--single { max-width: none; } /* full width when stacked, like the screens above */
+@media (min-width: 761px) {
+  .ba-viewer__step--side { display: flex; gap: 24px; align-items: flex-start; }
+  .ba-viewer__step--side > * { flex: var(--ar, 1) 1 0; min-width: 0; }
+  .ba-viewer__side-copy { margin-bottom: 0; }
+  .ba-viewer__side-copy > * { padding-right: 24px; } /* room between text and screen; on the children so the columns stay equal to the pair above */
+}
 .ba-viewer__change { max-width: 760px; margin: 0 0 24px; }
 .cs .ba-viewer__change strong { font-weight: 700; }
 .insights + .todo--block { margin-top: 24px; }
@@ -1460,7 +1471,7 @@ p.note.swipe-hint { font-size: 15px; color: #4a4a4a; margin: 14px 0 0; }
 
 /* Flow diagram: the wide version on larger screens, a top-to-bottom version on phones (2026-12-09) */
 .flow-fig > a { display: block; }
-.flow-fig img { display: block; width: 100%; height: auto; }
+.flow-fig img { display: block; width: 100%; height: auto; border-radius: 12px; } /* (2026-12-09) rounded like the other image cards */
 .flow-fig .flow-fig__tall { display: none; }
 @media (max-width: 760px) {
   .flow-fig .flow-fig__wide { display: none; }
@@ -1484,13 +1495,16 @@ html.lightbox-open { overflow: hidden; }
 .cs .decision__head ul.states { padding-left: 20px; }
 .cs .decision__head ul.states li + li { margin-top: 10px; }
 .cs .decision__head ul.states strong { font-weight: 700; }
+.cs .decision__head ul:first-child { margin-top: 0; } /* (2026-12-09) decision 06 lost its intro line, so its list starts right under the title, like the text in 07 */
 
 /* Tiles with more than one paragraph (Open banking: the business case, 2026-12-09) */
 .tile.tile--paras p + p { margin-top: 12px; }
+/* Open banking case study: rounded cards, 12px like the image cards (her comment, 2026-12-09) */
+.cs--compact .tile { border-radius: 12px; }
 
 /* Initial designs (2026-12-09 r8): the first desktop fee design is back next to the existing design (Sibel asked).
    Columns follow each screen's width/height ratio, so the two come out the same height. */
-.initial-designs__row--desktop.initial-designs__row--three { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1.267fr) minmax(0, 1.054fr); } /* (2026-12-09) existing design + first fee and bank designs, same height; bank ratio 991/940 */
+.initial-designs__row--desktop.initial-designs__row--three { grid-template-columns: repeat(3, minmax(0, 1fr)); } /* (2026-12-09, her comment) existing design + first fee and bank designs, same width (was same height: 1.6fr 1.267fr 1.054fr) */
 @media (max-width: 760px) {
   .initial-designs__row--desktop.initial-designs__row--three { grid-template-columns: minmax(0, 1fr); }
 }
