@@ -11,14 +11,15 @@
   <meta property="og:site_name" content="Sibel Aksoy">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://www.sibelyildizel.com/openbankingpayments/">
-  <meta property="og:image" content="https://www.sibelyildizel.com/assets/img/og-open-banking.jpg">
+  <meta property="og:image" content="https://www.sibelyildizel.com/assets/img/og-open-banking-v2.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Open banking payments, a case study by Sibel Aksoy: 2 phones showing the Landbay fee payment screens, and about 60% of fee payments now made through Pay by Bank">
   <link rel="icon" href="/assets/img/favicon-sa.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap">
-  <link rel="stylesheet" href="/assets/css/style.css?v=00dfce0750">
+  <link rel="stylesheet" href="/assets/css/style.css?v=8fe481e872">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -67,8 +68,8 @@
         <h2 class="h2--sm">Impact</h2>
         <ul class="impact impact--fill impact--sm">
           <li><strong>~60%</strong><span>of monthly fee payments are now made through Pay by Bank.</span></li>
-          <li><strong>~£65k</strong><span>estimated yearly saving in payment processing fees against the £105k projected for 2025, using the business case volumes and the payment mix since launch.</span></li>
-          <li><strong>~Half</strong><span>as many payments for the Finance team to match by hand. Bank transfers fell from about 12% of payments before launch to about 6%.</span></li>
+          <li><strong>~£66k</strong><span>estimated yearly saving in payment processing fees against the £105k projected for 2025, using the business case volumes and the payment mix since launch.</span></li>
+          <li><strong>~Half</strong><span>the share of payments the Finance team matches by hand. Bank transfers fell from about 12% of payments before launch to about 6% on average since.</span></li>
         </ul>
       </div>
     </section>
@@ -101,7 +102,7 @@
           </div>
           <div class="tile tile--sand" style="grid-column:1/-1">
             <h3>The business case</h3>
-            <p>The business case assumed about 10,000 applications a year, with an average of £560 in fees each: about £5.6m a year. Taking a £560 fee by card cost about £11. With about 94% of fees paid by card, card fees were projected at about £105k for 2025. The business case compared 4 Pay by Bank providers, and the cheapest, NatWest Payit, charged 25p a payment. If every fee moved to Pay by Bank, yearly processing costs would fall from about £105k to around £2.5k, saving Landbay over £100k a year.</p>
+            <p>The business case assumed about 10,000 applications a year, with an average of £560 in fees each: about £5.6m a year. Taking a £560 fee by card cost about £11. Assuming about 94% of fees were paid by card, card fees were projected at about £105k for 2025. The business case compared 4 Pay by Bank providers, and the cheapest, NatWest Payit, charged 25p a payment. If every fee moved to Pay by Bank, yearly processing costs would fall from about £105k to around £2.5k (10,000 payments at 25p, assuming one payment per application), saving Landbay over £100k a year.</p>
           </div>
         </div>
 
@@ -117,18 +118,19 @@
           <div class="tile">
             <h3>For the business</h3>
             <ul class="checklist">
-              <li>Introduce Pay by Bank as a <span style="white-space:nowrap">lower-cost</span> payment option.</li>
-              <li>Reduce transaction fees while saving the Finance team time through automatic payment reconciliation.</li>
-              <li>Migrate to Acquired’s new Hosted Checkout by the end of November 2025 to avoid disruption to payments.</li>
-              <li>Simplify the payment flow and make it easier to maintain.</li>
+              <li>Make Pay by Bank, a <span style="white-space:nowrap">lower-cost</span> option, the main way to pay, measured by its share of payments each month.</li>
+              <li>Cut card processing fees, measured against the £105k projected for 2025.</li>
+              <li>Cut the bank transfers the Finance team matches by hand, measured by their share of payments.</li>
+              <li>Move to Acquired’s new Hosted Checkout by the end of November 2025, so fee payments aren’t disrupted.</li>
+              <li>Simplify the payment flow, with fewer decisions than before, so it’s easier to maintain.</li>
             </ul>
           </div>
           <div class="tile">
             <h3>For brokers and borrowers</h3>
             <ul class="checklist">
-              <li>Make fee payments simple and straightforward.</li>
-              <li>Create a seamless payment experience across desktop and mobile.</li>
-              <li>Give users flexibility by keeping both card payments and Pay by Bank available.</li>
+              <li>Let users pay their fees in a few clear steps and see the total before they pay.</li>
+              <li>Make paying on a phone as easy as on desktop, including the switch to the banking app.</li>
+              <li>Keep a clear choice: card payment stays available next to Pay by Bank.</li>
             </ul>
           </div>
         </div>
@@ -170,17 +172,17 @@
       </div>
     </section>
 
-    <!-- Process: flows, wireframes, testing -->
+    <!-- Journey flows -->
     <section class="band band--mist">
       <div class="container">
         <div class="prose">
-          <h2 class="h2--sm">From flow to interface</h2>
+          <h2 class="h2--sm">Mapping the journey</h2>
           <p>Before designing the screens, I worked with developers to understand the technical constraints of Acquired’s new checkout, then mapped the payment journey.</p>
           <p>Pay by Bank takes users outside Landbay to complete payments through their own bank. On desktop, they log in to online banking or scan a QR code; on mobile, they go directly to their banking app. Users needed clear guidance at each step, showing how to continue their payment through their bank and return to Landbay once it was complete.</p>
         </div>
 
         <figure class="figure" style="margin-top:44px">
-          <div class="flow-fig"><a class="zoom" href="/assets/img/obp-flow-to-be-v12.png" target="_blank" rel="noopener"><img class="flow-fig__wide" src="/assets/img/obp-flow-to-be-v12.png" alt="Flow diagram of the payment flow at launch: after choosing which fees to pay, users reach the Select your bank page. Choosing a bank takes them to approve the payment in their banking app, with a QR code on desktop, and then to a payment status page. If the payment fails or is cancelled, a payment failed page takes them back to the home page. A Pay by card link below the bank list leads to card payment, and if a card payment fails, the bank transfer screen is the backup. Successful payments end on the payment successful screen" width="2800" height="1460" loading="lazy"></a><a class="zoom" href="/assets/img/obp-flow-to-be-phone-v4.png" target="_blank" rel="noopener"><img class="flow-fig__tall" src="/assets/img/obp-flow-to-be-phone-v4.png" alt="Flow diagram of the payment flow at launch: after choosing which fees to pay, users reach the Select your bank page. Choosing a bank takes them to approve the payment in their banking app, with a QR code on desktop, and then to a payment status page. If the payment fails or is cancelled, a payment failed page takes them back to the home page. A Pay by card link below the bank list leads to card payment, and if a card payment fails, the bank transfer screen is the backup. Successful payments end on the payment successful screen" width="820" height="2020" loading="lazy"></a></div>
+          <div class="flow-fig"><a class="zoom" href="/assets/img/obp-flow-to-be-v13.png" target="_blank" rel="noopener"><img class="flow-fig__wide" src="/assets/img/obp-flow-to-be-v13.png" alt="Flow diagram of the payment flow at launch: after choosing which fees to pay, users reach the Select your bank page. Choosing a bank takes them to approve the payment in their banking app, with a QR code on desktop, and then to a payment status page. If the payment fails or is cancelled, a payment failed page takes them back to the home page. A Pay by card link below the bank list leads to card payment. If a card payment fails, the bank transfer screen is the backup: the user pays by bank transfer, and the Finance team matches the payment by hand. Successful Pay by Bank and card payments end on the payment successful screen" width="2800" height="1460" loading="lazy"></a><a class="zoom" href="/assets/img/obp-flow-to-be-phone-v5.png" target="_blank" rel="noopener"><img class="flow-fig__tall" src="/assets/img/obp-flow-to-be-phone-v5.png" alt="Flow diagram of the payment flow at launch: after choosing which fees to pay, users reach the Select your bank page. Choosing a bank takes them to approve the payment in their banking app, with a QR code on desktop, and then to a payment status page. If the payment fails or is cancelled, a payment failed page takes them back to the home page. A Pay by card link below the bank list leads to card payment. If a card payment fails, the bank transfer screen is the backup: the user pays by bank transfer, and the Finance team matches the payment by hand. Successful Pay by Bank and card payments end on the payment successful screen" width="820" height="2020" loading="lazy"></a></div>
         </figure>
         <details class="more">
           <summary>See the previous flow</summary>
@@ -212,7 +214,7 @@
           <div class="decision__head">
             <div><span class="decision__num">02</span><h3>Lead with Pay by Bank, keep card payments</h3></div>
             <div>
-              <p>Leading with Pay by Bank was a business requirement from the product owner. In the first design, Pay by Bank was the main payment option for every fee type. On desktop, card payment was a small link below the Cancel and Continue buttons. Bank transfer stayed as the backup if a card payment failed, as it was before.</p>
+              <p>Leading with Pay by Bank was a business requirement from the product owner. In the first design, Pay by Bank was the main payment option for every fee type. On desktop, card payment was a small link below the Cancel and Continue buttons. Bank transfer was kept only as a backup, if a card payment failed.</p>
               <p>Pay by Bank allows brokers and borrowers to pay directly from their bank accounts, with payments automatically confirmed and matched to the relevant case. This reduces how often the Finance team has to match bank transfers to cases by hand.</p>
               <p><span class="tested__label">Other considerations</span>We also considered enabling Apple Pay and Google Pay through Acquired’s new checkout. However, both rely on card payments and would not have addressed the high processing costs we were trying to reduce.</p>
             </div>
@@ -240,20 +242,13 @@
           <p>With the initial direction agreed, I designed the first version of the payment journey. On desktop, I kept the existing fees page but changed its “Continue to card payment” button to “Continue to payment” and removed the “pay by bank transfer” link, so bank transfer was only used as a backup. To keep the payment flow simple, we also removed the option to pay the valuation fee later.</p>
         </div>
         <div class="initial-designs">
-          <div class="initial-designs__row initial-designs__row--desktop">
+          <div class="initial-designs__row initial-designs__row--desktop initial-designs__row--single">
           <p class="initial-designs__group initial-designs__group--desktop">Desktop</p>
           <figure class="ba-viewer__shot" style="--ar:1.6">
             <figcaption class="ba-viewer__label">Fee payment (existing design)</figcaption>
             <a class="zoom" href="/assets/img/obp-dt-existing-fees.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-existing-fees.jpg" alt="Existing desktop design before Pay by Bank: the fees page with the outstanding balance and amount received, the admin fee marked paid, the valuation fee payable later, a Continue to card payment button and a link to pay by bank transfer" width="1440" height="900" loading="lazy"></a>
           </figure>
-          <figure class="ba-viewer__shot" style="--ar:1.267">
-            <figcaption class="ba-viewer__label">Fee selection (first design)</figcaption>
-            <a class="zoom" href="/assets/img/obp-dt-old-2-v5.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-old-2-v5.jpg" alt="First desktop design, built on the existing fees page: fees in a table, with several fees ticked and a Continue to payment button" width="1512" height="1193" loading="lazy"></a>
-          </figure>
-          <figure class="ba-viewer__shot initial-designs__narrow" style="--ar:0.576">
-            <figcaption class="ba-viewer__label">Bank selection page</figcaption>
-            <a class="zoom" href="/assets/img/obp-dt-old-3-list-v2.jpg" target="_blank" rel="noopener"><img src="/assets/img/obp-dt-old-3-list-v2.jpg" alt="Initial desktop design: Pay multiple fees, with the total transaction balance, a bank search, a list of banks and a small I cannot find my bank. Pay by card link below the panel" width="599" height="1040" loading="lazy"></a>
-          </figure>
+          <p class="note initial-designs__pointer">The first desktop design for fee selection and bank selection is shown below, in “From feedback to improvements”, next to the version that launched.</p>
           </div>
           <div class="initial-designs__row initial-designs__row--mobile">
           <p class="initial-designs__group initial-designs__group--mobile">Mobile</p>
@@ -290,15 +285,15 @@
           <h3 class="decision__subhead">What we learned from testing</h3>
           <div class="learned">
             <div class="decision__head">
-              <div><span class="decision__num">01</span><h4 class="learned__title">Users couldn’t see what they were paying</h4></div>
+              <div><h4 class="learned__title">Users couldn’t see what they were paying</h4></div>
               <div>
                 <p>The first desktop fee screen, built on the existing page, was cluttered, making it difficult for users to understand which fees they needed to pay and how much they owed in total.</p>
               </div>
             </div>
             <div class="decision__head">
-              <div><span class="decision__num">02</span><h4 class="learned__title">Users couldn’t find the card option</h4></div>
+              <div><h4 class="learned__title">Users couldn’t find the card option</h4></div>
               <div>
-                <p>Brokers were used to card payment being right in front of them, as the main button on the old fees page. To encourage Pay by Bank, we made card payment a small link below the Cancel and Continue buttons. Users found it hard to find and thought Pay by Bank was the only payment option, which frustrated them.</p>
+                <p>Brokers were used to card being the main button on the old fees page. In the first design, they found the small card link hard to find and thought Pay by Bank was the only payment option, which frustrated them.</p>
               </div>
             </div>
           </div>
@@ -326,7 +321,7 @@
             </div>
             <div class="ba-viewer__step">
             <h3 class="ba-viewer__title">Bank selection</h3>
-              <p class="ba-viewer__change">Because users thought Pay by Bank was the only option, I moved the card link from below the Cancel and Continue buttons to directly below the bank list, and added a card icon, so it’s easy to find. I also listed the 12 most-used banks first instead of A to Z, as on mobile, added clearer logos and replaced the long “(Account linking only) is currently unavailable” text with a short <strong>“Unavailable”</strong> label. Since launch, about a third of payments have been made by card.</p>
+              <p class="ba-viewer__change">Because users thought Pay by Bank was the only option, I moved the card link up to directly below the bank list and added a card icon. I also listed the 12 most-used banks first instead of A to Z, as on mobile, added clearer logos and replaced the long “(Account linking only) is currently unavailable” text with a short <strong>“Unavailable”</strong> label.</p>
               <div class="ba-viewer__pair">
                 <figure style="--ar:0.952" class="ba-viewer__shot">
                   <figcaption class="ba-viewer__label">First design</figcaption>
@@ -412,7 +407,7 @@
           <h2 class="h2--sm">Post-launch performance</h2>
           <p>Pay by Bank overtook card payments just one month after its launch in June 2025. By September, it had established itself as the leading payment method, consistently accounting for around 60% of payments. Landbay also moved to Acquired’s new Hosted Checkout before the end-of-November 2025 deadline, so fee payments weren’t disrupted.</p>
           <p>Card payments fell from almost 90% before launch to around a third. Pay by Bank also became the leading method by value.</p>
-          <p><strong>How the saving is worked out:</strong> the business case put fees at about £5.6m a year. If every fee were paid by card, at about 2%, card fees would be about £112k. Since launch, card has taken about a third of payment value, which is about £37k a year. Pay by Bank adds about £1.5k (about 6,000 payments at 25p). That is about £38.5k in total, against the £105k projected for 2025: a saving of about £65k a year, if volumes are as projected.</p>
+          <p><strong>How the saving is worked out:</strong> the business case put fees at about £5.6m a year. If every fee were paid by card, at about 2%, card fees would be about £112k (the £105k projection assumed 94% by card). Since launch, card has taken about a third of payment value, so card fees fall to about a third of £112k: about £37k a year. Pay by Bank adds about £1.5k (about 6,000 payments at 25p, assuming one payment per application). That is about £38.5k in total, against the £105k projected for 2025: a saving of about £66k a year, if volumes are as projected.</p>
         </div>
 
         <figure class="figure" style="margin-top:44px">
@@ -420,7 +415,7 @@
             <a class="zoom" href="/assets/img/obp-share-count-v4.png" target="_blank" rel="noopener"><img src="/assets/img/obp-share-count-v4.png" alt="Line chart from the payments dashboard data: each payment method’s share of the number of payments since January 2025, with a marker at the Pay by Bank launch in June 2025. After the launch, card falls from about 90% to about a third, while Pay by Bank rises to around 60% and stays there." width="1200" height="660" loading="lazy"></a>
             <a class="zoom" href="/assets/img/obp-share-amount-v5.png" target="_blank" rel="noopener"><img src="/assets/img/obp-share-amount-v5.png" alt="Line chart from the payments dashboard data: each payment method’s share of the amount paid since January 2025, with a marker at the Pay by Bank launch in June 2025. It follows the same pattern, with Pay by Bank at around 60% and card at about a third." width="1200" height="660" loading="lazy"></a>
           </div>
-          <figcaption class="note"><strong>Source: Landbay payments dashboard (Looker), redrawn as line charts.</strong> Monthly share of transactions and total payment value, January 2025–December 2026.<br>Pay by Bank (green) overtook card payments (pink) in July 2025. Bank transfers (blue) make up the small remaining share: about 12% of payments before launch and about 6% since. December 2026 is a partial month (dashed line).</figcaption>
+          <figcaption class="note"><strong>Source: Landbay payments dashboard (Looker), redrawn as line charts.</strong> Monthly share of transactions and total payment value, January 2025–December 2026.<br>Pay by Bank (green) overtook card payments (pink) in July 2025. Bank transfers (blue) make up the small remaining share: about 12% of payments before launch and about 6% on average since, with a rise to about 10% from July to September 2026. December 2026 is a partial month (dashed line).</figcaption>
         </figure>
       </div>
     </section>
@@ -430,8 +425,8 @@
       <div class="container">
         <div class="prose">
           <h2 class="h2--sm">Accessibility review</h2>
-          <p>Looking back for this case study, I checked the payment screens I designed against WCAG accessibility guidelines and found 4 things I would improve. These fixes weren’t part of the launch.</p>
-          <h3 style="margin:32px 0 8px">01. Colour contrast</h3>
+          <p>Looking back for this case study, I checked the payment screens I designed against WCAG accessibility guidelines and found 5 things I would improve. These fixes weren’t part of the launch.</p>
+          <h3 style="margin:32px 0 8px">Colour contrast</h3>
           <p>The green “Paid” badge has a contrast ratio of 2.14:1, below the WCAG AA requirement of 4.5:1 for normal-sized text.</p>
           <p><b>My recommendation:</b> Use a darker green (#00754D), which raises the contrast to 5.08:1 and meets WCAG AA.</p>
         </div>
@@ -444,9 +439,9 @@
         </figure>
 
         <div class="prose" style="margin-top:48px">
-          <h3 style="margin:0 0 8px">02. Descriptive links</h3>
-          <p>The fee descriptions use “here” as link text, which doesn’t communicate where the link leads. This can make navigation harder for screen reader users.</p>
-          <p><b>My recommendation:</b> Replace generic link text with descriptive labels, such as “View our fee scale”, so users understand the link’s destination.</p>
+          <h3 style="margin:0 0 8px">Descriptive links</h3>
+          <p>The fee descriptions use “here” as link text, which doesn’t communicate where the link leads. This can make navigation harder for screen reader users. The card link on the bank page is similar: only the word “card” is a link, so it’s a small target and reads as just “card” in a list of links.</p>
+          <p><b>My recommendation:</b> Replace generic link text with descriptive labels, such as “View our fee scale”, so users understand the link’s destination, and make the whole “Pay by card” phrase the link.</p>
         </div>
 
         <figure class="figure a11y-compare" style="margin-top:28px">
@@ -457,13 +452,43 @@
         </figure>
 
         <div class="prose" style="margin-top:48px">
-          <h3 style="margin:0 0 8px">03. Checkbox borders</h3>
+          <h3 style="margin:0 0 8px">Checkbox borders</h3>
           <p>The empty checkboxes have a light grey border, with a contrast ratio of about 1.6:1 on mobile and 1.5:1 on desktop. WCAG AA asks for at least 3:1 for the parts of a control that people need to see to find it.</p>
           <p><b>My recommendation:</b> Use a darker grey border, such as #8A8A8A, which raises the contrast to 3.45:1.</p>
-          <h3 style="margin:32px 0 8px">04. Paid fees on desktop</h3>
+        </div>
+
+        <figure class="figure a11y-compare" style="margin-top:28px">
+          <span class="tested__label a11y-compare__title">The design as it is</span>
+          <span class="tested__label a11y-compare__title">How I would change it</span>
+          <div><span class="a11y-compare__label">The design as it is</span><img src="/assets/img/obp-a11y-checkbox-before.png" alt="Valuation fee card as designed, with the pale grey checkbox border highlighted" width="704" height="406" loading="lazy"></div>
+          <div><span class="a11y-compare__label">How I would change it</span><img src="/assets/img/obp-a11y-checkbox-after.png" alt="Valuation fee card with a darker grey checkbox border" width="704" height="406" loading="lazy"></div>
+        </figure>
+
+        <div class="prose" style="margin-top:48px">
+          <h3 style="margin:0 0 8px">Paid fees on desktop</h3>
           <p>On desktop, paid fees are shown as greyed-out rows, with text at about 2.6:1. WCAG doesn’t set a contrast minimum for disabled controls, but these rows still tell users what they’ve already paid.</p>
           <p><b>My recommendation:</b> Keep the rows inactive, but use a darker grey for the text (#6B6E75, about 4.9:1) and add the “Paid” badge used on mobile.</p>
         </div>
+
+        <figure class="figure a11y-compare a11y-compare--wide" style="margin-top:28px">
+          <span class="tested__label a11y-compare__title">The design as it is</span>
+          <span class="tested__label a11y-compare__title">How I would change it</span>
+          <div><span class="a11y-compare__label">The design as it is</span><img src="/assets/img/obp-a11y-paid-before.png" alt="Desktop list of fees received, as designed: the admin fee and valuation fee rows in pale grey text, highlighted" width="920" height="414" loading="lazy"></div>
+          <div><span class="a11y-compare__label">How I would change it</span><img src="/assets/img/obp-a11y-paid-after.png" alt="Desktop list of fees received with darker grey text and a Paid badge on each row" width="920" height="414" loading="lazy"></div>
+        </figure>
+
+        <div class="prose" style="margin-top:48px">
+          <h3 style="margin:0 0 8px">Selected bank on desktop</h3>
+          <p>On desktop, the selected bank is shown only by a light purple background, at about 1.2:1 against the other rows. WCAG AA asks for at least 3:1 for what shows a control’s state, so the choice is easy to miss.</p>
+          <p><b>My recommendation:</b> Add a purple border, as on mobile, and a tick, so the selected bank stands out.</p>
+        </div>
+
+        <figure class="figure a11y-compare a11y-compare--wide" style="margin-top:28px">
+          <span class="tested__label a11y-compare__title">The design as it is</span>
+          <span class="tested__label a11y-compare__title">How I would change it</span>
+          <div><span class="a11y-compare__label">The design as it is</span><img src="/assets/img/obp-a11y-bank-before.png" alt="Desktop bank list as designed, with NatWest selected and shown only by a light purple background, highlighted" width="920" height="418" loading="lazy"></div>
+          <div><span class="a11y-compare__label">How I would change it</span><img src="/assets/img/obp-a11y-bank-after.png" alt="Desktop bank list with NatWest selected, shown by a purple border and a purple tick" width="920" height="418" loading="lazy"></div>
+        </figure>
       </div>
     </section>
 
@@ -482,7 +507,7 @@
           </div>
           <div>
             <h2 class="h2--sm">What I learned</h2>
-            <p>In our first design, card payment was only a small link below the Cancel and Continue buttons. Testing showed that hiding the choice frustrated people rather than winning them over. After I moved the card link to directly below the bank list, Pay by Bank still became the main way to pay. I learned to make the cheaper option the easy default, never the only one.</p>
+            <p>Testing showed that hiding the card option frustrated people rather than winning them over. Once card was easy to find again, Pay by Bank still became the main way to pay. I learned to make the cheaper option the easy default, never the only one.</p>
             <p>Next time, I’d also check accessibility while designing, not afterwards.</p>
           </div>
         </div>
