@@ -674,6 +674,13 @@ button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
   line-height: 1;
 }
 .impact span { display: block; max-width: 270px; font-size: 17px; line-height: 1.5; }
+/* Open Banking: smaller section headings, 21px on desktop and phone (requested 2026-12-09 for Impact and The problem) */
+.cs h2.h2--sm { font-size: 21px; line-height: 1.35; }
+/* Open Banking: slightly smaller Impact figures, 42px on desktop and 36px on phone (requested 2026-12-09) */
+.impact.impact--sm strong { font-size: 42px; }
+@media (max-width: 900px) {
+  .impact.impact--sm strong { font-size: 36px; }
+}
 
 /* Two-up and four-up card grids */
 .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
@@ -861,10 +868,30 @@ button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 .decision__head + .ba-viewer { margin-top: 40px; }
 .cs .decision__subhead { margin: 72px 0 8px; font-family: var(--font-display); font-size: 21px; font-weight: 600; line-height: 1.35; }
 .cs .prose + .decision__subhead { margin-top: 56px; }
-.cs .learned { margin-top: 20px; }
-.cs .learned__title { margin: 28px 0 8px; font-family: var(--font-display); font-size: 18px; font-weight: 600; line-height: 1.35; }
-.cs .learned__title:first-child { margin-top: 0; }
+/* What we learned from testing: laid out like the key design decisions, blue number and title on the left, text on the right (requested 2026-12-09) */
+.cs .learned { margin-top: 32px; }
+.learned .decision__head { margin-bottom: 0; }
+.learned .decision__head + .decision__head { margin-top: 40px; }
+.cs .learned__title { margin: 0; font-family: var(--font-display); font-size: 24px; font-weight: 600; line-height: 1.35; }
+/* Open Banking: decision titles (and the What we learned titles that copy them) at 19px on desktop and phone (requested 2026-12-09) */
+.cs.cs--compact .decision .decision__head h3,
+.cs.cs--compact .learned__title { font-size: 19px; }
+/* Further design decisions sit on sand (requested 2026-12-09); their screenshots have white
+   backgrounds, so each one sits on a white panel like the Research and Goals cards */
+#further-decisions .figure > .swipe,
+#further-decisions .figure > img,
+#further-decisions .figure > a > img { background: var(--white); box-shadow: var(--shadow); }
+#further-decisions .figure > img,
+#further-decisions .figure > a > img { box-sizing: border-box; padding: 20px; }
+@media (min-width: 901px) {
+  #further-decisions .figure > .swipe { padding: 20px 24px; }
+}
+@media (min-width: 901px) {
+  .learned .decision__head > div:last-child { padding-top: 34px; }
+}
 .cs .decision__subhead + .ba-viewer { margin-top: 24px; }
+/* From feedback to improvements is its own section (requested 2026-12-09): the step buttons sit the usual heading gap below the h2 */
+.cs h2 + .ba-viewer { margin-top: 0; }
 .cs .ba-viewer__title--sub,
 .cs .decision__subhead--sub { font-size: 18px; }
 .cs .decision__subhead--sub { margin-top: 56px; }

@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap">
-  <link rel="stylesheet" href="/assets/css/style.css?v=ec70c73b11">
+  <link rel="stylesheet" href="/assets/css/style.css?v=0066b8611d">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -31,7 +31,7 @@
     </nav>
   </header>
 
-  <main id="main" class="cs cs--lightbox">
+  <main id="main" class="cs cs--lightbox cs--compact">
 
     <!-- Hero -->
     <section class="cs-hero cs-hero--split">
@@ -62,8 +62,8 @@
     <!-- Impact -->
     <section class="band band--blue">
       <div class="container">
-        <h2>Impact</h2>
-        <ul class="impact impact--fill">
+        <h2 class="h2--sm">Impact</h2>
+        <ul class="impact impact--fill impact--sm">
           <li><strong>~60%</strong><span>of monthly fee payments are now made through Pay by Bank, which overtook card payments one month after launch.</span></li>
           <li><strong>£55–70k</strong><span>estimated yearly saving in card processing fees, based on payment shares from the dashboard and projected volumes.</span></li>
           <li><strong>Less admin</strong><span>for the Finance team. Pay by Bank payments are automatically matched to the correct case, reducing manual reconciliation work.</span></li>
@@ -75,7 +75,7 @@
     <section class="band">
       <div class="container">
         <div class="prose">
-          <h2>The problem</h2>
+          <h2 class="h2--sm">The problem</h2>
           <p>Brokers and borrowers pay fees such as valuation, administration and product fees during a mortgage application. Brokers can pay these fees themselves or email a payment link to their clients.</p>
           <p>Landbay’s existing payment setup was becoming increasingly expensive and had limitations in both the payment journey and reconciliation process. Card processing costs were expected to more than double, making it important to introduce a more cost-effective alternative. Pay by Bank offered an opportunity to reduce these costs while improving the payment experience.</p>
         </div>
@@ -110,7 +110,7 @@
     <!-- Goals -->
     <section class="band band--mist">
       <div class="container">
-        <h2>Goals</h2>
+        <h2 class="h2--sm">Goals</h2>
         <div class="grid-2">
           <div class="tile">
             <h3>For the business</h3>
@@ -138,7 +138,7 @@
     <section class="band band--sand">
       <div class="container">
         <div class="prose">
-          <h2>Research: Were brokers ready for Pay by Bank?</h2>
+          <h2 class="h2--sm">Research: Were brokers ready for Pay by Bank?</h2>
           <p>Before starting the design, I surveyed Landbay’s brokers to understand their payment preferences, familiarity with Pay by Bank and any concerns they had about using it.</p>
           <p>We didn’t have access to borrowers at this stage, so the research and usability testing focused on brokers. As brokers interact with both sides of the payment journey, they could also share their observations of how their clients prefer to pay and which devices they use.</p>
           <p class="hmw" style="margin-top:44px">8 out of 12 brokers responded to the survey.</p>
@@ -173,7 +173,7 @@
     <section class="band band--mist">
       <div class="container">
         <div class="prose">
-          <h2>From flow to interface</h2>
+          <h2 class="h2--sm">From flow to interface</h2>
           <p>Before designing the screens, I worked with developers to understand the technical constraints of Acquired’s new checkout, then mapped the payment journey.</p>
           <p>Pay by Bank takes users outside Landbay to complete payments through their own bank. On desktop, they log in to online banking or scan a QR code; on mobile, they go directly to their banking app. Users needed clear guidance at each step, showing how to continue their payment through their bank and return to Landbay once it was complete.</p>
         </div>
@@ -195,7 +195,7 @@
     <!-- Key design decisions -->
     <section class="band band--decisions">
       <div class="container">
-        <h2>Key design decisions</h2>
+        <h2 class="h2--sm">Key design decisions</h2>
 
         <div class="decision">
           <div class="decision__head">
@@ -236,7 +236,7 @@
     <section class="band band--mist" id="initial-designs">
       <div class="container">
         <div class="prose">
-          <h2>Initial designs</h2>
+          <h2 class="h2--sm">Initial designs</h2>
           <p>With the initial direction agreed, I designed the first version of the payment journey. For desktop, I built on the existing fee payment experience to deliver a quick win. For mobile, I designed the journey from scratch, as there was no existing mobile experience to build on.</p>
           <p>The first designs introduced Pay by Bank as the primary payment option while keeping card payments available as an alternative.</p>
         </div>
@@ -271,19 +271,33 @@
     <section class="band band--sand" id="usability-testing">
       <div class="container">
         <div class="prose">
-          <h2>Putting the designs to the test</h2>
+          <h2 class="h2--sm">Putting the designs to the test</h2>
           <p>Once the initial designs were ready, I conducted remote usability testing with six brokers, using interactive Figma prototypes shared over screen share.</p>
           <p>I asked participants to work through the fee payment journey, from selecting fees and choosing a payment method to continuing to their bank. I observed how they navigated each step, whether they understood the difference between Pay by Bank and card payments, and where they hesitated, encountered difficulties or struggled to find the next step.</p>
         </div>
           <h4 class="decision__subhead">What we learned from testing</h4>
-          <div class="prose learned">
-            <h5 class="learned__title">01. Fee selection (existing design)</h5>
-            <p>The original fee selection screen was cluttered, making it difficult for users to understand which fees they needed to pay and how much they owed in total.</p>
-            <h5 class="learned__title">02. Finding the card payment option</h5>
-            <p>We had also deliberately de-emphasised the card payment option to encourage Pay by Bank adoption. Users could only access card payment if they cancelled or couldn’t complete the bank payment journey. This meant they had to proceed to the bank selection screen before discovering whether they could pay by card, which users weren’t happy with.</p>
-            <p>The feedback highlighted the need for a clearer fee selection experience, with a visible payment total and a more accessible alternative payment option.</p>
+          <div class="learned">
+            <div class="decision__head">
+              <div><span class="decision__num">01</span><h5 class="learned__title">Fee selection (existing design)</h5></div>
+              <div>
+                <p>The original fee selection screen was cluttered, making it difficult for users to understand which fees they needed to pay and how much they owed in total.</p>
+              </div>
+            </div>
+            <div class="decision__head">
+              <div><span class="decision__num">02</span><h5 class="learned__title">Finding the card payment option</h5></div>
+              <div>
+                <p>We had also deliberately de-emphasised the card payment option to encourage Pay by Bank adoption. Users could only access card payment if they cancelled or couldn’t complete the bank payment journey. This meant they had to proceed to the bank selection screen before discovering whether they could pay by card, which users weren’t happy with.</p>
+                <p>The feedback highlighted the need for a clearer fee selection experience, with a visible payment total and a more accessible alternative payment option.</p>
+              </div>
+            </div>
           </div>
-          <h4 class="decision__subhead">From feedback to improvements</h4>
+      </div>
+    </section>
+
+    <!-- From feedback to improvements -->
+    <section class="band band--mist" id="improvements">
+      <div class="container">
+          <h2 class="h2--sm">From feedback to improvements</h2>
           <div class="ba-viewer" data-ba-viewer data-start-step="1">
             <div class="ba-viewer__controls" role="group" aria-label="Step in the journey">
               <button type="button" class="ba-viewer__btn" data-show-step="1">Simplifying fee selection</button>
@@ -330,25 +344,13 @@
               </div>
             </div>
           </div>
-          <h5 class="decision__subhead decision__subhead--sub">Mobile: final design</h5>
-          <p class="decision__subtext">Selecting a bank is the main payment journey. Users can scroll the list or search for their bank, and a card payment link sits at the bottom of the list: “I cannot find my bank. Pay by card.”</p>
-          <figure class="figure">
-            <div class="swipe"><a class="zoom" href="/assets/img/obp-single-case-v5.png" target="_blank" rel="noopener"><img src="/assets/img/obp-single-case-v5.png" alt="Four phone screens: the case overview, selecting the valuation fee, the top of the bank list with NatWest selected, and the bottom of the bank list with the Pay by card link" width="1605" height="802" loading="lazy"></a></div>
-            <figcaption class="note"><strong>Pay by Bank:</strong> Users select the fee they want to pay, choose their bank from the list or search for it, then continue to their banking app to complete the payment.<span class="swipe-hint">Swipe sideways to see every screen.</span></figcaption>
-          </figure>
-          <details class="more">
-            <summary>See the card payment screens</summary>
-          <figure class="figure">
-            <div class="swipe"><a class="zoom" href="/assets/img/obp-card-flow-v3.png" target="_blank" rel="noopener"><img src="/assets/img/obp-card-flow-v3.png" alt="Four phone screens: the bank list with a pay-by-card link at the bottom, then billing details and card details" width="2000" height="1032" loading="lazy"></a></div>
-            <figcaption class="note"><strong>Pay by card:</strong> The “Card” link at the bottom of the bank list takes users to the billing details and card details screens.<span class="swipe-hint">Swipe sideways to see every screen.</span></figcaption>
-          </figure>
-          </details>
       </div>
     </section>
 
     <!-- Key design decisions, continued (after usability testing) -->
-    <section class="band band--decisions">
+    <section class="band band--decisions band--sand" id="further-decisions">
       <div class="container">
+        <h2 class="h2--sm">The refined experience</h2>
 
         <div class="decision">
           <div class="decision__head">
@@ -362,6 +364,13 @@
             <div class="swipe swipe--5"><a class="zoom" href="/assets/img/obp-multiple-cases-v7.png" target="_blank" rel="noopener"><img src="/assets/img/obp-multiple-cases-v7.png" alt="Five phone screens showing how to add cases, select them, choose fees and continue to one checkout" width="2000" height="756" loading="lazy"></a></div>
             <figcaption class="note"><strong>Paying for multiple cases:</strong> Users can add cases, select the fees they want to pay for each application, and combine them into one payment.<span class="swipe-hint">Swipe sideways to see every screen.</span></figcaption>
           </figure>
+          <details class="more">
+            <summary>See the card payment screens</summary>
+            <figure class="figure">
+              <div class="swipe"><a class="zoom" href="/assets/img/obp-card-flow-v3.png" target="_blank" rel="noopener"><img src="/assets/img/obp-card-flow-v3.png" alt="Four phone screens: the bank list with a pay-by-card link at the bottom, then billing details and card details" width="2000" height="1032" loading="lazy"></a></div>
+              <figcaption class="note"><strong>Pay by card:</strong> The “Card” link at the bottom of the bank list takes users to the billing details and card details screens.<span class="swipe-hint">Swipe sideways to see every screen.</span></figcaption>
+            </figure>
+          </details>
         </div>
 
         <div class="decision decision--media-side decision--media-wide">
@@ -390,7 +399,6 @@
             <figcaption class="note">The in-app guide brokers saw in the Broker Portal.</figcaption>
           </figure>
         </div>
-
       </div>
     </section>
 
@@ -398,7 +406,7 @@
     <section class="band band--blue">
       <div class="container">
         <div class="prose">
-          <h2>Post-launch performance</h2>
+          <h2 class="h2--sm">Post-launch performance</h2>
           <p>Pay by Bank overtook card payments just one month after its launch in June 2025. By September, it had established itself as the leading payment method, consistently accounting for around 60% of transactions.</p>
           <p>Card payments fell from almost 90% before launch to around a third. Pay by Bank also became the leading method by total transaction value, shifting more payments towards the lower-cost option and helping reduce processing costs.</p>
         </div>
@@ -417,7 +425,7 @@
     <section class="band">
       <div class="container">
         <div class="prose">
-          <h2>Accessibility review</h2>
+          <h2 class="h2--sm">Accessibility review</h2>
           <p>As part of this case study, I reviewed the original payment screens against WCAG accessibility guidelines and identified two areas I would improve.</p>
           <h3 style="margin:32px 0 8px">01. Colour contrast</h3>
           <p>The green “Paid” badge has a contrast ratio of 2.14:1, below the WCAG AA requirement of 4.5:1 for normal-sized text.</p>
@@ -451,7 +459,7 @@
       <div class="container">
         <div class="grid-2">
           <div>
-            <h2>What’s next</h2>
+            <h2 class="h2--sm">What’s next</h2>
             <ul class="checklist">
               <li>Continue increasing Pay by Bank adoption through clear communication and in-app guidance.</li>
               <li>Monitor payment completion and failure rates to identify friction&nbsp;in the journey.</li>
@@ -459,7 +467,7 @@
             </ul>
           </div>
           <div>
-            <h2>What I learned</h2>
+            <h2 class="h2--sm">What I learned</h2>
             <p>I learned that introducing a new payment method isn’t about forcing people to change their habits. It’s about making the new option appealing, building trust and keeping familiar alternatives available.</p>
             <p>I would also build accessibility checks into the design process from the start rather than leaving them until the end.</p>
           </div>
